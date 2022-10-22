@@ -73,15 +73,12 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 
 4. Who do you want to visit your site? Who do you believe is your website's intended audience?
 
-    - People who haven't joined APO yet and are interested in it, rushees (prioritize)
-    - But still important for active brothers
+    - People who haven't joined APO yet and are interested in it (Rushees)
 
 5. When visiting your site, what actions do you want your visitors to take?
 
     - For non-APO members, I want them to be able to easily find out what happens during rush (expectations, requirements)
-    - For current brothers, they can go to the website to access certain documents, etc
-    - These actions are on the current website, but we might have to think about how we want to present these options,
-
+    - Find information on how to officially join and become a pledge
 6. What are your goals for this site?
     - Non-brothers & pledges, so they can get a good idea of what our chapter does
     - We also want current brothers to find it useful for meeting minutes and to be more motivated to update it
@@ -100,15 +97,16 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
     - National Red Cross
     - Key Club
 
+- Rushing: figuring out if you want to join
+- Pledging: when you complete a certain number of required events and writing a letter of intent
+
 ### Client Website (Milestone 1)
 > Tell us about the website that your client wants.
 > Tell us the purpose of the website and what it is all about.
 > Note: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page from the context menu (right click).)
 > If you are redesigning an existing site, tell us how you plan to update the site in a significant way that meets the project's requirements.
 
-TODO: tell us about the website you intend to design and build
-
-
+Current URL: http://www.apogamma.org
 ### Client Goals (Milestone 1)
 > Identify your client's goals for the website.
 > What kind of website do they want? What are their goals for the site?
