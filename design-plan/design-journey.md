@@ -106,6 +106,8 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 > Note: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page from the context menu (right click).)
 > If you are redesigning an existing site, tell us how you plan to update the site in a significant way that meets the project's requirements.
 
+Our client hopes to update the website for APO Cornell Chapter. They want to make the website a resource for people who are interested in joining APO. They hope the website could be aesthetically pleasing and appealing to the potential rushes.
+
 Current URL: http://www.apogamma.org
 ### Client Goals (Milestone 1)
 > Identify your client's goals for the website.
