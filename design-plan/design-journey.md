@@ -110,6 +110,14 @@ Our client hopes to update the website for APO Cornell Chapter. They want to mak
 
 Current URL: http://www.apogamma.org
 
+<!-- Source: http://www.apogamma.org/ -->
+![Home Page](apo-home.jpeg)
+<!-- Source: http://www.apogamma.org/eb/eb-fa22/ -->
+![Eboard Page](apo-fa22-board.jpeg)
+<!-- Source: http://www.apogamma.org/rush/ -->
+![Rush Information Page](apo-recruitment.jpeg)
+<!-- Source: http://www.apogamma.org/alumni-spotlights/ -->
+![Alumni Spotlight Page](apo-alumni-spotlight.jpeg)
 We plan to update the site so that it contains more accessible information regarding the organization, how to join, and who its members are (the community)--this is information that rushees and potential rushees are looking for. The current website contains password protected pages that current brothers (active members) have access to -- because the website we're building will be static, we plan to get rid of this section such that the website's main target audience is people who are interested in joining.
 
 ### Client Goals (Milestone 1)
