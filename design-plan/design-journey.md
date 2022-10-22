@@ -17,7 +17,7 @@ Be clear and concise in your writing. Bullets points are encouraged.
 > Tell us about your client. Who is your client?
 > Explain why your client meets the client rules in the project requirements.
 
-TODO: who is your client?
+Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This client meets the client rules in the project requirements because it is a servie organization on campus. None of the group members have a direct, personal connection to the organization hence none of the team members would be our client.
 
 
 ### Client Questionnaire (Milestone 1)
