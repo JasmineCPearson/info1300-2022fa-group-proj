@@ -109,6 +109,9 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 Our client hopes to update the website for APO Cornell Chapter. They want to make the website a resource for people who are interested in joining APO. They hope the website could be aesthetically pleasing and appealing to the potential rushes.
 
 Current URL: http://www.apogamma.org
+
+We plan to update the site so that it contains more accessible information regarding the organization, how to join, and who its members are (the community)--this is information that rushees and potential rushees are looking for. The current website contains password protected pages that current brothers (active members) have access to -- because the website we're building will be static, we plan to get rid of this section such that the website's main target audience is people who are interested in joining.
+
 ### Client Goals (Milestone 1)
 > Identify your client's goals for the website.
 > What kind of website do they want? What are their goals for the site?
