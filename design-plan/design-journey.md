@@ -26,6 +26,24 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 
 1. Describe your organization and its purpose.
 
+2. What makes your organization and its services special or unique?
+
+3. Why are you looking for a new website or updating your existing site?
+
+4. Who do you want to visit your site? Who do you believe is your website's intended audience?
+
+5. When visiting your site, what actions do you want your visitors to take?
+
+6. What are your goals for this site?
+
+7. Is there a "feel" that you want for your site? Are there colors or imagery that you have in mind?
+
+8. What are your three favorite competitors or similar organizations' websites? Why?
+
+### First Client Meeting Minutes/Notes (Milestone 1)
+> Include your notes/minutes from your first meeting with your client.
+1. Describe your organization and its purpose.
+
     - APO Gamma Chapter is a co-ed service fraternity, but I think of it more as an organization. We're one of the biggest service orgs on campus.
     - We're not really selective, anyone can rush and participate in a wide variety of service events and attend leadership workshops
     - Meet a lot of people from all majors and backgrounds
@@ -81,13 +99,6 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
     - A lot of the other clubs might not have a national website, they do a lot of outreach via social media or campus groups
     - National Red Cross
     - Key Club
-
-
-### First Client Meeting Minutes/Notes (Milestone 1)
-> Include your notes/minutes from your first meeting with your client.
-
-TODO: notes/minutes from your first client meeting
-
 
 ### Client Website (Milestone 1)
 > Tell us about the website that your client wants.
