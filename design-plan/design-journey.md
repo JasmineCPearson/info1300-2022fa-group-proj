@@ -26,35 +26,61 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 
 1. Describe your organization and its purpose.
 
-    TODO: take notes of your client's response
+    - APO Gamma Chapter is a co-ed service fraternity, but I think of it more as an organization. We're one of the biggest service orgs on campus.
+    - We're not really selective, anyone can rush and participate in a wide variety of service events and attend leadership workshops
+    - Meet a lot of people from all majors and backgrounds
 
 2. What makes your organization and its services special or unique?
 
-    TODO: take notes of your client's response
+    - (One of) the biggest service orgs on campus
+    - We're structured like a fraternity, so we have a first semester where rushees must complete certain
+    - Pledeges must separate into teams tow ork on a pledge group project together -> a way for them to get close with their pledge class and group leader
+    - In that first semester, they can meet eboard and other people in the fraternity
+    - Unlike other orgs where everyone starts on an equal footing
+    - Rushees and pledges have to do a bit more and get to know their PC and eboard better before joining the frat officially and going to whatever events they want.
 
 3. Why are you looking for a new website or updating your existing site?
 
-    TODO: take notes of your client's response
+    - Issue with current site: outdated information, look is not aesthetically pleasing
+    - Purpose: for people to learn more about APO, but not necessarily all the events we have
+    - We have a separate site that's not run by our chapter specifically (by the national org)
+      - I do think it would be better to incorporate what events we have
+      - Only people who joined and rushed have access to the national org website
+      - The outdated website doesn't feature upcoming and all events -> I want this to change for non-brothers to see what we're about and what we have (other than just pictures)
+    - But still an important event, for people who haven't joined yet and want to look
+    - A lot of the material is inaccessible?
+    - Website just looks like words and links, no layouts
+    - Want the website you redesign for us to be for people who are non brothers and might be interested in joining APO
+    - Generally, when recruiting, we feel that the outdated website lacks -> there are people who are in support of having more current events on the public website.
 
 4. Who do you want to visit your site? Who do you believe is your website's intended audience?
 
-    TODO: take notes of your client's response
+    - People who haven't joined APO yet and are interested in it, rushees (prioritize)
+    - But still important for active brothers
 
 5. When visiting your site, what actions do you want your visitors to take?
 
-    TODO: take notes of your client's response
+    - For non-APO members, I want them to be able to easily find out what happens during rush (expectations, requirements)
+    - For current brothers, they can go to the website to access certain documents, etc
+    - These actions are on the current website, but we might have to think about how we want to present these options,
 
 6. What are your goals for this site?
-
-    TODO: take notes of your client's response
+    - Non-brothers & pledges, so they can get a good idea of what our chapter does
+    - We also want current brothers to find it useful for meeting minutes and to be more motivated to update it
+      - An open space for active members to record what's happening in the org
+    - Want the website to look more aesthetically pleasing and make it easier to find where everything is (accessible & useful), having a reasoning behind why content is there and where it is
 
 7. Is there a "feel" that you want for your site? Are there colors or imagery that you have in mind?
 
-    TODO: take notes of your client's response
+    - APO's colors are gold and navy (but the gold is not very pretty)
+    - It's important to maintain the color scheme, but I feel like we can somewhat branch out
+      - Maybe keep the colors on the home page, but on the other pages we should have some more creative freedom because we're not the national website
 
 8. What are your three favorite competitors or similar organizations' websites? Why?
 
-    TODO: take notes of your client's response
+    - A lot of the other clubs might not have a national website, they do a lot of outreach via social media or campus groups
+    - National Red Cross
+    - Key Club
 
 
 ### First Client Meeting Minutes/Notes (Milestone 1)
