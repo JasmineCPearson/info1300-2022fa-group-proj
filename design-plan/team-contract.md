@@ -10,7 +10,9 @@ Your team contract should probably include these elements. Feel free to remove o
 
 1. To what goals do we all commit?
 
-    TODO: discuss and document here
+    - Do everything ahead of time or on time. We will start each milestone on Sunday night and plan to get it done by Tuesday. We'll look over it Wednesday and then submit it.
+    - Being respectful towards each other.
+    - Communicate any changes you make to the files
 
 2. What are our "ground rules"? (Don't make an exhaustive list—stick with just a few.)
 
