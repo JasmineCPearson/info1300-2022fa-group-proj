@@ -17,7 +17,7 @@ Be clear and concise in your writing. Bullets points are encouraged.
 > Tell us about your client. Who is your client?
 > Explain why your client meets the client rules in the project requirements.
 
-Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This client meets the client rules in the project requirements because it is a servie organization on campus. None of the group members have a direct, personal connection to the organization hence none of the team members would be our client.
+Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This client meets the client rules in the project requirements because it is a service organization on campus and is currently looking to update its Cornell Chapter website. After communication, our client understands that their goals could be accomplished by a static website and hence decided to remove the page that is password protected. Hence, our client fits the project requirement as they are looking to update a static website. None of the group members have a direct, personal connection to the organization hence none of the team members would be our client.
 
 
 ### Client Questionnaire (Milestone 1)
@@ -42,6 +42,7 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 
 ### First Client Meeting Minutes/Notes (Milestone 1)
 > Include your notes/minutes from your first meeting with your client.
+
 1. Describe your organization and its purpose.
 
     - APO Gamma Chapter is a co-ed service fraternity, but I think of it more as an organization. We're one of the biggest service orgs on campus.
@@ -106,7 +107,7 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 > Note: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page from the context menu (right click).)
 > If you are redesigning an existing site, tell us how you plan to update the site in a significant way that meets the project's requirements.
 
-Our client hopes to update the website for APO Cornell Chapter so that it would be more usable. Currently, no one knows about or visits the website nor is it updated frequently. They want to make the website a resource for all Cornell students who are interested in joining APO. The potential rushees could visit the website to learn about what APO does and what the vibe within the group is like. Because the website aims to appeal to the potential rushees, our client hopes the website could be aesthetically pleasing and all the content could be easily accessible to the potential rushees.
+Our client hopes to update the website for APO Cornell Chapter so that it would be more usable. Currently, no one knows about or visits the website nor is it updated frequently. They want to make the website a resource for all Cornell students who are interested in joining APO. The potential rushees could visit the website to learn about what APO does and what the vibe within the group is like. Because the website aims to appeal to potential rushees, our client hopes the website could be aesthetically pleasing and all the content could be easily accessible to the potential rushees.
 
 Current URL: http://www.apogamma.org
 
@@ -125,10 +126,10 @@ We plan to update the site so that it contains more accessible information regar
 > What kind of website do they want? What are their goals for the site?
 > There is no required number of goals. You need as many goals as necessary to reflect your client's desires.
 
-- The client wants us to publicize their goals and intentions overall in APO
-- The client wants to let incoming rush members know exactly what happens during the rush process
-- The client wants the website to look more aesthetically pleasing and more welcoming to new possible members
-- The clients wants the website to be more appealing to new members also
+- Goal 1: The client wants us to publicize their goals and intentions overall in APO
+- Goal 2: The client wants to let incoming rush members know exactly what happens during the rush process
+- Goal 3: The client wants the website to look more aesthetically pleasing and more welcoming to new possible members
+- Goal 4: The clients wants the website to be more appealing to new members also
 
 
 ### Client Website Scope (Milestone 1)
@@ -137,7 +138,9 @@ We plan to update the site so that it contains more accessible information regar
 > Explain why the website you will create for your client isn't too small and isn't too big.
 > Explain why you think it's the right size for this project.
 
-- This website is the right size for this project because everybody got at least one full content page to work on, we will divide the work equally using the navigation bar of the previous website. It's not too small because it hits every goal of the client, and it isn't too big for us to code content for.
+This website is the right size for this project because everybody got at least one content-full page to work on. Based on the content organization of the previous website (mainly the navigation bar), because our static website will not concern the "Brothers & Pledges" page which needs a password, we will assign each member to one page ("About Us", "Recruitment", "Alumni", "Archive").
+
+It's not too small because it contains all the necessary content that hits every goal of the client, and it isn't too big for us to code content for as each member is expected to contribute 6 hours to this project weekly.
 
 ## Plan/Schedule (Milestone 1)
 > Make a plan of when you will complete all parts of this assignment.
@@ -148,19 +151,16 @@ We plan to update the site so that it contains more accessible information regar
 
 We will meet Saturdays, Mondays, and Tuesdays weekly in person to work on the project. If anyone has free time and wants to work on it, they will let the group chat know and everyone should remember to pull.
 
-Milestone 2: Have it (mostly) done on Tuesday, 11/15, go to office hours if we have to, and then submit a rough draft. On Wednesday, 11/16, Amy will submit the finalized version.
-
-When we do example websites, each person will pick a website (not too similar) and write about it in the design journey.
-
-User Interview Process:
-- We all come up questions
-- Inform the group of who you want to interview and a quick overview about who they are, before interviewing them
-- Interview them and update notes on your own time and put it in design journey -- ALWAYS PULL BEFORE STARTING ANY WORK
-
-When we do card sorting, we will do it in person and each put our own ideas of card sorting.
-
-Final Submission:
-We hope to have everything done including user testing before Thanksgiving break, and after that will do any revisions that need to made and submit on Wednesday, 11/30.
+- Milestone 2:
+  - Have it (mostly) done on Tuesday, 11/15, go to office hours if we have to, and then submit a rough draft.
+  - On Wednesday, 11/16, Amy will submit the finalized version.
+  - When we do example websites, each person will pick a website (not too similar) and write about it in the design journey.
+  - User Interview Process:
+    - We all come up questions
+    - Inform the group of who you want to interview and a quick overview about who they are, before interviewing them
+    - Interview them and update notes on your own time and put it in design journey -- ALWAYS PULL BEFORE STARTING ANY WORK
+  - When we do card sorting, we will do it in person and each put our own ideas of card sorting.
+- Final Submission: We hope to have everything done including user testing before Thanksgiving break, and after that will do any revisions that need to made and submit on Wednesday, 11/30.
 
 ## Understanding Users (Milestone 2)
 
