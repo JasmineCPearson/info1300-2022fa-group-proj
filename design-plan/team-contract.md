@@ -35,12 +35,14 @@ Your team contract should probably include these elements. Feel free to remove o
    - Amy could reach out to Jason and we would meet on Saturdays/Sundays in late afternoons via zoom/ in person
    - If its something minor, we could reach out digitally
 
-
 5. What roles will we create? Include a description of exactly what each role is responsible for. (**No "coder" or "designer" roles are permitted;** everyone must design and code.)
 
    **Tip:** It's often helpful to think of **responsibilities** rather than roles here.
 
-   TODO: discuss and document here
+   - One possible role is having someone who reminds when we are meeting
+   - Another role is having one or two people who go to office hours to ask questions that all group members may have
+   - One role is having someone type and send out action items for all the members
+   - Another role is proof-checking the design journey to make sure there is no spelling mistakes or anything of that nature
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
