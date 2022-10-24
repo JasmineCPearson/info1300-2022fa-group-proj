@@ -125,10 +125,10 @@ We plan to update the site so that it contains more accessible information regar
 > What kind of website do they want? What are their goals for the site?
 > There is no required number of goals. You need as many goals as necessary to reflect your client's desires.
 
-- TODO: Goal 1
-- TODO: Goal 2
-- TODO: Goal 3
-- ...
+- The client wants us to publicize their goals and intentions overall in APO
+- The client wants to let incoming rush members know exactly what happens during the rush process
+- The client wants the website to look more aesthetically pleasing and more welcoming to new possible members
+- The clients wants the website to be more appealing to new members also
 
 
 ### Client Website Scope (Milestone 1)
