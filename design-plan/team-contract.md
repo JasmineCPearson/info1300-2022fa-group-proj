@@ -54,7 +54,7 @@ Your team contract should probably include these elements. Feel free to remove o
 
 8. What are our procedures for re-visiting this contract?
 
-   TODO: discuss and document here
+   If we feel like our old contract is not working and there are lots of disagreements and conflicts, we should have an in-person meeting where we discuss improving the old contract. If we feel that the contract is still not working, we can bring in a third party to help mediate the discussions about the contract.
 
 9. What else do we want to include in this contract? Maybe you team needs a _fun_ clause...
 
