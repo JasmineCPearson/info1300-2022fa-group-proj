@@ -46,7 +46,8 @@ Your team contract should probably include these elements. Feel free to remove o
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
-   TODO: discuss and document here
+   Have a face-to-face meeting being transparent, but respectful when confronting a member.
+
 
 7. What do we do when we disagree? What approach to conflict to we all agree to uphold?
 
