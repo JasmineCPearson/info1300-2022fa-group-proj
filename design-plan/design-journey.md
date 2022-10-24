@@ -160,6 +160,9 @@ User Interview Process:
 
 When we do card sorting, we will do it in person and each put our own ideas of card sorting.
 
+Final Submission:
+We hope to have everything done including user testing before Thanksgiving break, and after that will do any revisions that need to made and submit on Wednesday, 11/30.
+
 ## Understanding Users (Milestone 2)
 
 **Make the case for your decisions using concepts from class, as well as other design principles, theories, examples, and cases from outside of class.**
