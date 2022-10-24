@@ -48,10 +48,9 @@ Your team contract should probably include these elements. Feel free to remove o
 
    Have a face-to-face meeting being transparent, but respectful when confronting a member.
 
-
 7. What do we do when we disagree? What approach to conflict to we all agree to uphold?
 
-   TODO: discuss and document here
+   The best approach is to respectfully disagree, and to not needlessly debate. We should also understand that everything we are saying is to make the project better and improve upon what we already have.
 
 8. What are our procedures for re-visiting this contract?
 
