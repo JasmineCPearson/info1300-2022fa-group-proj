@@ -60,7 +60,7 @@ Your team contract should probably include these elements. Feel free to remove o
 
    **Tip:** Not everything in life is about work. Sometimes it is important to celebrate too. Consider grabbing a coffee or ice cream at the completion of your project to celebrate!
 
-   TODO: discuss and document here
+   We could grab dinner together after the meeting on Monday from 5:30-6:30.
 
 TODO: what else belongs in your team's contract?
 
