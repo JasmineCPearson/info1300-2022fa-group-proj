@@ -149,6 +149,8 @@ TODO: explain how your proposed website is the right "size" for this project: no
 
 We will meet Saturdays, Mondays, and Tuesdays weekly in person to work on the project. If anyone has free time and wants to work on it, they will let the group chat know and everyone should remember to pull.
 
+Milestone 2: Have it (mostly) done on Tuesday, 11/15, go to office hours if we have to, and then submit a rough draft. On Wednesday, 11/16, Amy will submit the finalized version.
+
 When we do example websites, each person will pick a website (not too similar) and write about it in the design journey.
 
 User Interview Process:
