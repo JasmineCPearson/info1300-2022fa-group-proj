@@ -62,7 +62,9 @@ Your team contract should probably include these elements. Feel free to remove o
 
    We could grab dinner together after the meeting on Monday from 5:30-6:30.
 
-TODO: what else belongs in your team's contract?
+What else belongs in your team's contract?
+
+Don't make anyone make inferior, everyone's idea is valuable and respected.
 
 ## Using your Contract
 
