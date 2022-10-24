@@ -154,6 +154,7 @@ When we do example websites, each person will pick a website (not too similar) a
 User Interview Process:
 - We all come up questions
 - Inform the group of who you want to interview and a quick overview about who they are, before interviewing them
+- Interview them and update notes on your own time and put it in design journey -- ALWAYS PULL BEFORE STARTING ANY WORK
 
 When we do card sorting, we will do it in person and each put our own ideas of card sorting.
 
