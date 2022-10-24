@@ -137,8 +137,7 @@ We plan to update the site so that it contains more accessible information regar
 > Explain why the website you will create for your client isn't too small and isn't too big.
 > Explain why you think it's the right size for this project.
 
-TODO: explain how your proposed website is the right "size" for this project: not too big, not too small.
-
+- This website is the right size for this project because everybody got at least one full content page to work on, we will divide the work equally using the navigation bar of the previous website. It's not too small because it hits every goal of the client, and it isn't too big for us to code content for.
 
 ## Plan/Schedule (Milestone 1)
 > Make a plan of when you will complete all parts of this assignment.
