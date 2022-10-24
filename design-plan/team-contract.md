@@ -39,10 +39,10 @@ Your team contract should probably include these elements. Feel free to remove o
 
    **Tip:** It's often helpful to think of **responsibilities** rather than roles here.
 
-   - One possible role is having someone who reminds when we are meeting
-   - Another role is having one or two people who go to office hours to ask questions that all group members may have
-   - One role is having someone type and send out action items for all the members
-   - Another role is proof-checking the design journey to make sure there is no spelling mistakes or anything of that nature
+   - One possible role is having someone who reminds when we are meeting (Jazz)
+   - Another role is having one or two people who go to office hours to ask questions that all group members may have (Maaya and Tiffany)
+   - One role is having someone type and send out action items for all the members (Tiffany)
+   - Another role is proof-checking the design journey to make sure there is no spelling mistakes or anything of that nature (Amy)
 
 6. How will we hold ourselves and one another accountable? What (exactly) will we say to a team member who appears not to be contributing equally? To a team member who fails to deliver what was promised?
 
