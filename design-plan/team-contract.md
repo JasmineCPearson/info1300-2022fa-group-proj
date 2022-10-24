@@ -32,7 +32,9 @@ Your team contract should probably include these elements. Feel free to remove o
 
 4. How will we communicate and work with our client?
 
-   TODO: discuss and document here
+   - Amy could reach out to Jason and we would meet on Saturdays/Sundays in late afternoons via zoom/ in person
+   - If its something minor, we could reach out digitally
+
 
 5. What roles will we create? Include a description of exactly what each role is responsible for. (**No "coder" or "designer" roles are permitted;** everyone must design and code.)
 
