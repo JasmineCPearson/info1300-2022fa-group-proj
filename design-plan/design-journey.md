@@ -147,8 +147,15 @@ TODO: explain how your proposed website is the right "size" for this project: no
 > Your plan should also include how and when you will assemble/create the sit's content.
 > **Tip:** Your team should plan to work ahead. This project really isn't feasible to complete the night before a deadline.
 
-TODO: your team's plan
+We will meet Saturdays, Mondays, and Tuesdays weekly in person to work on the project. If anyone has free time and wants to work on it, they will let the group chat know and everyone should remember to pull.
 
+When we do example websites, each person will pick a website (not too similar) and write about it in the design journey.
+
+User Interview Process:
+- We all come up questions
+- Inform the group of who you want to interview and a quick overview about who they are, before interviewing them
+
+When we do card sorting, we will do it in person and each put our own ideas of card sorting.
 
 ## Understanding Users (Milestone 2)
 
