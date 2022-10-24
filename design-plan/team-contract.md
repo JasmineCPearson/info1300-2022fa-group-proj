@@ -25,7 +25,9 @@ Your team contract should probably include these elements. Feel free to remove o
 
 3. By what means and how frequently will we meet or communicate?
 
-   TODO: discuss and document here
+   - Start each milestone on Sunday night (or maybe earlier if you want) and get it done by Tuesday.
+   - Don't prefer to meet Wednesdays, but anyone can feel free to look over it.
+   - Amy submits it
 
 4. How will we communicate and work with our client?
 
