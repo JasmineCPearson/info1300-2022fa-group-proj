@@ -28,6 +28,7 @@ Your team contract should probably include these elements. Feel free to remove o
    - Start each milestone on Sunday night (or maybe earlier if you want) and get it done by Tuesday.
    - Don't prefer to meet Wednesdays, but anyone can feel free to look over it.
    - Amy submits it
+   - Saturdays 12-2pm (somewhere on Central), Mondays 5:30-6:30pm, Tuesdays 4:30pm-5:30pm
 
 4. How will we communicate and work with our client?
 
