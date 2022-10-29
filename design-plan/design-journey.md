@@ -179,12 +179,11 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 
 2. What clubs have you joined at Cornell so far and how did you find out about them?
 
-3. If this was a club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+3. What did you specifically look for when you seeking out information about the clubs?
 
-4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+4. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
 
-5. Are you on the e-boards of any clubs? If so, what information do you think is important to communicate about your club to the general body members?
-
+5. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
 
 ...
 
