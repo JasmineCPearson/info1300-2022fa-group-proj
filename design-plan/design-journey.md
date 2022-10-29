@@ -280,11 +280,11 @@ Include two screenshots of the home page for each site: narrow and wide.
 
     ![TODO: wide screenshot description](TODO: wide screenshot path)
 
-3. <TODO: website url>
+3. <https://www.gcccornell.com/>
 
-    ![TODO: narrow screenshot description](TODO: narrow screenshot path)
+    ![GCC Narrow Screenshot](gcc-narrow.jpg)
 
-    ![TODO: wide screenshot description](TODO: wide screenshot path)
+    ![GCC Wide Screenshot](gcc-wide.jpeg)
 
 
 ### Example Website 1 Review (Milestone 2)
