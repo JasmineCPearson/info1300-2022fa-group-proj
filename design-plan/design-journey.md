@@ -179,7 +179,7 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 
 2. What clubs have you joined at Cornell so far?
 
-3. TODO: add your own question
+3. How did you find out about them?
 
 4. TODO: add your own question
 
