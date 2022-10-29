@@ -183,7 +183,9 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 
 4. TODO: add your own question
 
-5.
+5. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+
+6.
 ...
 
 n. What haven't I asked you today that you think would be valuable for me to know?
