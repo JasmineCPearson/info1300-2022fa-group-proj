@@ -187,8 +187,7 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 
 6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
 
-
-...
+(maaya u can add any extras)
 
 n. What haven't I asked you today that you think would be valuable for me to know?
 
