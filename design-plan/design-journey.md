@@ -268,11 +268,11 @@ Include two screenshots of the home page for each site: narrow and wide.
 
 **We'll refer to these are your "example websites."**
 
-1. <TODO: website url>
+1. <http://projecthopecornell.weebly.com/>
 
-    ![TODO: narrow screenshot description](TODO: narrow screenshot path)
+    ![Wide Screenshot of Project Hope Website](projecthope-narrow.jpeg)
 
-    ![TODO: wide screenshot description](TODO: wide screenshot path)
+    ![Wide Screenshot of Project Hope Website](projecthope-wide.png)
 
 2. <[website url](https://www.cornellfinancialanalysts.com/)>
 
