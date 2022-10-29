@@ -274,8 +274,7 @@ Include two screenshots of the home page for each site: narrow and wide.
 
     ![TODO: wide screenshot description](TODO: wide screenshot path)
 
-2. <[website url](https://www.cornellfinancialanalysts.com/)>
-
+2. <https://www.cornellfinancialanalysts.com/>
 
     ![Narrow image of CFA home page](design-plan/../cfa_narrow.png)
 
