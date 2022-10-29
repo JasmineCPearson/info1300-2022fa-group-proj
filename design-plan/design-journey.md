@@ -274,11 +274,12 @@ Include two screenshots of the home page for each site: narrow and wide.
 
     ![TODO: wide screenshot description](TODO: wide screenshot path)
 
-2. <TODO: website url>
+2. <[website url](https://www.cornellfinancialanalysts.com/)>
 
-    ![TODO: narrow screenshot description](TODO: narrow screenshot path)
 
-    ![TODO: wide screenshot description](TODO: wide screenshot path)
+    ![Narrow image of CFA home page](design-plan/../cfa_narrow.png)
+
+    ![Wide image of CFA home page](design-plan/../cfa_wide.png)
 
 3. <TODO: website url>
 
