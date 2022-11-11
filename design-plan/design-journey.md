@@ -348,7 +348,11 @@ The website also includes a form on the “contact” page collecting a list of 
 > Review the website you identified above. (1 paragraph)
 > In your review, include a discussion common design patterns and interactivity in the site.
 
-TODO: website reflection/critique
+The home page of the website greets its user with a photo with skyscapers that also says "Cornell Financial Analysts" in a professional font that is consistent accross different platforms. Both show their logo of a bull and also use dullish-blue and white as a theme. The website most likely uses these colors and the picutre of facing up to the skyscrapers to give the user the feeling of wallstreet, time square, or another place that is well-known for trade and success. The navigation bar contains a home page, an about page, a recruitment page, a members page, a note from our cofounder page, and a more page. On the home page, there is also a large "APPLY NOW" button as well as a contact us portion where the user can submit their name, email, and send a message to the club.
+
+Even though the webiste offers all of these things first glance, it ends up being a lot for the user to be suddenly introduced to, and it could contain more welcoming content such as a photo of the members in the club together or something else similar that would convey a welcoming feeling. Additionally, even though the website provides many navigation bars, it would most likely be better if they condensed their content because there is a lot of information to absorb in the navigation bar. Additionally, there could be better imagery in the recruitment schedule because it appears cluttered and ueses too much space with an unappealing text-to-background contrast. However, the website generally uses a familiar design, could use more imagery, but generally provides helpful content to its user.
+
+
 
 ### Example Website 3 Review (Milestone 2)
 
