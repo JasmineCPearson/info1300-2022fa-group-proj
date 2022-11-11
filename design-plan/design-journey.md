@@ -10,17 +10,17 @@ Be clear and concise in your writing. Bullets points are encouraged.
 
 **Everything, including images, must be visible in _Markdown: Open Preview_.** If it's not visible in the Markdown preview, then we can't grade it. We also can't give you partial credit either. **Please make sure your design journey should is easy to read for the grader;** in Markdown preview the question _and_ answer should have a blank line between them.
 
-
 ## Client (Milestone 1)
 
 ### Client Description (Milestone 1)
+
 > Tell us about your client. Who is your client?
 > Explain why your client meets the client rules in the project requirements.
 
 Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This client meets the client rules in the project requirements because it is a service organization on campus and is currently looking to update its Cornell Chapter website. After communication, our client understands that their goals could be accomplished by a static website and hence decided to remove the page that is password protected. Hence, our client fits the project requirement as they are looking to update a static website. None of the group members have a direct, personal connection to the organization hence none of the team members would be our client.
 
-
 ### Client Questionnaire (Milestone 1)
+
 > Develop a client questionnaire to learn more about your client and their goals.
 > You may use the questionnaire below, you may modify the questionnaire below, or you may create your own.
 
@@ -41,67 +41,71 @@ Our client is Alpha Phi Omega Gamma Chapter at Cornell University (APO). This cl
 8. What are your three favorite competitors or similar organizations' websites? Why?
 
 ### First Client Meeting Minutes/Notes (Milestone 1)
+
 > Include your notes/minutes from your first meeting with your client.
 
 1. Describe your organization and its purpose.
 
-    - APO Gamma Chapter is a co-ed service fraternity, but I think of it more as an organization. We're one of the biggest service orgs on campus.
-    - We're not really selective, anyone can rush and participate in a wide variety of service events and attend leadership workshops
-    - Meet a lot of people from all majors and backgrounds
+   - APO Gamma Chapter is a co-ed service fraternity, but I think of it more as an organization. We're one of the biggest service orgs on campus.
+   - We're not really selective, anyone can rush and participate in a wide variety of service events and attend leadership workshops
+   - Meet a lot of people from all majors and backgrounds
 
 2. What makes your organization and its services special or unique?
 
-    - (One of) the biggest service orgs on campus
-    - We're structured like a fraternity, so we have a first semester where rushees must complete certain
-    - Pledeges must separate into teams tow ork on a pledge group project together -> a way for them to get close with their pledge class and group leader
-    - In that first semester, they can meet eboard and other people in the fraternity
-    - Unlike other orgs where everyone starts on an equal footing
-    - Rushees and pledges have to do a bit more and get to know their PC and eboard better before joining the frat officially and going to whatever events they want.
+   - (One of) the biggest service orgs on campus
+   - We're structured like a fraternity, so we have a first semester where rushees must complete certain
+   - Pledeges must separate into teams tow ork on a pledge group project together -> a way for them to get close with their pledge class and group leader
+   - In that first semester, they can meet eboard and other people in the fraternity
+   - Unlike other orgs where everyone starts on an equal footing
+   - Rushees and pledges have to do a bit more and get to know their PC and eboard better before joining the frat officially and going to whatever events they want.
 
 3. Why are you looking for a new website or updating your existing site?
 
-    - Issue with current site: outdated information, look is not aesthetically pleasing
-    - Purpose: for people to learn more about APO, but not necessarily all the events we have
-    - We have a separate site that's not run by our chapter specifically (by the national org)
-      - I do think it would be better to incorporate what events we have
-      - Only people who joined and rushed have access to the national org website
-      - The outdated website doesn't feature upcoming and all events -> I want this to change for non-brothers to see what we're about and what we have (other than just pictures)
-    - But still an important event, for people who haven't joined yet and want to look
-    - A lot of the material is inaccessible?
-    - Website just looks like words and links, no layouts
-    - Want the website you redesign for us to be for people who are non brothers and might be interested in joining APO
-    - Generally, when recruiting, we feel that the outdated website lacks -> there are people who are in support of having more current events on the public website.
+   - Issue with current site: outdated information, look is not aesthetically pleasing
+   - Purpose: for people to learn more about APO, but not necessarily all the events we have
+   - We have a separate site that's not run by our chapter specifically (by the national org)
+     - I do think it would be better to incorporate what events we have
+     - Only people who joined and rushed have access to the national org website
+     - The outdated website doesn't feature upcoming and all events -> I want this to change for non-brothers to see what we're about and what we have (other than just pictures)
+   - But still an important event, for people who haven't joined yet and want to look
+   - A lot of the material is inaccessible?
+   - Website just looks like words and links, no layouts
+   - Want the website you redesign for us to be for people who are non brothers and might be interested in joining APO
+   - Generally, when recruiting, we feel that the outdated website lacks -> there are people who are in support of having more current events on the public website.
 
 4. Who do you want to visit your site? Who do you believe is your website's intended audience?
 
-    - People who haven't joined APO yet and are interested in it (Rushees)
+   - People who haven't joined APO yet and are interested in it (Rushees)
 
 5. When visiting your site, what actions do you want your visitors to take?
 
-    - For non-APO members, I want them to be able to easily find out what happens during rush (expectations, requirements)
-    - Find information on how to officially join and become a pledge
+   - For non-APO members, I want them to be able to easily find out what happens during rush (expectations, requirements)
+   - Find information on how to officially join and become a pledge
+
 6. What are your goals for this site?
-    - Non-brothers & pledges, so they can get a good idea of what our chapter does
-    - We also want current brothers to find it useful for meeting minutes and to be more motivated to update it
-      - An open space for active members to record what's happening in the org
-    - Want the website to look more aesthetically pleasing and make it easier to find where everything is (accessible & useful), having a reasoning behind why content is there and where it is
+
+   - Non-brothers & pledges, so they can get a good idea of what our chapter does
+   - We also want current brothers to find it useful for meeting minutes and to be more motivated to update it
+     - An open space for active members to record what's happening in the org
+   - Want the website to look more aesthetically pleasing and make it easier to find where everything is (accessible & useful), having a reasoning behind why content is there and where it is
 
 7. Is there a "feel" that you want for your site? Are there colors or imagery that you have in mind?
 
-    - APO's colors are gold and navy (but the gold is not very pretty)
-    - It's important to maintain the color scheme, but I feel like we can somewhat branch out
-      - Maybe keep the colors on the home page, but on the other pages we should have some more creative freedom because we're not the national website
+   - APO's colors are gold and navy (but the gold is not very pretty)
+   - It's important to maintain the color scheme, but I feel like we can somewhat branch out
+     - Maybe keep the colors on the home page, but on the other pages we should have some more creative freedom because we're not the national website
 
 8. What are your three favorite competitors or similar organizations' websites? Why?
 
-    - A lot of the other clubs might not have a national website, they do a lot of outreach via social media or campus groups
-    - National Red Cross
-    - Key Club
+   - A lot of the other clubs might not have a national website, they do a lot of outreach via social media or campus groups
+   - National Red Cross
+   - Key Club
 
 - Rushing: figuring out if you want to join
 - Pledging: when you complete a certain number of required events and writing a letter of intent
 
 ### Client Website (Milestone 1)
+
 > Tell us about the website that your client wants.
 > Tell us the purpose of the website and what it is all about.
 > Note: **If you are redesigning an existing website, give us the current URL and some screenshots of the current site.** (FireFox makes it easy to take a full screenshot of a page from the context menu (right click).)
@@ -112,16 +116,24 @@ Our client hopes to update the website for APO Cornell Chapter so that it would 
 Current URL: http://www.apogamma.org
 
 <!-- Source: http://www.apogamma.org/ -->
+
 ![Home Page](apo-home.jpeg)
+
 <!-- Source: http://www.apogamma.org/eb/eb-fa22/ -->
+
 ![Eboard Page](apo-fa22-board.jpeg)
+
 <!-- Source: http://www.apogamma.org/rush/ -->
+
 ![Rush Information Page](apo-recruitment.jpeg)
+
 <!-- Source: http://www.apogamma.org/alumni-spotlights/ -->
+
 ![Alumni Spotlight Page](apo-alumni-spotlight.jpeg)
 We plan to update the site so that it contains more accessible information regarding the organization, how to join, and who its members are (the community)--this is information that rushees and potential rushees are looking for. The current website contains password protected pages that current brothers (active members) have access to -- because the website we're building will be static, we plan to get rid of this section such that the website's main target audience is people who are interested in joining.
 
 ### Client Goals (Milestone 1)
+
 > Identify your client's goals for the website.
 > What kind of website do they want? What are their goals for the site?
 > There is no required number of goals. You need as many goals as necessary to reflect your client's desires.
@@ -131,8 +143,8 @@ We plan to update the site so that it contains more accessible information regar
 - Goal 3: The client wants the website to look more aesthetically pleasing and more welcoming to new possible members
 - Goal 4: The clients wants the website to be more appealing to new members also
 
-
 ### Client Website Scope (Milestone 1)
+
 > We want your project to be successful! It needs to be ambitious, but not too large.
 > A good rule-of-thumb is that you should have about 1 content-full page for each team member.
 > Explain why the website you will create for your client isn't too small and isn't too big.
@@ -143,6 +155,7 @@ This website is the right size for this project because everybody got at least o
 It's not too small because it contains all the necessary content that hits every goal of the client, and it isn't too big for us to code content for as each member is expected to contribute 6 hours to this project weekly.
 
 ## Plan/Schedule (Milestone 1)
+
 > Make a plan of when you will complete all parts of this assignment.
 > This plan is for your team. There is no required format. Format it so that it works for you!
 > Your plan should include when you will interview users and analyze their goals.
@@ -168,8 +181,8 @@ We will meet Saturdays, Mondays, and Tuesdays weekly in person to work on the pr
 
 You can use bullet points and lists, or full paragraphs, or a combo, whichever is appropriate. The writing should be solid draft quality, but it doesn't have to be fancy.
 
-
 ### User Interview Questions (Milestone 2)
+
 > Plan the user interview which you'll use to identify the goals of your site's audience.
 > You may use the interview template below and revise it as much as you desire.
 
@@ -193,8 +206,8 @@ n. What haven't I asked you today that you think would be valuable for me to kno
 
 **After the interview:** "This was really helpful. Thank you so much for agreeing to speak with me today. Have a great day!"
 
-
 ### Interview Notes (Milestone 2)
+
 > Interview at least 1 person for every member of your team from your audience.
 > Take notes and include those notes here. Make sure to include a brief description of each interviewee.
 > **Copy the interview questions above into each interviewee section below.**
@@ -205,24 +218,23 @@ n. What haven't I asked you today that you think would be valuable for me to kno
 Gina
 
 1. Please tell me a bit about yourself. You may omit any personal or private information. \
-My name is Gina and I’m a junior student studying Psychology and Sociology.
+   My name is Gina and I’m a junior student studying Psychology and Sociology.
 
 2. What clubs have you joined at Cornell so far and how did you find out about them? \
-CURB, Rho Psi, Psi Chi, APO, Smart is Strong Foundation.
-I found out about them mostly from clubfest or from friends who were already in these clubs.
+   CURB, Rho Psi, Psi Chi, APO, Smart is Strong Foundation.
+   I found out about them mostly from clubfest or from friends who were already in these clubs.
 
 3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find? \
-I’m very passionate about doing research and volunteering, so those are definitely the keywords when I start looking for joining clubs. I also relied on Instagram and Facebook a lot because they tend to post most of their information on social media.
+   I’m very passionate about doing research and volunteering, so those are definitely the keywords when I start looking for joining clubs. I also relied on Instagram and Facebook a lot because they tend to post most of their information on social media.
 
 4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable? \
-I don't know if this counts but most of them have an Instagram page. They post information about recruitment and event details so it’s very easy to find. I checked a few websites but I found that Instagram pages were more up to date so I just used them.
+   I don't know if this counts but most of them have an Instagram page. They post information about recruitment and event details so it’s very easy to find. I checked a few websites but I found that Instagram pages were more up to date so I just used them.
 
 5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)? \
-I think it’s mostly about where events take place. For example, when I was rushing for APO, the website said that one of the mandatory info session would take place at GSH, but they changed the location and the website wasn’t updated, so I had to end up emailing people on the eboard for details.
+   I think it’s mostly about where events take place. For example, when I was rushing for APO, the website said that one of the mandatory info session would take place at GSH, but they changed the location and the website wasn’t updated, so I had to end up emailing people on the eboard for details.
 
 6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone? \
-The website mostly contains information about people on the eboard, including recruitment chair, so I would just reach out to them.
-
+   The website mostly contains information about people on the eboard, including recruitment chair, so I would just reach out to them.
 
 **Interviewee 2:**
 
@@ -231,7 +243,6 @@ TODO: tell us a bit about your participant
 TODO: copy interview questions
 TODO: take notes inline with questions
 
-
 **Interviewee 3:**
 
 TODO: tell us a bit about your participant
@@ -239,42 +250,45 @@ TODO: tell us a bit about your participant
 TODO: copy interview questions
 TODO: take notes inline with questions
 
-
 TODO: add additional interviewees as needed
 
+**Interviewee 4:**
 
 ### Goals (Milestone 2)
+
 > Analyze your audience's goals from your notes above.
 > List each goal below. There is no specific number of goals required for this, but you need enough to do the job (Hint: It's more than 1 and probably more than 2).
 
-Goal 1: TODO: brief title
+Goal 1: Provide updated information about recruitment or rushing process
 
 - **Design Ideas and Choices** _How will you meet those goals in your design?_
-  - TODO: design ideas
+  - page dedicated to recruitment
+  - images of recruitment events
+  - section of information with important dates and times
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - TODO: rationale
+  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club.
 
-Goal 2: TODO: brief title
+Goal 2: Provide information about social events that can be used for networking
 
 - **Design Ideas and Choices** _How will you meet those goals in your design?_
-  - TODO: design ideas
+  - images of social events
+  - dates of social events
+  - location of the event
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - TODO: rationale
+  - These goals
 
-Goal 3: TODO: brief title
+Goal 3: Provide methods to reach out to members of the club
 
 TODO: design ideas and rationale
 
-
 TODO: add as many goals as needed
 
-
 ### Audience (Milestone 2)
+
 > Briefly explain your site's audience.
 > Be specific and justify why this audience is a **cohesive** group with regard to your website.
 
 TODO: site's _cohesive_ audience
-
 
 ## Website Design Exploration (Milestone 2)
 
@@ -286,24 +300,24 @@ Include two screenshots of the home page for each site: narrow and wide.
 
 1. <http://projecthopecornell.weebly.com/>
 
-    ![Wide Screenshot of Project Hope Website](projecthope-narrow.jpeg)
+   ![Wide Screenshot of Project Hope Website](projecthope-narrow.jpeg)
 
-    ![Wide Screenshot of Project Hope Website](projecthope-wide.png)
+   ![Wide Screenshot of Project Hope Website](projecthope-wide.png)
 
 2. <https://www.cornellfinancialanalysts.com/>
 
-    ![Narrow image of CFA home page](design-plan/../cfa_narrow.png)
+   ![Narrow image of CFA home page](design-plan/../cfa_narrow.png)
 
-    ![Wide image of CFA home page](design-plan/../cfa_wide.png)
+   ![Wide image of CFA home page](design-plan/../cfa_wide.png)
 
 3. <https://www.gcccornell.com/>
 
-    ![GCC Narrow Screenshot](gcc-narrow.jpg)
+   ![GCC Narrow Screenshot](gcc-narrow.jpg)
 
-    ![GCC Wide Screenshot](gcc-wide.jpeg)
-
+   ![GCC Wide Screenshot](gcc-wide.jpeg)
 
 ### Example Website 1 Review (Milestone 2)
+
 > Review the website you identified above. (1 paragraph)
 > In your review, include a discussion common design patterns and interactivity in the site.
 
@@ -312,26 +326,26 @@ Below the logo is the navigation bar with clear organization. The navigation bar
 Because this club involves a lot of activity planning and socials, a lot of photos are used to elaborate the content. In fact, there is a section called “photos” dedicated to demonstrating the club’s vibe and duties through imagery. On this page, photos are organized in different event albums, and all the event albums are listed as a gallery. When the audience clicks on an album, they could check all the photos of that event in gallery mode or they could click on the photo to view an enlarged version through a pop-up modal. This is a common design pattern as the audience would know that the photo gallery is clickable when they hover and expect a modal after clicking. Furthermore, to manage this large number of photos, for every page that contains multiple photos, a carousel with thumbnails is applied so that the audience could quickly scan through all the photos on the page and skip to any photo using the thumbnails. This familiar design pattern is very commonly seen as most of the websites needing to display various photos use this design as it allows the audience to see the details of a photo and get an idea of the overview of the entire photo collection at the same time. \
 The website also includes a form on the “contact” page collecting a list of interests and feedback. This is also a common design pattern because the form is very widely used in organization websites. It is an efficient way to collect information about visitors of the site and the rectangle input boxes are pretty self-explanatory.
 
-
 ### Example Website 2 Review (Milestone 2)
+
 > Review the website you identified above. (1 paragraph)
 > In your review, include a discussion common design patterns and interactivity in the site.
 
 TODO: website reflection/critique
 
-
 ### Example Website 3 Review (Milestone 2)
+
 > Review the website you identified above. (1 paragraph)
 > In your review, include a discussion common design patterns and interactivity in the site.
 
 This website contains a large hero image (GIF) of a city skyline with text saying "GCC Cornell University Chapter" on top of it. Although the hero image contributes to the urban and entrepreuerial aspect of the organization, it takes up a lot of space. For the navigation, the logo is on the left side of the page, and there are 7 pages to select (not including the Login page, which APO similarly has, but we will not be including). The pages are: Home, About, Members, Recruitment, Alumni, Connect, and Apply. These pages provide a lot of information about what the club is, who some of its members are, and how to join it. In particular, the Recruitment page includes a well-spaced out, easy to read, and visually pleasing timeline of the recruitment season. For example, for Coffee Chat events, the dates are bolded and in larger text, and there's a link to register for one right under the date. The Apply buttons are found throughout the website (ex: navigation, at the bottom of the Recruitment page), but I feel that they can be made more visible. The Apply Now button can be moved to the top of the Recruitment page (but below the images), and on the navigation bar, adding a border around it rather than underlining it would make it stand out more as a call to action. Another important part of an organization is its values and mission, which GCC does a good job of communicating under its About page. One part of the webpage that stands out is the section "Our Values". Under this heading, there are 3 boxes with the words "Mentorship", "Professional Excellence", and "Inclusivity" on each, but when you hover over them, the words are replaced by blurbs that explain how the organization exemplifies these values. This is a good way of adding interactivity and making efficient use of the website's space and information.
-
 
 ## Content Planning (Milestone 2)
 
 Plan your site's content.
 
 ### Your Site's Planned Content (Milestone 2)
+
 > List **all** the content you plan to include your website.
 > You should list all types of content you planned to include (i.e. text, photos, images, etc.)
 
@@ -340,24 +354,24 @@ Plan your site's content.
 - TODO: content 3
 - ...
 
-
 ### Content Justification (Milestone 2)
+
 > Explain (about a paragraph) why this content is the right content for your site's audience and how the content addresses their goals.
 
 TODO: justify your content decisions
 
-
 ## Information Architecture (Milestone 2)
 
 ### Content Organization (Milestone 2)
+
 > Document your **iterations** of card sorting here. You must have at least 2 iterations of card sorting.
 > Include photographic evidence of each iteration of card sorting **and** description of your thought process for each iteration.
 > Please physically sort cards; please don't try and do this digitally.
 
 TODO: photos and explanations of each iteration
 
-
 ### Final Content Organization (Milestone 2)
+
 > Which iteration of card sorting will you use for your website?
 
 TODO: tell us which iteration of card sorting you plan to use.
@@ -366,8 +380,8 @@ TODO: tell us which iteration of card sorting you plan to use.
 
 TODO: why does this organization make sense for your audience (not you)?
 
-
 ### Navigation (Milestone 2)
+
 > Please list the pages you will include in your website's navigation.
 
 - TODO: page 1
@@ -379,18 +393,18 @@ TODO: why does this organization make sense for your audience (not you)?
 
 TODO: explain why the pages name make sense to the audience.
 
-
 ## Visual Theme (Milestone 2)
+
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences. Note the theme you selected for your site and why it's appropriate for the audience and their goals.
 
 TODO: theme ideas, rationale, and final theme
-
 
 ## Design (Milestone 2)
 
 Document your site's layout.
 
 ## Interactivity Brainstorm (Milestone 2)
+
 > Using the audience goals you identified, brainstorm possible options for interactivity to enhance the functionality of the site while also assisting the audience with their goals.
 > Briefly explain idea each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
@@ -399,8 +413,8 @@ Document your site's layout.
 - TODO: interactivity idea 2
 - TODO: ...
 
-
 ### Layout Exploration (Milestone 2)
+
 > Iterate on your site's design through sketching.
 > Sketch both the narrow and wide versions of the site.
 > Here you are just exploring your layout ideas. You don't need to sketch every page.
@@ -409,8 +423,8 @@ Document your site's layout.
 
 TODO: layout exploration sketches + explanation
 
-
 ### Final Design (Milestone 2)
+
 > Include the final sketches for each of your pages.
 > **Include your final interactivity in your sketches.** Include annotations to explain what happens when the user takes an action with your interactivity.
 > The sketches must include enough detail that another 1300 student could implement them.
@@ -421,36 +435,35 @@ TODO: layout exploration sketches + explanation
 
 TODO: narrow sketches and explanation
 
-
 **Wide (Wide) Design:**
 
 TODO: wide sketches and explanation
 
-
 ### Design Rationale (Milestone 2)
+
 > Explain why your design is appropriate for your audience.
 > Specifically, why does your content organization, navigation, and site design/layout meet the goals of your users?
 > How did you employ **design patterns** to improve the familiarity of the site for your audience?
 
 TODO: 1 paragraph
 
-
 ## Interactivity Rationale (Milestone 2)
+
 > Describe the purpose of your proposed interactivity.
 > Provide a brief rationale explaining how your proposed interactivity addresses the goals of your site's audience and enhances their user experience.
 
 TODO: 1 paragraph
 
-
 ## Interactivity Plan (Milestone 2)
+
 > Now that you've designed your interactivity for your site, you need to plan how you will implement it.
 > Describe how you will implement the interactivity. This should be a complete plan that another 1300 student could use to implement the interactivity.
 > You should list the HTML elements, CSS classes, events, pseudocode, and the initial state.
 
 TODO: interactivity plan
 
-
 ## Client Feedback & Minutes (Milestone 2)
+
 > You should meet with your client again to obtain feedback on your design.
 > Provide a summary of the client's feedback and your meeting's minutes.
 
@@ -458,12 +471,12 @@ TODO: client feedback
 
 TODO: meeting minutes
 
-
 ## User Testing (Final Submission)
 
 **Conduct user testing with a minimum of 1 participant for every member of your team.**
 
 ### User Testing Tasks (Final Submission)
+
 > Plan out your user testing tasks before doing your user testing.
 > These must be actual user testing tasks.
 > **Tasks are not questions!**
@@ -476,88 +489,84 @@ TODO: meeting minutes
 
 TODO: add more tasks if necessary (a good rule of thumb is a task for every user goal)
 
-
 ### Participant 1 (Final Submission)
+
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-    TODO: tell us about the participant
-
+   TODO: tell us about the participant
 
 2. Does the user belong to your audience of the site?
 
-    > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
+   > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-    TODO: (Yes / No)
-
+   TODO: (Yes / No)
 
 ### Participant 1 -- Testing Notes (Final Submission)
+
 > When conducting user testing, you should take notes during the test.
 
 TODO: participant user test notes
-
 
 ### Participant 2 (Final Submission)
+
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-    TODO: tell us about the participant
-
+   TODO: tell us about the participant
 
 2. Does the user belong to your audience of the site?
 
-    > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
+   > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-    TODO: (Yes / No)
-
+   TODO: (Yes / No)
 
 ### Participant 2 -- Testing Notes (Final Submission)
+
 > When conducting user testing, you should take notes during the test.
 
 TODO: participant user test notes
 
-
 ### Participant 3 (Final Submission)
+
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-    TODO: tell us about the participant
-
+   TODO: tell us about the participant
 
 2. Does the user belong to your audience of the site?
 
-    > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
+   > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-    TODO: (Yes / No)
-
+   TODO: (Yes / No)
 
 ### Participant 3 -- Testing Notes (Final Submission)
+
 > When conducting user testing, you should take notes during the test.
 
 TODO: participant user test notes
-
 
 TODO: add more participants if necessary
 
-
 ## Website Revision Based on User Testing (Final Submission)
+
 > What changes did you make to your design based on user testing?
 
 TODO: explain the revisions to your website from user testing
 
-
 ## Grading (Final Submission)
 
 ### Collaborators (Final Submission)
+
 > List any persons you collaborated with on this project.
 
 TODO: list your collaborators
 
-
 ### Reference Resources (Final Submission)
+
 > Please cite any external resources you referenced in the creation of your project.
 > (i.e. W3Schools, StackOverflow, Mozilla, etc.)
 
