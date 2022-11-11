@@ -288,7 +288,7 @@ TODO: add as many goals as needed
 > Briefly explain your site's audience.
 > Be specific and justify why this audience is a **cohesive** group with regard to your website.
 
-TODO: site's _cohesive_ audience
+The audience of our website is Cornell undergraduate students who are interested in finding service opportunities. Since APO has a separate website for offical members and pledging members, the website we are building is specifically for people who have not joined APO yet, and hence we conclude our audience. This is a cohesive group of audience as they all belong to the Cornell undergraduate community and they share an interest in participating in community services. And this group of people share the goals of hoping learning more about rushing information, APO events and finding ways to reach out to current members.
 
 ## Website Design Exploration (Milestone 2)
 
