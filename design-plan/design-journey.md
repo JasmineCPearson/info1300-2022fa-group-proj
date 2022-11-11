@@ -266,7 +266,7 @@ Goal 1: Provide updated information about recruitment or rushing process
   - images of recruitment events
   - section of information with important dates and times
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club.
+  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club. This is because each design idea targets an aspect of information that is useful to the user. In addition, the images give the user an idea of what the recruitment process is like.
 
 Goal 2: Provide information about social events that can be used for networking
 
@@ -275,7 +275,7 @@ Goal 2: Provide information about social events that can be used for networking
   - dates of social events
   - location of the event
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These goals
+  - These design ideas and choices support the goal because they each target an aspect of social events that users may need to know. Having the dates front and center with the social events makes it easier for the user to go to those events and network. In addition, one user mentioned that the location was something that they had trouble finding, so having an updated version of the location on the website is helpful. Finally, having images gives the user insight into what the social events are like and will make them more likely to attend.
 
 Goal 3: Provide methods to reach out to members of the club
 
