@@ -279,7 +279,9 @@ Goal 2: Provide information about social events that can be used for networking
 
 Goal 3: Provide methods to reach out to members of the club
 
-TODO: design ideas and rationale
+- **Design Ideas and Choices**
+  - Contact page with emails of specific leaders within the club (ex: President, Recruitment Chair, etc)
+  - On Executive Board page, have a pop-up modal for each member that opens up to their introduction statement and ways to contact them (email, Linkedin). This modal appears after you click on their headshot.
 
 TODO: add as many goals as needed
 
