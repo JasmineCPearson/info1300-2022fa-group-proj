@@ -283,7 +283,7 @@ Goal 1: Provide updated information about recruitment or rushing process
   - images of recruitment events
   - section of information with important dates and times
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club.
+  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club. This is because each design idea targets an aspect of information that is useful to the user. In addition, the images give the user an idea of what the recruitment process is like.
 
 Goal 2: Provide information about social events that can be used for networking
 
@@ -292,11 +292,15 @@ Goal 2: Provide information about social events that can be used for networking
   - dates of social events
   - location of the event
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These goals
+  - These design ideas and choices support the goal because they each target an aspect of social events that users may need to know. Having the dates front and center with the social events makes it easier for the user to go to those events and network. In addition, one user mentioned that the location was something that they had trouble finding, so having an updated version of the location on the website is helpful. Finally, having images gives the user insight into what the social events are like and will make them more likely to attend.
 
 Goal 3: Provide methods to reach out to members of the club
 
-TODO: design ideas and rationale
+- **Design Ideas and Choices**
+  - Contact page with emails of specific leaders within the club (ex: President, Recruitment Chair, etc)
+  - On Executive Board page, have a pop-up modal for each member that opens up to their introduction statement and ways to contact them (email, Linkedin). This modal appears after you click on their headshot.
+- **Rationale and Additional Notes**
+  - These design ideas provide the user with necessary contact information. We decided to only focus on putting contact information for leaders in the organization, because they are the most direct sources of information regarding the club. The pop-up modal is a good idea because having the email and other contact in addition to the member introduction can make the webpage look crowded: adding interactivity and hiding this information until users click on a headshot therefore makes the website more visually pleasing.
 
 TODO: add as many goals as needed
 
@@ -305,7 +309,7 @@ TODO: add as many goals as needed
 > Briefly explain your site's audience.
 > Be specific and justify why this audience is a **cohesive** group with regard to your website.
 
-TODO: site's _cohesive_ audience
+The audience of our website is Cornell undergraduate students who are interested in finding service opportunities. Since APO has a separate website for offical members and pledging members, the website we are building is specifically for people who have not joined APO yet, and hence we conclude our audience. This is a cohesive group of audience as they all belong to the Cornell undergraduate community and they share an interest in participating in community services. And this group of people share the goals of hoping learning more about rushing information, APO events and finding ways to reach out to current members.
 
 ## Website Design Exploration (Milestone 2)
 
