@@ -238,10 +238,27 @@ Gina
 
 **Interviewee 2:**
 
-TODO: tell us a bit about your participant
+1. Please tell me a bit about yourself. You may omit any personal or private information.
+My name is Corvyn Register and I'm a freshman in the engineering school.
 
-TODO: copy interview questions
-TODO: take notes inline with questions
+2. What clubs have you joined at Cornell so far and how did you find out about them?
+URMC, HSP
+I found out about them at the cllub fair and through friends.
+
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+I look for social or networking events, more information about the recruitment process, and depending on the club, I look for coffee chats. It was hard to find contact information other than an email occassionally.
+
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+They do technically have websites, but they're not very helpful.
+
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+During the recruitment process for many of the business clubs, it was hard to find what we needed to know  and what the clubs were looking for from us during our interviews, and when talking to current club members.
+
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+Yes, to the official club's email address or to the person incharge of recruitment.
+
+n. What haven't I asked you today that you think would be valuable for me to know?
+N/A
 
 **Interviewee 3:**
 
