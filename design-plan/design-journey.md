@@ -299,6 +299,8 @@ Goal 3: Provide methods to reach out to members of the club
 - **Design Ideas and Choices**
   - Contact page with emails of specific leaders within the club (ex: President, Recruitment Chair, etc)
   - On Executive Board page, have a pop-up modal for each member that opens up to their introduction statement and ways to contact them (email, Linkedin). This modal appears after you click on their headshot.
+- **Rationale and Additional Notes**
+  - These design ideas provide the user with necessary contact information. We decided to only focus on putting contact information for leaders in the organization, because they are the most direct sources of information regarding the club. The pop-up modal is a good idea because having the email and other contact in addition to the member introduction can make the webpage look crowded: adding interactivity and hiding this information until users click on a headshot therefore makes the website more visually pleasing.
 
 TODO: add as many goals as needed
 
