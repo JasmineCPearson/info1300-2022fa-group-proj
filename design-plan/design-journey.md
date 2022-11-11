@@ -238,10 +238,27 @@ Gina
 
 **Interviewee 2:**
 
-TODO: tell us a bit about your participant
+1. Please tell me a bit about yourself. You may omit any personal or private information.
+My name is Corvyn Register and I'm a freshman in the engineering school.
 
-TODO: copy interview questions
-TODO: take notes inline with questions
+2. What clubs have you joined at Cornell so far and how did you find out about them?
+URMC, HSP
+I found out about them at the cllub fair and through friends.
+
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+I look for social or networking events, more information about the recruitment process, and depending on the club, I look for coffee chats. It was hard to find contact information other than an email occassionally.
+
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+They do technically have websites, but they're not very helpful.
+
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+During the recruitment process for many of the business clubs, it was hard to find what we needed to know  and what the clubs were looking for from us during our interviews, and when talking to current club members.
+
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+Yes, to the official club's email address or to the person incharge of recruitment.
+
+n. What haven't I asked you today that you think would be valuable for me to know?
+N/A
 
 **Interviewee 3:**
 
@@ -266,7 +283,7 @@ Goal 1: Provide updated information about recruitment or rushing process
   - images of recruitment events
   - section of information with important dates and times
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club.
+  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club. This is because each design idea targets an aspect of information that is useful to the user. In addition, the images give the user an idea of what the recruitment process is like.
 
 Goal 2: Provide information about social events that can be used for networking
 
@@ -275,11 +292,15 @@ Goal 2: Provide information about social events that can be used for networking
   - dates of social events
   - location of the event
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These goals
+  - These design ideas and choices support the goal because they each target an aspect of social events that users may need to know. Having the dates front and center with the social events makes it easier for the user to go to those events and network. In addition, one user mentioned that the location was something that they had trouble finding, so having an updated version of the location on the website is helpful. Finally, having images gives the user insight into what the social events are like and will make them more likely to attend.
 
 Goal 3: Provide methods to reach out to members of the club
 
-TODO: design ideas and rationale
+- **Design Ideas and Choices**
+  - Contact page with emails of specific leaders within the club (ex: President, Recruitment Chair, etc)
+  - On Executive Board page, have a pop-up modal for each member that opens up to their introduction statement and ways to contact them (email, Linkedin). This modal appears after you click on their headshot.
+- **Rationale and Additional Notes**
+  - These design ideas provide the user with necessary contact information. We decided to only focus on putting contact information for leaders in the organization, because they are the most direct sources of information regarding the club. The pop-up modal is a good idea because having the email and other contact in addition to the member introduction can make the webpage look crowded: adding interactivity and hiding this information until users click on a headshot therefore makes the website more visually pleasing.
 
 TODO: add as many goals as needed
 
