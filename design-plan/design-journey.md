@@ -202,10 +202,26 @@ n. What haven't I asked you today that you think would be valuable for me to kno
 
 **Interviewee 1:**
 
-TODO: tell us a bit about your participant
+Gina
 
-TODO: copy interview questions
-TODO: take notes inline with questions
+1. Please tell me a bit about yourself. You may omit any personal or private information. \
+My name is Gina and I’m a junior student studying Psychology and Sociology.
+
+2. What clubs have you joined at Cornell so far and how did you find out about them? \
+CURB, Rho Psi, Psi Chi, APO, Smart is Strong Foundation.
+I found out about them mostly from clubfest or from friends who were already in these clubs.
+
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find? \
+I’m very passionate about doing research and volunteering, so those are definitely the keywords when I start looking for joining clubs. I also relied on Instagram and Facebook a lot because they tend to post most of their information on social media.
+
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable? \
+I don't know if this counts but most of them have an Instagram page. They post information about recruitment and event details so it’s very easy to find. I checked a few websites but I found that Instagram pages were more up to date so I just used them.
+
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)? \
+I think it’s mostly about where events take place. For example, when I was rushing for APO, the website said that one of the mandatory info session would take place at GSH, but they changed the location and the website wasn’t updated, so I had to end up emailing people on the eboard for details.
+
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone? \
+The website mostly contains information about people on the eboard, including recruitment chair, so I would just reach out to them.
 
 
 **Interviewee 2:**
