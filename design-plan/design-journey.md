@@ -501,7 +501,8 @@ Document your site's layout.
 > Include some of your interactivity ideas in your sketches.
 > Provide an explanation for each sketch explaining the idea and the design patterns you are leveraging.
 
-TODO: layout exploration sketches + explanation
+#### Home Page
+
 
 ![Wide home Page](homeWide1.png)
 This is a wide image of the home page, this is in this format because this is a familar way that websites present its content to its users. This format is used by many static websites (text on the left and images on the right).
@@ -513,6 +514,24 @@ This is APO's website's initial design, its design is suited for a narrow screen
 
 
 ![Narrow home Page Image 2](homeNarrow2.png)
+
+
+#### E-Board Page
+Wide Layouts:
+![Layout design 1](sketch-eboard-wide-1.jpg).jpeg)
+This layout is inspired by the original APO website page. The title includes a photo of all the current E-board members and with the heading over it. The logo would be located in the top left corner and the navigation bar on the right creating a nice balance. Each E-board members have their own cell and the cells are listed as a gallery. The members are grouped according to their positions. Each cell is a clickable modal so that the audience could click onto the cells to check out the detailed information about the members.
+![Layout design 2](sketch-eboard-wide-2.jpg).jpeg)
+This design is very similar to design 1, but it positions all the member cells in the middle of the page instead of aligning them to the left. It might be a layout more suitable for desktop screen as it keep the audience's attention and sight in the middle of the screen and this centering makes the page seem less boring.
+![Layout design 3](sketch-eboard-wide-3.jpg).jpeg)
+This design enhances most of users' reading habit of starting from the left side of the page as almost all the elements are aligned to the left. This also creates an ordered feeling, making the page seems more professional.
+
+Narrow Layouts:
+![Layout design 1](sketch-eboard-narrow-1.jpg).jpeg)
+This layout uses the most common design pattern for mobile screens: a column navigation bar. To adapt the narrow phone screen, only one member's information and headshot is shown at a time on the page. In this way, the audience would not miss any information.
+![Layout design 2](sketch-eboard-narrow-2.jpg).jpeg)
+This design is inspiried by the original APO website. To resonate with design 1 of wide screen, the heading with a photo background is kept for consistency between narrow and wide screens. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
+![Layout design 3](sketch-eboard-narrow-3.jpg).jpeg)
+This design applies a scrolling layout that is used by many social media. This picture layout allows the audience to scan through and find what they are looking for much quicker than having an image one at a time. It provides an overview but the photos are kept at an appropriate size so that it wouldn't seem too small on mobile screens.
 
 ### Final Design (Milestone 2)
 
@@ -552,6 +571,32 @@ The purpose of the interactivity is to organize the information contained in the
 > You should list the HTML elements, CSS classes, events, pseudocode, and the initial state.
 
 TODO: interactivity plan
+
+```
+# Navigation: Drop-down menu for wide screen#
+when #abtus-nav is hovered (event):
+    remove .hidden from #abtus-sub
+when #alumni-nav is hovered (event):
+    remove .hidden from #alumni-sub
+
+# Modal for E-Boad#
+when #eb(name) is clicked (event):
+    remove .hidden from #m-eb(name)
+when #cancel-eb(name) is clicked (event):
+    add .hidden to #m-eb(name)
+
+# Modal for Family#
+when #fam(name) is clicked (event):
+    remove .hidden from #m-fam(name)
+when #cancel-fam(name) is clicked (event):
+    add .hidden to #m-fam(name)
+
+# Modal for Alumni Spotligh#
+when #alum(name) is clicked (event):
+    remove .hidden from #m-alum(name)
+when #cancel-alum(name) is clicked (event):
+    add .hidden to #m-alum(name)
+```
 
 ## Client Feedback & Minutes (Milestone 2)
 
