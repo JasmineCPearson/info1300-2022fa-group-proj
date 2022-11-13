@@ -400,6 +400,8 @@ Plan your site's content.
 - text about the fraternity
 - text and numbers detailing achievements (x service hours, x active brothers, x dollars raised)
 - information about the pillars (leadership,friendship, and service)
+- Join our Chapter (Heading)
+- Rush Information Session Image
 - images of recruitment events
 - images of social events or volunteering activities
 - dates of alumni events
@@ -434,7 +436,15 @@ This content is right for the site's audience for a few reasons. The images that
 > Include photographic evidence of each iteration of card sorting **and** description of your thought process for each iteration.
 > Please physically sort cards; please don't try and do this digitally.
 
-TODO: photos and explanations of each iteration
+#### Iteration 1
+![Iteration 1](iteration1.jpeg)
+
+#### Iteration 2
+![Iteration 2](iteration2.jpeg)
+
+#### Iteration 3
+![Iteration 3](iteration3.jpeg)
+
 
 ### Final Content Organization (Milestone 2)
 
