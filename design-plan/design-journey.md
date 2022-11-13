@@ -542,6 +542,10 @@ The purpose of the interactivity is to organize the information contained in the
 
 TODO: interactivity plan
 
+```
+When you click
+```
+
 ## Client Feedback & Minutes (Milestone 2)
 
 > You should meet with your client again to obtain feedback on your design.
