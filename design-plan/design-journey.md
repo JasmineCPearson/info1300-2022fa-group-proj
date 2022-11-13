@@ -522,7 +522,7 @@ TODO: wide sketches and explanation
 > Specifically, why does your content organization, navigation, and site design/layout meet the goals of your users?
 > How did you employ **design patterns** to improve the familiarity of the site for your audience?
 
-TODO: 1 paragraph
+The design is appropriate for the audience
 
 ## Interactivity Rationale (Milestone 2)
 
