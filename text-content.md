@@ -10,3 +10,14 @@ Members can develop their own personal skills and more about chapter operations 
 Alpha Phi Omega seeks to develop friendship and all members to develop a sense of brotherhood by shared experiences through understanding the fraternal history and goals of creating community.
 ## Service
 The chapter service program provides opportunities to develop social awareness, friendships and leadership skills.
+
+# Recruitment
+We welcome ALL who wish to serve to join our organization! We DO NOT haze. We DO NOT interview. In order to successfully rush, you must attend **1 Information Session, 1 Leadership workshop or 1 Fellowship event, 1 Service event, and submit a Letter of Intent.**
+If you have any questions, email us at **pledgemaster@apogamma.org** or **pledgeteam@apogamma**.org.
+
+## Rush Schedule
+### Thursday, 9/8
+**Information Session**
+- 5:00 PM
+- GSH 142
+-
