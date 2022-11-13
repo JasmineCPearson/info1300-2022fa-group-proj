@@ -525,7 +525,7 @@ TODO: wide sketches and explanation
 > Specifically, why does your content organization, navigation, and site design/layout meet the goals of your users?
 > How did you employ **design patterns** to improve the familiarity of the site for your audience?
 
-The design is appropriate for the audience
+The design is appropriate for the audience because it organizes content in an efficient manner. We do this in a method where we include all the content that is important to the audience's goals without overwhelming them with information and images. In addition, having images in the layout we have them in gives the audience visual insight into the website. The navigation bar is also in a very accesible manner where the user is familiar with it and can easily navigate to other pages without a problem. Specifically, we have a drop down menu that incorporates all the content and organizes it in a well-known manner. The modals also organize content and provide insight into the fraternity. But more importantly, it is a familair design. We got inspiration to use it from the GCC website we listed earlier. Therefore, the audience is used to seeing modals and are familair with using it.
 
 ## Interactivity Rationale (Milestone 2)
 
