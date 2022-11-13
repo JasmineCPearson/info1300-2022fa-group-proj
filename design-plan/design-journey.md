@@ -200,8 +200,6 @@ You can use bullet points and lists, or full paragraphs, or a combo, whichever i
 
 6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
 
-(maaya u can add any extras)
-
 n. What haven't I asked you today that you think would be valuable for me to know?
 
 **After the interview:** "This was really helpful. Thank you so much for agreeing to speak with me today. Have a great day!"
@@ -262,12 +260,26 @@ N/A
 
 **Interviewee 3:**
 
-TODO: tell us a bit about your participant
+1. Please tell me a bit about yourself. You may omit any personal or private information.
+   My name is Grace and I'm a freshman studying AEM in Dyson. I'm from NYC.
 
-TODO: copy interview questions
-TODO: take notes inline with questions
+2. What clubs have you joined at Cornell so far and how did you find out about them?
+   I joined KASA, which I found out about from friends who are current students and in the club. Also found out more about them through their Instagram account and Club Fest.
+   I also tried applying to business clubs and organizations like GCC and PCT, which I found out about through a Dyson-specific club event.
 
-TODO: add additional interviewees as needed
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+   For social clubs like KASA, I usually look at what events they have, when and where they are. I also like to see who the E-board members are. For more professional clubs, I look at information about their recruitment process (like how to apply), details about their recruitment events, and how the club could benefit me (the alumni network, networking events they have, sponsors, etc).
+   I think it's hard to find ways to talk to the members of these clubs aside from going to their events in person. I feel like it's kinda awkward if I just stalk the Instagram pages to find the members and request fo follow them.
+
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+   I visited GCC and PCT's websites. They obviously had information about the rush or recruitment process and it was helpful to see resources for recruitment (interview tips, resume, coffee chat links, etc). Their E-board and member pages were also valuable because everyone had a small blurb about themselves, with their email there too.
+
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+   PCT had a lot of resources on recruitment and tips for interviews, but GCC didn't really have that. They had a rush timeline with the location and date of the events, but nothing much on the website about how to succeed in recruitment.
+
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+   Yes, they have their email on their websites and also have a Connect page.
+
 
 **Interviewee 4:**
 
@@ -309,7 +321,7 @@ TODO: add as many goals as needed
 > Briefly explain your site's audience.
 > Be specific and justify why this audience is a **cohesive** group with regard to your website.
 
-TODO: site's _cohesive_ audience
+The audience of our website is Cornell undergraduate students who are interested in finding service opportunities. Since APO has a separate website for offical members and pledging members, the website we are building is specifically for people who have not joined APO yet, and hence we conclude our audience. This is a cohesive group of audience as they all belong to the Cornell undergraduate community and they share an interest in participating in community services. And this group of people share the goals of hoping learning more about rushing information, APO events and finding ways to reach out to current members.
 
 ## Website Design Exploration (Milestone 2)
 
@@ -352,7 +364,11 @@ The website also includes a form on the “contact” page collecting a list of 
 > Review the website you identified above. (1 paragraph)
 > In your review, include a discussion common design patterns and interactivity in the site.
 
-TODO: website reflection/critique
+The home page of the website greets its user with a photo with skyscapers that also says "Cornell Financial Analysts" in a professional font that is consistent accross different platforms. Both show their logo of a bull and also use dullish-blue and white as a theme. The website most likely uses these colors and the picutre of facing up to the skyscrapers to give the user the feeling of wallstreet, time square, or another place that is well-known for trade and success. The navigation bar contains a home page, an about page, a recruitment page, a members page, a note from our cofounder page, and a more page. On the home page, there is also a large "APPLY NOW" button as well as a contact us portion where the user can submit their name, email, and send a message to the club.
+
+Even though the webiste offers all of these things first glance, it ends up being a lot for the user to be suddenly introduced to, and it could contain more welcoming content such as a photo of the members in the club together or something else similar that would convey a welcoming feeling. Additionally, even though the website provides many navigation bars, it would most likely be better if they condensed their content because there is a lot of information to absorb in the navigation bar. Additionally, there could be better imagery in the recruitment schedule because it appears cluttered and ueses too much space with an unappealing text-to-background contrast. However, the website generally uses a familiar design, could use more imagery, but generally provides helpful content to its user.
+
+
 
 ### Example Website 3 Review (Milestone 2)
 
