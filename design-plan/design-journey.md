@@ -485,8 +485,7 @@ Document your site's layout.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
 - drop down with the about page and alumni page
-- modal for e-board members
-- modal for members of families
+- modal for e-board members and members of families
 
 ### Layout Exploration (Milestone 2)
 
