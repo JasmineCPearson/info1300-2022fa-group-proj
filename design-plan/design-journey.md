@@ -465,10 +465,11 @@ TODO: why does this organization make sense for your audience (not you)?
 - About
 - Recruitment
 - Alumni
+- Gallery
 
 > Explain why the names of these pages make sense for your site's audience.
 
-These page names make sense for the site's audience because they each target a different pathway of information that is useful to the audience. Specifically, the about page provides information to the user who wants to learn more about the club. The recruitment page is important for the audience's goals because it groups content pertaining to recruitment together. Given that finding information about recruitment is a goal for the audience, this page is useful for the user. Finally, there is the alumni page for users who wish to learn more about past members and also the possible events that are available.
+These page names make sense for the site's audience because they each target a different pathway of information that is useful to the audience. Specifically, the about page provides information to the user who wants to learn more about the club. The recruitment page is important for the audience's goals because it groups content pertaining to recruitment together. Given that finding information about recruitment is a goal for the audience, this page is useful for the user. There is the alumni page for users who wish to learn more about past members and also the possible events that are available. The final page is gallery which includes a page dedicated to pictures of members and other images related to the fraternity. This makes sense for the site's audience because it gives the user visual insight into the fraternity and what they may encounter.
 
 ## Visual Theme (Milestone 2)
 
