@@ -460,14 +460,13 @@ TODO: why does this organization make sense for your audience (not you)?
 
 > Please list the pages you will include in your website's navigation.
 
-- TODO: page 1
-- TODO: page 2
-- TODO: page 3
-- ...
+- About
+- Recruitment
+- Alumni
 
 > Explain why the names of these pages make sense for your site's audience.
 
-TODO: explain why the pages name make sense to the audience.
+These page names make sense for the site's audience because they each target a different pathway of information that is useful to the audience. Specifically, the about page provides information to the user who wants to learn more about the club. The recruitment page is important for the audience's goals because it groups content pertaining to recruitment together. Given that finding information about recruitment is a goal for the audience, this page is useful for the user. Finally, there is the alumni page for users who wish to learn more about past members and also the possible events that are available.
 
 ## Visual Theme (Milestone 2)
 
@@ -486,8 +485,7 @@ Document your site's layout.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
 - drop down with the about page and alumni page
-- modal for e-board members
-- modal for members of families
+- modal for e-board members and members of families
 
 ### Layout Exploration (Milestone 2)
 
