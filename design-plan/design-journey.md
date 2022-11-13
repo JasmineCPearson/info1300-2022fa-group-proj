@@ -503,6 +503,28 @@ Document your site's layout.
 
 TODO: layout exploration sketches + explanation
 
+#### Home Page
+
+#### E-Board Page
+Wide Layouts:
+![Layout design 1](sketch-eboard-wide-1.jpg).jpeg)
+This layout is inspired by the original APO website page. The title includes a photo of all the current E-board members and with the heading over it. The logo would be located in the top left corner and the navigation bar on the right creating a nice balance. Each E-board members have their own cell and the cells are listed as a gallery. The members are grouped according to their positions. Each cell is a clickable modal so that the audience could click onto the cells to check out the detailed information about the members.
+![Layout design 2](sketch-eboard-wide-2.jpg).jpeg)
+This design is very similar to design 1, but it positions all the member cells in the middle of the page instead of aligning them to the left. It might be a layout more suitable for desktop screen as it keep the audience's attention and sight in the middle of the screen and this centering makes the page seem less boring.
+![Layout design 3](sketch-eboard-wide-3.jpg).jpeg)
+This design enhances most of users' reading habit of starting from the left side of the page as almost all the elements are aligned to the left. This also creates an ordered feeling, making the page seems more professional.
+
+Narrow Layouts:
+
+![Layout design 1](sketch-eboard-narrow-1.jpg).jpeg)
+This layout uses the most common design pattern for mobile screens: a column navigation bar. To adapt the narrow phone screen, only one member's information and headshot is shown at a time on the page. In this way, the audience would not miss any information.
+![Layout design 2](sketch-eboard-narrow-2.jpg).jpeg)
+This design is inspiried by the original APO website. To resonate with design 1 of wide screen, the heading with a photo background is kept for consistency between narrow and wide screens. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
+![Layout design 3](sketch-eboard-narrow-3.jpg).jpeg)
+This design applies a scrolling layout that is used by many social media. This picture layout allows the audience to scan through and find what they are looking for much quicker than having an image one at a time. It provides an overview but the photos are kept at an appropriate size so that it wouldn't seem too small on mobile screens.
+
+#### Rercuitment Page
+
 ### Final Design (Milestone 2)
 
 > Include the final sketches for each of your pages.
