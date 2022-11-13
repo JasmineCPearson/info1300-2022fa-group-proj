@@ -386,6 +386,7 @@ Plan your site's content.
 > List **all** the content you plan to include your website.
 > You should list all types of content you planned to include (i.e. text, photos, images, etc.)
 
+- [Text Content](text-content.md)
 - image of all the brothers in the fraternity
 - logo of fraternity
 - text about the fraternity
@@ -398,6 +399,14 @@ Plan your site's content.
 - logos of partners
 - timeline of recruitment with dates and times
 - text about alumni
+- button linking to Rush Interest Form
+- Image of all brothers (family)
+-  Families (7)
+  - Family Banner Images
+  - Family Blurb
+  - Button to their Instagram
+  - Fam Member Headshots
+
 
 ### Content Justification (Milestone 2)
 
