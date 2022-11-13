@@ -486,9 +486,8 @@ Document your site's layout.
 > Briefly explain idea each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
-- Drop down with the about page and alumni page
-- Modal for e-board members
-- Modal for members of families
+- drop down with the about page and alumni page; it enhances site's functionality because it organizes the content in a more efficient manner by grouping it a differently without overwhelming the user with content.
+- modal for e-board members and members of families; it enhance site's functionality because it gives a spotlight on members that the audience may want to reach out to while also organizing content for the site in a fun and interactive manner.
 
 ### Layout Exploration (Milestone 2)
 
