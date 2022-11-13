@@ -455,17 +455,17 @@ This iteration enhances the idea of subsections under broad topics. We divided t
 
 > Which iteration of card sorting will you use for your website?
 
-TODO: tell us which iteration of card sorting you plan to use.
+We are using the third iteration of card sorting.
 
 > Explain how the final organization of content is appropriate for your site's audiences.
 
-TODO: why does this organization make sense for your audience (not you)?
+This organization makes sense for the audience because we divided the content into 4 big sections: about us, recruitment, alumni, and gallery. Everything else (the content) is a sub-section where the content all relate to eachother. This makes it more convenient for the audience because it organizes the content in a more efficient manner. In addition, the audience is not overwhelmed by the amount of content that is there because of how it is organized.
 
 ### Navigation (Milestone 2)
 
 > Please list the pages you will include in your website's navigation.
 
-- About
+- About Us
 - Recruitment
 - Alumni
 - Gallery
