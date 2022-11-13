@@ -503,6 +503,17 @@ Document your site's layout.
 
 TODO: layout exploration sketches + explanation
 
+![Wide home Page](homeWide1.png)
+This is a wide image of the home page, this is in this format because this is a familar way that websites present its content to its users. This format is used by many static websites (text on the left and images on the right).
+
+![Wide home Page Image 2](homeWide2.png)
+This is APO's website's initial design, its design is suited for a narrow screen. However, it presents its content to its users in a way where it doesn't crowd the screen but it also takes up enough space to allow the user ot comprehend a lot of information about APO from an introducing standpoint.
+
+![Narrow home Page](homeNarrow1.png)
+
+
+![Narrow home Page Image 2](homeNarrow2.png)
+
 ### Final Design (Milestone 2)
 
 > Include the final sketches for each of your pages.
