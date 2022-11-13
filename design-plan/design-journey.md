@@ -280,8 +280,20 @@ N/A
 6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
    Yes, they have their email on their websites and also have a Connect page.
 
-
 **Interviewee 4:**
+
+1. Please tell me a bit about yourself. You may omit any personal or private information.
+
+2. What clubs have you joined at Cornell so far and how did you find out about them?
+   I joined
+
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
 
 ### Goals (Milestone 2)
 
@@ -313,8 +325,6 @@ Goal 3: Provide methods to reach out to members of the club
   - On Executive Board page, have a pop-up modal for each member that opens up to their introduction statement and ways to contact them (email, Linkedin). This modal appears after you click on their headshot.
 - **Rationale and Additional Notes**
   - These design ideas provide the user with necessary contact information. We decided to only focus on putting contact information for leaders in the organization, because they are the most direct sources of information regarding the club. The pop-up modal is a good idea because having the email and other contact in addition to the member introduction can make the webpage look crowded: adding interactivity and hiding this information until users click on a headshot therefore makes the website more visually pleasing.
-
-TODO: add as many goals as needed
 
 ### Audience (Milestone 2)
 
@@ -367,8 +377,6 @@ The website also includes a form on the “contact” page collecting a list of 
 The home page of the website greets its user with a photo with skyscapers that also says "Cornell Financial Analysts" in a professional font that is consistent accross different platforms. Both show their logo of a bull and also use dullish-blue and white as a theme. The website most likely uses these colors and the picutre of facing up to the skyscrapers to give the user the feeling of wallstreet, time square, or another place that is well-known for trade and success. The navigation bar contains a home page, an about page, a recruitment page, a members page, a note from our cofounder page, and a more page. On the home page, there is also a large "APPLY NOW" button as well as a contact us portion where the user can submit their name, email, and send a message to the club.
 
 Even though the webiste offers all of these things first glance, it ends up being a lot for the user to be suddenly introduced to, and it could contain more welcoming content such as a photo of the members in the club together or something else similar that would convey a welcoming feeling. Additionally, even though the website provides many navigation bars, it would most likely be better if they condensed their content because there is a lot of information to absorb in the navigation bar. Additionally, there could be better imagery in the recruitment schedule because it appears cluttered and ueses too much space with an unappealing text-to-background contrast. However, the website generally uses a familiar design, could use more imagery, but generally provides helpful content to its user.
-
-
 
 ### Example Website 3 Review (Milestone 2)
 
@@ -443,6 +451,8 @@ TODO: explain why the pages name make sense to the audience.
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences. Note the theme you selected for your site and why it's appropriate for the audience and their goals.
 
 TODO: theme ideas, rationale, and final theme
+The first theme is friendly and happy. This is
+The final theme that we chose is professional because it best fits the purpose of this site and the audience's goals. This is because the fraternity is trying to recruit members but also maintain a sense of
 
 ## Design (Milestone 2)
 
@@ -454,9 +464,9 @@ Document your site's layout.
 > Briefly explain idea each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
-- TODO: interactivity idea 1
-- TODO: interactivity idea 2
-- TODO: ...
+- drop down with the about page and alumni page
+- modal for e-board members
+- modal for members of families
 
 ### Layout Exploration (Milestone 2)
 
@@ -497,7 +507,7 @@ TODO: 1 paragraph
 > Describe the purpose of your proposed interactivity.
 > Provide a brief rationale explaining how your proposed interactivity addresses the goals of your site's audience and enhances their user experience.
 
-TODO: 1 paragraph
+The purpose of the interactivity is to organize the information contained in the website in a more efficient manner. Having a drop down menu groups content into a main heading where the user can then go through different pathways to find the content they need. For example, the about heading/page tells the user that this where information about the club, contact references, and other pieces of information that important to the foundation of the club are found. This content is then divided in the form of a drop down menu where the user can see the partners of the club or e-board members. In addition, the modal also makes it easier for the user to see content. At first, the modal gives the user a sneak-peek of the content, but when they click on it they can learn more about the e-board member or member of family. This is another way to organize content, but it also makes it more fun for the user to interact with the website. This is because they can click on stuff and the website they are looking at changes. This addresses the goals of the audience because all the interactivty focuses on organizing the content and matches the intended goals.
 
 ## Interactivity Plan (Milestone 2)
 
