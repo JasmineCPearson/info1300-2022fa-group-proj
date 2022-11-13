@@ -239,23 +239,23 @@ Gina
 **Interviewee 2:**
 
 1. Please tell me a bit about yourself. You may omit any personal or private information.
-My name is Corvyn Register and I'm a freshman in the engineering school.
+   My name is Corvyn Register and I'm a freshman in the engineering school.
 
 2. What clubs have you joined at Cornell so far and how did you find out about them?
-URMC, HSP
-I found out about them at the cllub fair and through friends.
+   URMC, HSP
+   I found out about them at the cllub fair and through friends.
 
 3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
-I look for social or networking events, more information about the recruitment process, and depending on the club, I look for coffee chats. It was hard to find contact information other than an email occassionally.
+   I look for social or networking events, more information about the recruitment process, and depending on the club, I look for coffee chats. It was hard to find contact information other than an email occassionally.
 
 4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
-They do technically have websites, but they're not very helpful.
+   They do technically have websites, but they're not very helpful.
 
 5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
-During the recruitment process for many of the business clubs, it was hard to find what we needed to know  and what the clubs were looking for from us during our interviews, and when talking to current club members.
+   During the recruitment process for many of the business clubs, it was hard to find what we needed to know and what the clubs were looking for from us during our interviews, and when talking to current club members.
 
 6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
-Yes, to the official club's email address or to the person incharge of recruitment.
+   Yes, to the official club's email address or to the person incharge of recruitment.
 
 n. What haven't I asked you today that you think would be valuable for me to know?
 N/A
@@ -370,16 +370,24 @@ Plan your site's content.
 > List **all** the content you plan to include your website.
 > You should list all types of content you planned to include (i.e. text, photos, images, etc.)
 
-- TODO: content 1
-- TODO: content 2
-- TODO: content 3
-- ...
+- image of all the brothers in the fraternity
+- logo of fraternity
+- text about the fraternity
+- text and numbers detailing achievements (x service hours, x active brothers, x dollars raised)
+- information about the pillars (leadership,friendship, and service)
+- images of recruitment events
+- images of social events or volunteering activities
+- dates of social events
+- text detailing location of events
+- logos of partners
+- timeline of recruitment with dates and times
+- text about alumni
 
 ### Content Justification (Milestone 2)
 
 > Explain (about a paragraph) why this content is the right content for your site's audience and how the content addresses their goals.
 
-TODO: justify your content decisions
+This content is right for the site's audience for a few reasons. The images that are included such as the brothers of the fraternity, recruitment, and social events all provide insight into the fraternity that text cannot typically provide. In addiiton, the images make the website more personable by having members of the fraternity.
 
 ## Information Architecture (Milestone 2)
 
