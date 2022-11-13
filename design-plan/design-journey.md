@@ -437,17 +437,19 @@ This content is right for the site's audience for a few reasons. The images that
 > Please physically sort cards; please don't try and do this digitally.
 
 #### Iteration 1
+
 ![Iteration 1](iteration1.jpeg)
 For this iteration, we grouped the content based on its topic and made each topic into a page. So we ended up with six pages: "Home", E-Board", "Philantrophy", "Family", "Recruitment", and "Alumni". This sorting is very straightforward.
 
 #### Iteration 2
+
 ![Iteration 2](iteration2.jpeg)
 In this iteration, we tried to add subsections under the main navigation by putting the E-Board and Family content together under "People". The subsections could elaborate on the content better.
 
 #### Iteration 3
+
 ![Iteration 3](iteration3.jpeg)
 This iteration enhances the idea of subsections under broad topics. We divided the content into four main sections: "About Us", "Recruitment", "Alumni", and "Gallery". Under "About Us", we included the E-Board, Partners, Family, and Philantrophy content. This organization is more precise for in terms of navigation as it has different degrees of organization.
-
 
 ### Final Content Organization (Milestone 2)
 
@@ -487,8 +489,8 @@ Document your site's layout.
 > Briefly explain idea each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
-- drop down with the about page and alumni page
-- modal for e-board members and members of families
+- drop down with the about page and alumni page; it enhances site's functionality because it organizes the content in a more efficient manner by grouping it a differently without overwhelming the user with content.
+- modal for e-board members and members of families; it enhance site's functionality because it gives a spotlight on members that the audience may want to reach out to while also organizing content for the site in a fun and interactive manner.
 
 ### Layout Exploration (Milestone 2)
 
