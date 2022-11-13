@@ -400,6 +400,8 @@ Plan your site's content.
 - text about the fraternity
 - text and numbers detailing achievements (x service hours, x active brothers, x dollars raised)
 - information about the pillars (leadership,friendship, and service)
+- Join our Chapter (Heading)
+- Rush Information Session Image
 - images of recruitment events
 - images of social events or volunteering activities
 - dates of alumni events
