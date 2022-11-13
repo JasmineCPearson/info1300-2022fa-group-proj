@@ -515,7 +515,6 @@ This design is very similar to design 1, but it positions all the member cells i
 This design enhances most of users' reading habit of starting from the left side of the page as almost all the elements are aligned to the left. This also creates an ordered feeling, making the page seems more professional.
 
 Narrow Layouts:
-
 ![Layout design 1](sketch-eboard-narrow-1.jpg).jpeg)
 This layout uses the most common design pattern for mobile screens: a column navigation bar. To adapt the narrow phone screen, only one member's information and headshot is shown at a time on the page. In this way, the audience would not miss any information.
 ![Layout design 2](sketch-eboard-narrow-2.jpg).jpeg)
@@ -565,7 +564,29 @@ The purpose of the interactivity is to organize the information contained in the
 TODO: interactivity plan
 
 ```
-When you click
+# Navigation: Drop-down menu for wide screen#
+when #abtus-nav is hovered (event):
+    remove .hidden from #abtus-sub
+when #alumni-nav is hovered (event):
+    remove .hidden from #alumni-sub
+
+# Modal for E-Boad#
+when #eb(name) is clicked (event):
+    remove .hidden from #m-eb(name)
+when #cancel-eb(name) is clicked (event):
+    add .hidden to #m-eb(name)
+
+# Modal for Family#
+when #fam(name) is clicked (event):
+    remove .hidden from #m-fam(name)
+when #cancel-fam(name) is clicked (event):
+    add .hidden to #m-fam(name)
+
+# Modal for Alumni Spotligh#
+when #alum(name) is clicked (event):
+    remove .hidden from #m-alum(name)
+when #cancel-alum(name) is clicked (event):
+    add .hidden to #m-alum(name)
 ```
 
 ## Client Feedback & Minutes (Milestone 2)
