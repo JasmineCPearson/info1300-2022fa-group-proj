@@ -437,14 +437,16 @@ This content is right for the site's audience for a few reasons. The images that
 > Please physically sort cards; please don't try and do this digitally.
 
 #### Iteration 1
+
 ![Iteration 1](iteration1.jpeg)
 
 #### Iteration 2
+
 ![Iteration 2](iteration2.jpeg)
 
 #### Iteration 3
-![Iteration 3](iteration3.jpeg)
 
+![Iteration 3](iteration3.jpeg)
 
 ### Final Content Organization (Milestone 2)
 
@@ -484,9 +486,9 @@ Document your site's layout.
 > Briefly explain idea each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
-- drop down with the about page and alumni page
-- modal for e-board members
-- modal for members of families
+- Drop down with the about page and alumni page
+- Modal for e-board members
+- Modal for members of families
 
 ### Layout Exploration (Milestone 2)
 
