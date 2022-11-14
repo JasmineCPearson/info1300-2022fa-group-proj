@@ -280,6 +280,9 @@ N/A
 6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
    Yes, they have their email on their websites and also have a Connect page.
 
+n. What haven't I asked you today that you think would be valuable for me to know?
+N/A
+
 **Interviewee 4:**
 
 1. Please tell me a bit about yourself. You may omit any personal or private information.
