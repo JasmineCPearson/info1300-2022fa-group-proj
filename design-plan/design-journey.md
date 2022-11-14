@@ -286,17 +286,25 @@ N/A
 **Interviewee 4:**
 
 1. Please tell me a bit about yourself. You may omit any personal or private information.
+   My name is [redacted] (did not want her name included). I am a junior studying biology.
 
-2. What clubs have you joined at Cornell so far and how did you find out about them?
-   I joined
+1. What clubs have you joined at Cornell so far and how did you find out about them?
+   I joined building ourselves through sisterhood and service , phi delta epsilon, and BOSS. I found out about them through word of mouth. I had friends in BOSS, so that is why I joined them. In addition, Phi delta epslion is the pre-professional frat for medicine, so I already knew about them.
 
-3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+1. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+   I struggled with finding information to join the club. But because I knew people in BOSS I was able to find out. I went to Phi De's website to find information on how to join, but they did not update their website. However,I just went to their instagram page and found everything I needed.
 
-4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+1. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+   Wanted to know their purpose, mission statement, and how can members help out the club
 
-5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+1. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+   There was not enough information about what you can and cannot do during recruitment. There was also not enough information about the final interview, so because I had never interviewed for a pre-professional club before I was very in the dark about what was going on. In the future, I would want more clarity about the recruitment process.
 
-6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+1. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+   There is a point of contact that is established once the recruitment process starts. They are usually the ones that email you. However, I was scared to reach out to them because I did not know if that would affect my application, so saying a piece about that would be very helpful. Phi De did have recruitment buddies that were very responsive.
+
+n. What haven't I asked you today that you think would be valuable for me to know?
+I think emphasizing the requirements needed to stay in a club is really important. In addition, highlighting the oppurtunitites to connect with other members is also really important.
 
 ### Goals (Milestone 2)
 
