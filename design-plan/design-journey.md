@@ -572,7 +572,8 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 TODO: narrow sketches and explanation
 
 <!--<!--Source: Sketch on Jasmine's ipad-->
-
+![Narrow Home](narrowHome.png)
+![Narrow Home and Menu](narrowHomeMenu.png)
 
 **Wide (Wide) Design:**
 
