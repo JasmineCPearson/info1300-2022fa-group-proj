@@ -517,22 +517,32 @@ This is APO's website's initial design, its design is suited for a narrow screen
 
 
 #### E-Board Page
-Wide Layouts:
-![Layout design 1](sketch-eboard-wide-1.jpg).jpeg)
+**Wide Layouts:**
+![Layout design 1](sketch-eboard-wide-1.jpg)
 This layout is inspired by the original APO website page. The title includes a photo of all the current E-board members and with the heading over it. The logo would be located in the top left corner and the navigation bar on the right creating a nice balance. Each E-board members have their own cell and the cells are listed as a gallery. The members are grouped according to their positions. Each cell is a clickable modal so that the audience could click onto the cells to check out the detailed information about the members.
-![Layout design 2](sketch-eboard-wide-2.jpg).jpeg)
+![Layout design 2](sketch-eboard-wide-2.jpg)
 This design is very similar to design 1, but it positions all the member cells in the middle of the page instead of aligning them to the left. It might be a layout more suitable for desktop screen as it keep the audience's attention and sight in the middle of the screen and this centering makes the page seem less boring.
-![Layout design 3](sketch-eboard-wide-3.jpg).jpeg)
+![Layout design 3](sketch-eboard-wide-3.jpg)
 This design enhances most of users' reading habit of starting from the left side of the page as almost all the elements are aligned to the left. This also creates an ordered feeling, making the page seems more professional.
 
-Narrow Layouts:
-![Layout design 1](sketch-eboard-narrow-1.jpg).jpeg)
+**Narrow Layouts:**
+![Layout design 1](sketch-eboard-narrow-1.jpg)
 This layout uses the most common design pattern for mobile screens: a column navigation bar. To adapt the narrow phone screen, only one member's information and headshot is shown at a time on the page. In this way, the audience would not miss any information.
-![Layout design 2](sketch-eboard-narrow-2.jpg).jpeg)
+![Layout design 2](sketch-eboard-narrow-2.jpg)
 This design is inspiried by the original APO website. To resonate with design 1 of wide screen, the heading with a photo background is kept for consistency between narrow and wide screens. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
-![Layout design 3](sketch-eboard-narrow-3.jpg).jpeg)
+![Layout design 3](sketch-eboard-narrow-3.jpg)
 This design applies a scrolling layout that is used by many social media. This picture layout allows the audience to scan through and find what they are looking for much quicker than having an image one at a time. It provides an overview but the photos are kept at an appropriate size so that it wouldn't seem too small on mobile screens.
 
+#### Recruitment Page
+**Wide Layouts:**
+![Recruitment Wide Layout Design 1](sketch-recruitment-wide-1.jpeg)
+This layout takes inspiration from GCC's Recruitment Timeline section. There is more white space than lines and containers, providing a cleaner and more professional look. There is also contains a hero image of all the brothers at the top of the page. The link to the Rush Interest Form is found at the top of page (before the rush schedule) so that visitors see it immediately when visiting the Recruitment page.
+![Recruitment Wide Layout Design 2](sketch-recruitment-wide-2.jpeg)
+This layout considers adding more containers to make the rush schedule dates more distinct from each other. It also has a hero image, except this time, the heading "Fall 2022 Rush" is placed on top of it and the image will be darkened for better contrast (not shown in sketch).
+![Recruitment Wide Layout Design 3](sketch-recruitment-wide-3.jpeg)
+This layout is similar to Layout 2 in the way it presents the rush schedule, but instead of the link to the rush interest form being under the blurb, it is on top of the hero image in addition to the Fall 2022 Rush heading. This follows some common web design patterns for organizations that encourage visitors to join their organization with the "Join Us" button.
+
+**Narrow Layouts:**
 ### Final Design (Milestone 2)
 
 > Include the final sketches for each of your pages.
