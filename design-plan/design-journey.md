@@ -543,6 +543,11 @@ This layout considers adding more containers to make the rush schedule dates mor
 This layout is similar to Layout 2 in the way it presents the rush schedule, but instead of the link to the rush interest form being under the blurb, it is on top of the hero image in addition to the Fall 2022 Rush heading. This follows some common web design patterns for organizations that encourage visitors to join their organization with the "Join Us" button.
 
 **Narrow Layouts:**
+![Recruitment Narrow Layout Design 1](sketch-recruitment-narrow-1.jpeg)
+This layout is similar to the wide layout sketch 1 in that it contains more white space and appears less boxy. Since this is a narrow screen, the specific events and their times are moved under the date & location, as opposed to next to them. This is so that the user doesn't have to scroll horizontally for information. We also consider a hamburger button on the navigation to hide the navigation menu.
+![Recruitment Narrow Layout Design 2](sketch-recruitment-narrow-2.jpeg)
+This layout also has a hamburger button to hide and show the navigation menu, as it follows common design patterns for mobile websites. This layout is similar to the wide layout sketch 2 - it has the heading "Fall 2022 Rush" over the hero image, and puts each day in a box to make it more distinct.
+
 ### Final Design (Milestone 2)
 
 > Include the final sketches for each of your pages.
