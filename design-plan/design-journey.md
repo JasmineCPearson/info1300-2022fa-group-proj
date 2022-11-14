@@ -600,7 +600,7 @@ TODO: interactivity plan
 
 ```
 # Navigation: Drop-down menu for wide screen
-when #abtus-nav is hovered (event):
+when #about-nav is hovered (event):
     remove .hidden from #abtus-sub
 when #alumni-nav is hovered (event):
     remove .hidden from #alumni-sub
