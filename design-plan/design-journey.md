@@ -354,21 +354,21 @@ Include two screenshots of the home page for each site: narrow and wide.
 
 1. <http://projecthopecornell.weebly.com/>
 
-   ![Wide Screenshot of Project Hope Website](projecthope-narrow.jpeg)
+   ![Wide Screenshot of Project Hope Website](website-inspiration/projecthope-narrow.jpeg)
 
-   ![Wide Screenshot of Project Hope Website](projecthope-wide.png)
+   ![Wide Screenshot of Project Hope Website](website-inspiration/projecthope-wide.png)
 
 2. <https://www.cornellfinancialanalysts.com/>
 
-   ![Narrow image of CFA home page](design-plan/../cfa_narrow.png)
+   ![Narrow image of CFA home page](website-inspiration/cfa_narrow.png)
 
-   ![Wide image of CFA home page](design-plan/../cfa_wide.png)
+   ![Wide image of CFA home page](website-inspiration/cfa_wide.png)
 
 3. <https://www.gcccornell.com/>
 
-   ![GCC Narrow Screenshot](gcc-narrow.jpg)
+   ![GCC Narrow Screenshot](website-inspiration/gcc-narrow.jpg)
 
-   ![GCC Wide Screenshot](gcc-wide.jpeg)
+   ![GCC Wide Screenshot](website-inspirationgcc-wide.jpeg)
 
 ### Example Website 1 Review (Milestone 2)
 
