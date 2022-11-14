@@ -599,11 +599,25 @@ The purpose of the interactivity is to organize the information contained in the
 TODO: interactivity plan
 
 ```
-# Navigation: Drop-down menu for wide screen#
+# Navigation: Drop-down menu for wide screen
 when #abtus-nav is hovered (event):
     remove .hidden from #abtus-sub
 when #alumni-nav is hovered (event):
     remove .hidden from #alumni-sub
+
+# Navigation: Hamburger to side-bar menu for narrow screens
+when #button-hamburger is clicked:
+    if #button-hamburger is hidden:
+        remove .hidden from #sidebar
+    else:
+        add .hidden to #sidebar
+    add .hidden to #button-hamburger
+    remove .hidden from #button-close
+
+when #button-close is clicked:
+    add .hidden to #sidebar
+    add .hidden to #button-close
+    remove .hidden from #button-hamburger
 
 # Modal for E-Boad#
 when #eb(name) is clicked (event):
