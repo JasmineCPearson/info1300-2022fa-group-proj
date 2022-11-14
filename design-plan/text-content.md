@@ -117,7 +117,8 @@ Mascot: Manny the Jaguar
 # Recruitment
 We welcome ALL who wish to serve to join our organization! We DO NOT haze. We DO NOT interview. In order to successfully rush, you must attend **1 Information Session, 1 Leadership workshop or 1 Fellowship event, 1 Service event, and submit a Letter of Intent.**
 If you have any questions, email us at **pledgemaster@apogamma.org** or **pledgeteam@apogamma**.org.
-
+<!--Source: https://www.instagram.com/p/Bw-anJkHlUP/?utm_source=ig_web_copy_link -->
+[Recruitment Hero Image](recruitment.jpeg)
 ## Rush Schedule
 ### Thursday, 9/8
 **Information Session**
