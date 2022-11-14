@@ -571,9 +571,14 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 
 TODO: narrow sketches and explanation
 
+<!--<!--Source: Sketch on Jasmine's ipad-->
+
+
 **Wide (Wide) Design:**
 
 TODO: wide sketches and explanation
+<!--Source: Sketch on Jasmine's ipad-->
+![Wide Home](wideHome.png)
 
 ### Design Rationale (Milestone 2)
 
