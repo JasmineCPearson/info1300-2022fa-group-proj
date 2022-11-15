@@ -514,7 +514,6 @@ Document your site's layout.
 
 #### Home Page
 
-
 ![Wide home Page](homeWide1.png)
 This is a wide image of the home page, this is in this format because this is a familar way that websites present its content to its users. This format is used by many static websites (text on the left and images on the right).
 
@@ -523,11 +522,10 @@ This is APO's website's initial design, its design is suited for a narrow screen
 
 ![Narrow home Page](homeNarrow1.png)
 
-
 ![Narrow home Page Image 2](homeNarrow2.png)
 
-
 #### E-Board Page
+
 **Wide Layouts:**
 ![Layout design 1](sketch-eboard-wide-1.jpg)
 This layout is inspired by the original APO website page. The title includes a photo of all the current E-board members and with the heading over it. The logo would be located in the top left corner and the navigation bar on the right creating a nice balance. Each E-board members have their own cell and the cells are listed as a gallery. The members are grouped according to their positions. Each cell is a clickable modal so that the audience could click onto the cells to check out the detailed information about the members.
@@ -545,6 +543,7 @@ This design is inspiried by the original APO website. To resonate with design 1 
 This design applies a scrolling layout that is used by many social media. This picture layout allows the audience to scan through and find what they are looking for much quicker than having an image one at a time. It provides an overview but the photos are kept at an appropriate size so that it wouldn't seem too small on mobile screens.
 
 #### Recruitment Page
+
 **Wide Layouts:**
 ![Recruitment Wide Layout Design 1](sketch-recruitment-wide-1.jpeg)
 This layout takes inspiration from GCC's Recruitment Timeline section. There is more white space than lines and containers, providing a cleaner and more professional look. There is also contains a hero image of all the brothers at the top of the page. The link to the Rush Interest Form is found at the top of page (before the rush schedule) so that visitors see it immediately when visiting the Recruitment page.
@@ -571,7 +570,21 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 
 TODO: narrow sketches and explanation
 
+### Alumni
+
+![Alumni Spotlight Narrow](alumnispotlightnarrow.jpg)
+In the narrow version of the sketch we see that there is a div container that contains all the content pertaining to the possible alumni. This is then covered by the drop down menu that is able to be clicked.
+![Upcoming Events Narrow](upcomingeventsnarrow.jpg)
+The upcoming events narrow version is a page that flows vertically and contains paragraphs and heading 2 to structure the page.
+
 **Wide (Wide) Design:**
+
+### Alumni
+
+![Alumni Spotlight Wide](alumnispotlightwide.jpg)
+The wide design is arranged so that the alumni are side by side and arranged in a row. This is achieved by having a div class that organizes them into rows. There is also a modal that is associated with each alumni, so that when you click on the person a screen pop ups with more information about the person.
+![Upcoming Events Wide](upcomingeventswide.jpg)
+The upcoming events wide screen is very similar to the narrow version of the screen. The layout of the page does not change. The navigation bar shrinks to a button and then changes to a drop down when you click on it.
 
 TODO: wide sketches and explanation
 
