@@ -1,3 +1,127 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+}
 .hidden {
     display: none !important;
+}
+
+/*NAV STYLES*/
+nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    display:block;
+    max-width:200px;
+    padding-top: 20px;
+    padding-bottom:20px;
+    margin-left: 5%;
+}
+.hamburger:hover {
+    background-color:#4169e1;
+}
+.hamburger {
+    margin-right: 5%;
+    padding: 5px;
+    z-index: 2;
+}
+.hamburger .bar {
+    width:40px;
+    height:5px;
+    background-color:black;
+    margin: 6px 0;
+}
+/*SIDEBAR NAV STYLES*/
+.side-bar {
+    display:flex;
+    flex-direction: column;
+    background-color:white;
+    height: 100%;
+    width: 300px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 1;
+    overflow-x: hidden;
+    padding-top: 60px;
+    box-shadow: -5px 0 80px rgb(59, 59, 59);
+}
+.button-close {
+    align-items:center;
+    display: inline-block;
+    transform: rotate(45deg);
+    font-size: 60px;
+    margin-right: 5%;
+    padding: 5px;
+    z-index: 2;
+    color: black;
+    width: 40px;
+    height: 40px;
+}
+.button-close:hover {
+    color:#4169e1;
+}
+.sidebar-nav {
+    list-style:none;
+    display:flex;
+    flex-direction: column;
+    margin-top: 40%;
+}
+.sidebar-nav li {
+    display: inline-block;
+    padding: 5px 20px;
+    margin: 5% 0;
+}
+.sidebar-nav a {
+    text-decoration: none;
+    padding: 20px 10px;
+    color:rgb(47, 47, 47);
+}
+.sidebar-nav a:hover {
+    color:#4169e1;
+}
+/*HEADER STYLES*/
+.hero-container {
+    background: url(../images/recruitment.jpeg);
+    display:flex;
+    justify-content: center;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+/* .hero-container::before {
+    position: absolute;
+    content: "";
+    background-image: url(../images/recruitment.jpeg);
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+} */
+.hero-button {
+    border: solid;
+    border-color: white;
+    color: white;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+.hero-button:hover {
+    background-color: #183077;
+    border-color:#183077;
+}
+.hero-content {
+    text-align: center;
+    position: relative;
+    color: white;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+@media (min-width:800px) {
+
 }
