@@ -50,12 +50,15 @@ nav {
     box-shadow: -5px 0 80px rgb(59, 59, 59);
 }
 .button-close {
-    align-items:center;
-    display: inline-block;
-    transform: rotate(45deg);
+    /* align-items:center; */
+    /* display: inline-block; */
+    position: fixed;
+    top:0;
+    right:0;
     font-size: 60px;
-    margin-right: 5%;
-    padding: 5px;
+    /* margin-right: 5%; */
+    padding-right: 20px;
+    padding-top: 40px;
     z-index: 3;
     color: black;
     width: 40px;
@@ -70,11 +73,26 @@ nav {
     flex-direction: column;
     margin-top: 40%;
 }
-.sidebar-nav li {
-    display: inline-block;
-    padding: 20% 50%;
-    margin: 5% 0;
+
+.sidebar-nav ul {
+    display: flex;
+    flex-direction: column;
 }
+
+nav ul li {
+    display: block;
+    list-style-type: none;
+    text-align: left;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 1em;
+}
+
+.sidebar-nav ul li{
+    padding: 8px;
+    font-size: 15px;
+}
+
 .sidebar-nav a {
     text-decoration: none;
     padding: 20px 10px;
@@ -83,6 +101,17 @@ nav {
 .sidebar-nav a:hover {
     color:#4169e1;
 }
+
+#about-button, #alum-button {
+    background-color: transparent;
+    border:none;
+    font-size: 18px;
+}
+
+#about-button, #alum-button:hover {
+    cursor: pointer;
+}
+
 /*HEADER STYLES*/
 .hero-recruitment {
     background: url(../images/recruitment.jpeg);
