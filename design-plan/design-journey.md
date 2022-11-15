@@ -585,12 +585,25 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 **Narrow (Mobile) Design:**
 
 TODO: narrow sketches and explanation
+
+### E-Board
+![E-Board Narrow](final-sketches/eboard-narrow.jpg)
+<!--Source: (original work) Brown-Cheetah Group-->
+This design is inspiried by the original APO website and it matches with the wide screen design with similar heading design. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
+
+### Families
+![E-Board Narrow](final-sketches/families-narrow.jpg)
+<!--Source: (original work) Brown-Cheetah Group-->
+In this version of the Families page, all the content are centered in the middle to adapt most people's reading habit on mobile. The members of the families are present two at a time. In this way, the use of space is maximized but the photos are kept at an approriate size so that it wouldn't be too big or too small for the page. Because families are what people consider to join after they rush for APO, this page aims to get the audience a taste of how APO is organized and bonded internally, so no one would actually care much about getting to know all the members. This layout allows the audience to scan through the families quickly.
+
 ### Philanthropy
-![PHilanthropy Narrow](philanthropy-interactive-narrow.jpeg)
+![Philanthropy Narrow](philanthropy-interactive-narrow.jpeg)
+<!--Source: (original work) Brown-Cheetah Group-->
 In the narrow version of the Philanthropy page, the content is laid out vertically. Below the hero image with the heading "Philanthropy", there is a heading and text about the organization's philanthropy, followed by an image of him. Under that is a blockquote, more text, and links to their social media. We want to make their crowdfunding page stand out, so we put borders around it. For the past events, the events are laid out linearly with the event blurb under the event graphic. Everything is placed vertically so as to reduce the need for horizontal scroll.
 
 ### Recruitment
 ![Recruitment Narrow](recruitment-interactive-narrow.jpeg)
+<!--Source: (original work) Brown-Cheetah Group-->
 In the narrow version of the Recruitment page, the rush schedule layout is different so that instead of being next to the date and location, the event times and names are under. This is to get rid of the horizontal scroll.
 
 ### Alumni
@@ -604,16 +617,28 @@ The upcoming events narrow version is a page that flows vertically and contains 
 
 ### Gallery
 ![Gallery Narrow](gallery-interactive-narrow.jpeg)
+<!--Source: (original work) Brown-Cheetah Group-->
 The narrow version of the gallery is similar to the wide version in that it is just a collage of images. They are separated based on the year they were taken, with the most recent year at the top of the page.
 
 **Wide (Wide) Design:**
 
+### E-Board
+![E-Board Wide](final-sketches/eboard-wide.jpg)
+<!--Source: (original work) Brown-Cheetah Group-->
+This layout is inspired by the original APO website page. E-Board members are divided into groups according to their positions and each of them has a clickable cell which will expand into a modal containing their detailed introduction and contact method. The cells are located in the middle of the page and spaced evenly to keep the audience's attention in the middle of the screen.
+
+### Families
+![E-Board Wide](final-sketches/families-wide.jpg)
+This page inherits the layout of the E-Board page as it also has clickable member cells that would turn into a modal. Every other texts and link buttons are also put in the middle of the page to make the page more consistent. To enhance a professional feeling, the texts would be aligned to the left instead of centered
+
 ### Philanthropy
 ![Philanthropy Wide](philanthropy-interactive-wide.jpeg)
+<!--Source: (original work) Brown-Cheetah Group-->
 For the wide layout of Philanthropy, we have the picture of Nate Rand next to a blurb and quote about him. Under this, we have links to the social media accounts that visitors can follow to keep up with the philanthropy, and a callout to the crowdfunding page under it. The Past Events section is laid out in a large div container which has div containers for each event inside it. The events are split into two columns, and each consist of an image and a div for the event description.
 
 ### Recruitment
 ![Recruitment Wide](recruitment-interactive-wide.jpeg)
+<!--Source: (original work) Brown-Cheetah Group-->
 This layout is similar to the narrow screen in that the days of the schedule are distinguished by their own boxes, but instead of the time and event name being under the date and location, we have it next to it. This reduces the amount of vertical scrolling required to look through the rush schedule and makes efficient use of horizontal space on the wide screen.
 
 ### Alumni
@@ -627,6 +652,7 @@ The upcoming events wide screen is very similar to the narrow version of the scr
 
 ### Gallery
 ![Gallery Wide](gallery-interactive-wide.jpeg)
+<!--Source: (original work) Brown-Cheetah Group-->
 The wide version of the gallery is similar to the narrow version as the images are separated by year in different sections of the page. The images themselves are laid out in a collage or gallery style such that there are rows and columns.
 
 TODO: wide sketches and explanation
@@ -654,8 +680,8 @@ The purpose of the interactivity is to organize the information contained in the
 
 TODO: interactivity plan
 
-### Modal for E-Board Page
-![Modal for E-Board Page](interactivity-plan/eboard-modal.jpg)
+### Modal for E-Board, Families and Alumni Spotlight Page
+![Modal Interactivity Plan](interactivity-plan/modal.jpg)
 <!--Source: (original work) Brown-Cheetah Group-->
 
 
