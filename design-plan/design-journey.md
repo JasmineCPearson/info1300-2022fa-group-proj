@@ -585,6 +585,13 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 **Narrow (Mobile) Design:**
 
 TODO: narrow sketches and explanation
+### Philanthropy
+![PHilanthropy Narrow](philanthropy-interactive-narrow.jpeg)
+In the narrow version of the Philanthropy page, the content is laid out vertically. Below the hero image with the heading "Philanthropy", there is a heading and text about the organization's philanthropy, followed by an image of him. Under that is a blockquote, more text, and links to their social media. We want to make their crowdfunding page stand out, so we put borders around it. For the past events, the events are laid out linearly with the event blurb under the event graphic. Everything is placed vertically so as to reduce the need for horizontal scroll.
+
+### Recruitment
+![Recruitment Narrow](recruitment-interactive-narrow.jpeg)
+In the narrow version of the Recruitment page, the rush schedule layout is different so that instead of being next to the date and location, the event times and names are under. This is to get rid of the horizontal scroll.
 
 ### Alumni
 
@@ -595,7 +602,19 @@ In the narrow version of the sketch we see that there is a div container that co
 <!--Source: (original work) Brown-Cheetah Group-->
 The upcoming events narrow version is a page that flows vertically and contains paragraphs and heading 2 to structure the page.
 
+### Gallery
+![Gallery Narrow](gallery-interactive-narrow.jpeg)
+The narrow version of the gallery is similar to the wide version in that it is just a collage of images. They are separated based on the year they were taken, with the most recent year at the top of the page.
+
 **Wide (Wide) Design:**
+
+### Philanthropy
+![Philanthropy Wide](philanthropy-interactive-wide.jpeg)
+For the wide layout of Philanthropy, we have the picture of Nate Rand next to a blurb and quote about him. Under this, we have links to the social media accounts that visitors can follow to keep up with the philanthropy, and a callout to the crowdfunding page under it. The Past Events section is laid out in a large div container which has div containers for each event inside it. The events are split into two columns, and each consist of an image and a div for the event description.
+
+### Recruitment
+![Recruitment Wide](recruitment-interactive-wide.jpeg)
+This layout is similar to the narrow screen in that the days of the schedule are distinguished by their own boxes, but instead of the time and event name being under the date and location, we have it next to it. This reduces the amount of vertical scrolling required to look through the rush schedule and makes efficient use of horizontal space on the wide screen.
 
 ### Alumni
 
@@ -605,6 +624,10 @@ The wide design is arranged so that the alumni are side by side and arranged in 
 ![Upcoming Events Wide](final-sketches/upcomingeventswide.jpg)
 <!--Source: (original work) Brown-Cheetah Group-->
 The upcoming events wide screen is very similar to the narrow version of the screen. The layout of the page does not change. The navigation bar shrinks to a button and then changes to a drop down when you click on it.
+
+### Gallery
+![Gallery Wide](gallery-interactive-wide.jpeg)
+The wide version of the gallery is similar to the narrow version as the images are separated by year in different sections of the page. The images themselves are laid out in a collage or gallery style such that there are rows and columns.
 
 TODO: wide sketches and explanation
 
