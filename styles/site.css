@@ -20,7 +20,7 @@ nav {
     padding-bottom:20px;
     margin-left: 5%;
 }
-.hamburger:hover {
+.hamburger .bar:hover {
     background-color:#4169e1;
 }
 .hamburger {
@@ -44,7 +44,7 @@ nav {
     position: fixed;
     top: 0;
     right: 0;
-    z-index: 1;
+    z-index: 2;
     overflow-x: hidden;
     padding-top: 60px;
     box-shadow: -5px 0 80px rgb(59, 59, 59);
@@ -56,7 +56,7 @@ nav {
     font-size: 60px;
     margin-right: 5%;
     padding: 5px;
-    z-index: 2;
+    z-index: 3;
     color: black;
     width: 40px;
     height: 40px;
@@ -72,7 +72,7 @@ nav {
 }
 .sidebar-nav li {
     display: inline-block;
-    padding: 5px 20px;
+    padding: 20% 50%;
     margin: 5% 0;
 }
 .sidebar-nav a {
@@ -84,44 +84,40 @@ nav {
     color:#4169e1;
 }
 /*HEADER STYLES*/
-.hero-container {
+.hero-recruitment {
     background: url(../images/recruitment.jpeg);
+}
+.hero-container {
     display:flex;
     justify-content: center;
-    width: 100%;
+    max-width: 100%;
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
     position: relative;
+    z-index:1;
 }
-/* .hero-container::before {
-    position: absolute;
-    content: "";
-    background-image: url(../images/recruitment.jpeg);
-    top: 0px;
-    right: 0px;
-    bottom: 0px;
-    left: 0px;
-    background-size: cover;
-    background-repeat: no-repeat;
-} */
 .hero-button {
     border: solid;
     border-color: white;
     color: white;
-    padding: 5px 10px;
+    padding: 5% 10%;
     text-decoration: none;
+    margin-top: 80px;
 }
 .hero-button:hover {
     background-color: #183077;
     border-color:#183077;
 }
 .hero-content {
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center; */
     text-align: center;
     position: relative;
     color: white;
-    padding-top: 25px;
-    padding-bottom: 25px;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    z-index: 1;
 }
 
 /*MAIN STYLES*/
@@ -136,6 +132,7 @@ p {
     display: flex;
     flex-direction: column;
     padding: 20px;
+    align-items: center;
     text-align: center;
     margin-bottom: 40px;
 }
@@ -145,7 +142,21 @@ p {
     flex-direction: column;
     justify-content: center;
     padding: 10px 0;
+    width: 150px;
+}
+.event-name-time {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* text-align: left; */
 }
 @media (min-width:800px) {
 
+    .hero-content h1 {
+        font-size:xx-large;
+    }
+    .hero-button {
+        font-size: larger;
+        /* margin-top: 20%; */
+    }
 }
