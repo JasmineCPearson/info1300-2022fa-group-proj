@@ -592,7 +592,7 @@ TODO: narrow sketches and explanation
 This design is inspiried by the original APO website and it matches with the wide screen design with similar heading design. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
 
 ### Families
-![E-Board Narrow](final-sketches/families-narrow.jpg)
+![Families](final-sketches/families-narrow.jpg)
 <!--Source: (original work) Brown-Cheetah Group-->
 In this version of the Families page, all the content are centered in the middle to adapt most people's reading habit on mobile. The members of the families are present two at a time. In this way, the use of space is maximized but the photos are kept at an approriate size so that it wouldn't be too big or too small for the page. Because families are what people consider to join after they rush for APO, this page aims to get the audience a taste of how APO is organized and bonded internally, so no one would actually care much about getting to know all the members. This layout allows the audience to scan through the families quickly.
 
@@ -654,6 +654,15 @@ The upcoming events wide screen is very similar to the narrow version of the scr
 ![Gallery Wide](gallery-interactive-wide.jpeg)
 <!--Source: (original work) Brown-Cheetah Group-->
 The wide version of the gallery is similar to the narrow version as the images are separated by year in different sections of the page. The images themselves are laid out in a collage or gallery style such that there are rows and columns.
+
+
+### Home
+<!-- (original work) Brown-Cheetah Group-->
+![Home Wide](wideHome.png)
+
+<!-- (original work) Brown-Cheetah Group-->
+![Home Narrow](narrowHome.png)
+
 
 TODO: wide sketches and explanation
 
