@@ -213,8 +213,6 @@ n. What haven't I asked you today that you think would be valuable for me to kno
 
 **Interviewee 1:**
 
-Gina
-
 1. Please tell me a bit about yourself. You may omit any personal or private information. \
    My name is Gina and I’m a junior student studying Psychology and Sociology.
 
@@ -526,7 +524,7 @@ This is APO's website's initial design, its design is suited for a narrow screen
 
 #### E-Board Page
 
-**Wide Layouts:**
+**Wide Layouts:** \
 ![Layout design 1](sketch-eboard-wide-1.jpg)
 This layout is inspired by the original APO website page. The title includes a photo of all the current E-board members and with the heading over it. The logo would be located in the top left corner and the navigation bar on the right creating a nice balance. Each E-board members have their own cell and the cells are listed as a gallery. The members are grouped according to their positions. Each cell is a clickable modal so that the audience could click onto the cells to check out the detailed information about the members.
 ![Layout design 2](sketch-eboard-wide-2.jpg)
@@ -534,7 +532,7 @@ This design is very similar to design 1, but it positions all the member cells i
 ![Layout design 3](sketch-eboard-wide-3.jpg)
 This design enhances most of users' reading habit of starting from the left side of the page as almost all the elements are aligned to the left. This also creates an ordered feeling, making the page seems more professional.
 
-**Narrow Layouts:**
+**Narrow Layouts:** \
 ![Layout design 1](sketch-eboard-narrow-1.jpg)
 This layout uses the most common design pattern for mobile screens: a column navigation bar. To adapt the narrow phone screen, only one member's information and headshot is shown at a time on the page. In this way, the audience would not miss any information.
 ![Layout design 2](sketch-eboard-narrow-2.jpg)
@@ -679,9 +677,14 @@ when #cancel-alum(name) is clicked (event):
 > You should meet with your client again to obtain feedback on your design.
 > Provide a summary of the client's feedback and your meeting's minutes.
 
-TODO: client feedback
+- I like the professional theme.
+- It would be better to choose a muted yellow instead of a bright one. Since you are pursuing a professional vibe bright yellow seems not fit.
+- I actually think that aligning the E-Board to the left side would be better. Because considering the fact that for Exceutive section we got three positions but for Service we got like six, it would look less messy if you align them to the left instead of space from the center.
+- For the upcoming event, it would also be better to align them to the left side I guess.
+- I like the timeline idea of Rushing Schedule, that is clearer to read than what we got now.
+- The change of the menu on different screen sizes looks fancy.
 
-TODO: meeting minutes
+Meeting minutes: 23 mins
 
 ## User Testing (Final Submission)
 
