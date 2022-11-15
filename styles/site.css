@@ -57,12 +57,14 @@ nav {
     right:0;
     font-size: 60px;
     /* margin-right: 5%; */
-    padding-right: 20px;
+    padding-right: 60px;
     padding-top: 40px;
     z-index: 3;
     color: black;
     width: 40px;
     height: 40px;
+    background-color: transparent;
+    border:none;
 }
 .button-close:hover {
     color:#4169e1;
