@@ -571,15 +571,9 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 
 TODO: narrow sketches and explanation
 
-<!--<!--Source: Sketch on Jasmine's ipad-->
-![Narrow Home](narrowHome.png)
-![Narrow Home and Menu](narrowHomeMenu.png)
-
 **Wide (Wide) Design:**
 
 TODO: wide sketches and explanation
-<!--Source: Sketch on Jasmine's ipad-->
-![Wide Home](wideHome.png)
 
 ### Design Rationale (Milestone 2)
 
@@ -618,7 +612,7 @@ when #button-hamburger is clicked:
     else:
         add .hidden to #sidebar
     add .hidden to #button-hamburger
-    remove .hidden from #button-close
+    remove .hidden from #button-close-nav
 
 when #button-close is clicked:
     add .hidden to #sidebar
