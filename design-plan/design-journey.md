@@ -525,9 +525,11 @@ This is APO's website's initial design, its design is suited for a narrow screen
 
 ![Narrow home Page](layout-design/homeNarrow1.png)
 <!--Source: (original work) Brown-Cheetah Group-->
+This is a narrow version of APO's website that would fill the screen and missing space with more content so the user does not have to continuously swipe. However, it does take away the familiarity that the users are used to, and may require side swiping. It presents the achievements of APO, their pillars, and their welcome statement to people who are interested in rushing.
 
 ![Narrow home Page Image 2](layout-design/homeNarrow2.png)
 <!--Source: (original work) Brown-Cheetah Group-->
+This is another narrow version of APO's website that is more like the initial home page that allows the user to view all of the information in a column based version of the initial website. Similarly to the other narrow layout, it has the same content with the only difference being the way it presents itself.
 
 #### E-Board Page
 
@@ -659,6 +661,7 @@ The wide version of the gallery is similar to the narrow version as the images a
 ### Home
 <!-- (original work) Brown-Cheetah Group-->
 ![Home Wide](wideHome.png)
+The wide version of the home page is arranged so it's more of a narrow but organized foramt for users who want a quick and accessible way to find the information they are looking for
 
 <!-- (original work) Brown-Cheetah Group-->
 ![Home Narrow](narrowHome.png)
