@@ -50,15 +50,11 @@ nav {
     box-shadow: -5px 0 80px rgb(59, 59, 59);
 }
 .button-close {
-    /* align-items:center; */
-    /* display: inline-block; */
-    position: fixed;
-    top:0;
-    right:0;
+    display: inline-block;
+    margin-left: auto;
+    margin-right: 5%;
     font-size: 60px;
-    /* margin-right: 5%; */
-    padding-right: 20px;
-    padding-top: 40px;
+    padding: 20px;
     z-index: 3;
     color: black;
     width: 40px;
