@@ -121,6 +121,9 @@ nav ul li {
 .hero-recruitment {
     background: url(../images/recruitment.jpg);
 }
+.hero-philanthropy {
+    background: url(../images/philanthropy/philanthropy.png)
+}
 .hero-container {
     display:flex;
     justify-content: center;
@@ -156,6 +159,9 @@ nav ul li {
 }
 
 /*MAIN STYLES*/
+img {
+    max-width: 100%;
+}
 .text-center {
     text-align:center;
 }
@@ -262,17 +268,7 @@ h1 {
     margin-top: 0px;
     flex-grow: 2;
 }
-/* .event {
-    display:flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-evenly;
-} */
-/* .event-name-time {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-} */
+
 @media (min-width:800px) {
     nav {
         display:flex;
