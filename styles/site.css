@@ -13,6 +13,9 @@ nav {
     align-items: center;
     justify-content: space-between;
 }
+.nav-list {
+    display: none;
+}
 .logo {
     display:block;
     max-width:200px;
@@ -24,7 +27,7 @@ nav {
     background-color:#4169e1;
 }
 .hamburger {
-    margin-right: 5%;
+    margin-right: 60px;
     padding: 5px;
     z-index: 2;
 }
@@ -52,7 +55,9 @@ nav {
 .button-close {
     display: inline-block;
     margin-left: auto;
-    margin-right: 5%;
+    margin-right: 60px;
+    margin-top: 20px;
+    padding: 5px;
     font-size: 60px;
     padding: 20px;
     z-index: 3;
@@ -207,7 +212,7 @@ h1 {
     margin-left: auto;
     margin-right: auto;
 }
-.rush-day .event-date {
+.event-date {
     border: solid;
     border-color: black;
     display: flex;
@@ -221,6 +226,9 @@ h1 {
     flex-direction: row;
     align-items: center;
 }
+.event-times {
+    flex-grow: 1;
+}
 .event-times p {
     font-size: larger;
     color:#163286;
@@ -228,6 +236,8 @@ h1 {
 .event-names {
     text-align: left;
     margin-left: 40px;
+    margin-top: 0px;
+    flex-grow: 2;
 }
 /* .event {
     display:flex;
@@ -241,13 +251,49 @@ h1 {
     justify-content: center;
 } */
 @media (min-width:800px) {
-
+    nav {
+        display:flex;
+        flex-direction:row;
+        align-items: center;
+        justify-content: space-around;
+        font-size:larger;
+    }
+    /* .logo {
+        display:block;
+        max-width:200px;
+        padding-top: 20px;
+        padding-bottom:20px;
+    } */
+    .hamburger {
+        display:none;
+    }
+    .side-bar {
+        display:none;
+    }
+    .nav-list {
+        display:flex;
+        flex-direction:row;
+        justify-content: space-evenly;
+        list-style:none;
+    }
+    .nav-list li {
+        display:inline-block;
+        padding: 5px 20px;
+    }
+    .nav-list a {
+        text-decoration: none;
+        padding:20px 10px;
+        color:black;
+    }
+    .nav-list a:hover {
+        color:#4169e1;
+    }
     .hero-content h1 {
         font-size:xx-large;
     }
     .hero-button {
         font-size: larger;
-        /* margin-top: 20%; */
+        margin-top: 40px;
     }
     /*MAIN STYLES*/
     /*RECRUITMENT STYLES*/
