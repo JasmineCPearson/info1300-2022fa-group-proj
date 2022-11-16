@@ -149,7 +149,7 @@ nav ul li {
 
 .card {
     display: inline-block;
-    border: 1px solid #183077;
+    border: 1px solid #4169e1;
     border-radius: 0.2EM;
     text-align: center;
     padding: 0;
@@ -256,5 +256,58 @@ h1 {
     }
     .event-details {
         margin-left: 80px;
+    }
+
+    .card {
+        cursor: pointer;
+    }
+
+    .container {
+        background-color: rgba(0,0,0,0.7);
+        position: fixed;
+        inset:0;
+        z-index: 8;
+    }
+
+    .eb-modal {
+        z-index: 10;
+        padding: 15px;
+        max-width: 700px;
+        max-height: 500px;
+        margin: 0 auto;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        padding: 15px;
+        background-color: white;
+        border-radius: 0.3em;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .eb-modal img {
+        width: 200px;
+        height: 200px;
+        flex-grow: 1;
+        margin-right: 20px;
+    }
+
+    .eb-info {
+        text-align: left;
+        flex-grow: 2;
+        margin-left: 10px;
+    }
+
+    .modal {
+        position: absolute;
+        top: 10px;
+        right: 30px;
+        font-size: 35px;
+        z-index: 4;
+        padding: 10px 20px;
+        cursor: pointer;
+        border: none;
     }
 }
