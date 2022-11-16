@@ -1,11 +1,13 @@
 body {
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     line-height: 1.5em;
     padding-bottom: 100px;
 }
+
 main {
     padding: 0 20px;
 }
+
 .hidden {
     display: none !important;
 }
@@ -17,35 +19,41 @@ nav {
     align-items: center;
     justify-content: space-between;
 }
+
 .wide-nav {
     display: none;
 }
+
 .logo {
-    display:block;
-    max-width:200px;
+    display: block;
+    max-width: 200px;
     padding-top: 20px;
-    padding-bottom:20px;
+    padding-bottom: 20px;
     margin-left: 5%;
 }
+
 .hamburger .bar:hover {
-    background-color:#4169e1;
+    background-color: #4169e1;
 }
+
 .hamburger {
     margin-right: 60px;
     padding: 5px;
     z-index: 2;
 }
+
 .hamburger .bar {
-    width:40px;
-    height:5px;
-    background-color:black;
+    width: 40px;
+    height: 5px;
+    background-color: black;
     margin: 6px 0;
 }
+
 /*SIDEBAR NAV STYLES*/
 .side-bar {
-    display:flex;
+    display: flex;
     flex-direction: column;
-    background-color:white;
+    background-color: white;
     height: 100%;
     width: 300px;
     position: fixed;
@@ -56,6 +64,7 @@ nav {
     padding-top: 60px;
     box-shadow: -5px 0 80px rgb(59, 59, 59);
 }
+
 .button-close {
     display: inline-block;
     margin-left: auto;
@@ -69,12 +78,14 @@ nav {
     width: 40px;
     height: 40px;
 }
+
 .button-close:hover {
-    color:#4169e1;
+    color: #4169e1;
 }
+
 .sidebar-nav {
-    list-style:none;
-    display:flex;
+    list-style: none;
+    display: flex;
     flex-direction: column;
     margin-top: 40%;
 }
@@ -93,7 +104,7 @@ nav ul li {
     padding: 1em;
 }
 
-.sidebar-nav ul li{
+.sidebar-nav ul li {
     padding: 8px;
     font-size: 15px;
 }
@@ -101,19 +112,22 @@ nav ul li {
 .sidebar-nav a {
     text-decoration: none;
     padding: 20px 10px;
-    color:rgb(47, 47, 47);
-}
-.sidebar-nav a:hover {
-    color:#4169e1;
+    color: rgb(47, 47, 47);
 }
 
-#about-button, #alum-button {
+.sidebar-nav a:hover {
+    color: #4169e1;
+}
+
+#about-button,
+#alum-button {
     background-color: transparent;
-    border:none;
+    border: none;
     font-size: 18px;
 }
 
-#about-button, #alum-button:hover {
+#about-button,
+#alum-button:hover {
     cursor: pointer;
 }
 
@@ -121,18 +135,21 @@ nav ul li {
 .hero-recruitment {
     background: url(../images/recruitment.jpg);
 }
+
 .hero-philanthropy {
     background: url(../images/philanthropy/philanthropy.png)
 }
+
 .hero-container {
-    display:flex;
+    display: flex;
     justify-content: center;
     max-width: 100%;
     background-size: cover;
     background-position: center;
     position: relative;
-    z-index:1;
+    z-index: 1;
 }
+
 .hero-button {
     border: solid;
     border-color: white;
@@ -141,10 +158,12 @@ nav ul li {
     text-decoration: none;
     margin: 20px 2px;
 }
+
 .hero-button:hover {
     background-color: #d8b908;
-    border-color:#d8b908;
+    border-color: #d8b908;
 }
+
 .hero-content {
     display: flex;
     flex-direction: column;
@@ -162,9 +181,11 @@ nav ul li {
 img {
     max-width: 100%;
 }
+
 .text-center {
-    text-align:center;
+    text-align: center;
 }
+
 .button {
     display: inline-block;
     border: solid;
@@ -174,13 +195,16 @@ img {
     font-size: 1.25em;
     padding: 30px 40px;
 }
+
 .curved {
     border-radius: 60px;
 }
+
 .button:hover {
-    background-color:#5d6d9d;
-    color:white;
+    background-color: #5d6d9d;
+    color: white;
 }
+
 .card {
     display: inline-block;
     border: 1px solid #4169e1;
@@ -205,8 +229,8 @@ img {
 }
 
 .card h4 {
-    padding:0;
-    margin:0 0 20px 0;
+    padding: 0;
+    margin: 0 0 20px 0;
     text-transform: uppercase;
 }
 
@@ -221,12 +245,15 @@ h2 {
 .centered {
     text-align: center;
 }
+
 h1 {
     margin-top: 40px;
 }
+
 .red {
-    color:rgb(156, 0, 0);
+    color: rgb(156, 0, 0);
 }
+
 /*RECRUITMENT STYLES*/
 .rush-day {
     border: solid;
@@ -241,6 +268,7 @@ h1 {
     margin-left: auto;
     margin-right: auto;
 }
+
 .event-date {
     border: solid;
     border-color: black;
@@ -250,18 +278,22 @@ h1 {
     padding: 10px 0;
     width: 150px;
 }
+
 .event-details {
     display: flex;
     flex-direction: row;
     align-items: center;
 }
+
 .event-times {
     flex-grow: 1;
 }
+
 .event-times p {
     font-size: larger;
-    color:#163286;
+    color: #163286;
 }
+
 .event-names {
     text-align: left;
     margin-left: 40px;
@@ -271,12 +303,13 @@ h1 {
 
 @media (min-width:800px) {
     nav {
-        display:flex;
-        flex-direction:row;
+        display: flex;
+        flex-direction: row;
         align-items: center;
         justify-content: space-around;
-        font-size:larger;
+        font-size: larger;
     }
+
     /* .logo {
         display:block;
         max-width:200px;
@@ -284,32 +317,39 @@ h1 {
         padding-bottom:20px;
     } */
     .hamburger {
-        display:none;
+        display: none;
     }
+
     .side-bar {
-        display:none;
+        display: none;
     }
+
     .wide-nav {
-        display:flex;
-        flex-direction:row;
+        display: flex;
+        flex-direction: row;
         justify-content: space-between;
         margin: auto;
     }
+
     .nav-item {
         margin: auto 30px;
         padding: 20px 10px;
     }
+
     .nav-item p {
         margin: 0;
         padding: 20px 10px;
     }
+
     .nav-item p:hover {
-        background-color:rgb(231, 231, 231);
+        background-color: rgb(231, 231, 231);
     }
+
     .dropdown {
         position: relative;
         display: inline-block;
     }
+
     .dropdown-content {
         position: absolute;
         z-index: 2;
@@ -319,33 +359,39 @@ h1 {
         min-width: 160px;
         max-width: 400px;
     }
+
     .dropdown-content a {
         margin: 10px auto;
     }
+
     .wide-nav a {
-        display:inline-block;
+        display: inline-block;
         text-decoration: none;
         color: black;
     }
 
     .wide-nav a:hover {
-        color:#4169e1;
+        color: #4169e1;
     }
+
     .hero-content h1 {
-        font-size:3em;
+        font-size: 3em;
         flex-grow: 2;
     }
+
     .hero-button {
         font-size: larger;
         flex-grow: 1;
         margin: 20px 40px;
         width: 50%;
     }
+
     /*MAIN STYLES*/
     /*RECRUITMENT STYLES*/
     .rush-day {
         flex-direction: row;
     }
+
     .event-details {
         margin-left: 80px;
     }
@@ -355,13 +401,14 @@ h1 {
     }
 
     .container {
-        background-color: rgba(0,0,0,0.7);
+        background-color: rgba(0, 0, 0, 0.7);
         position: fixed;
-        inset:0;
+        inset: 0;
         z-index: 8;
     }
 
-    .eb-modal {
+    .eb-modal,
+    .alum-modal {
         z-index: 10;
         padding: 15px;
         max-width: 700px;
@@ -378,14 +425,16 @@ h1 {
         flex-direction: row;
     }
 
-    .eb-modal img {
+    .eb-modal img,
+    .alum-modal img {
         width: 200px;
         height: 200px;
         flex-grow: 1;
         margin-right: 20px;
     }
 
-    .eb-info {
+    .eb-info,
+    .alum-info {
         text-align: left;
         flex-grow: 2;
         margin-left: 10px;
