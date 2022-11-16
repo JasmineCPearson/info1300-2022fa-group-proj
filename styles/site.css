@@ -378,4 +378,13 @@ h1 {
         cursor: pointer;
         border: none;
     }
+
+    .famlogo {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .insbutton {
+        border: 1px solid black;
+    }
 }
