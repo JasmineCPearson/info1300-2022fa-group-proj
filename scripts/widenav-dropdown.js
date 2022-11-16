@@ -5,7 +5,7 @@ $("#abt-dropdown").hover(function() {
   });
 
 $("#alumni-dropdown").hover(function() {
-$("#alumni-menu").removeClass("hidden");
-}, function() {
-$("#alumni-menu").addClass("hidden");
+    $("#alumni-menu").removeClass("hidden");
+    }, function() {
+    $("#alumni-menu").addClass("hidden");
 });

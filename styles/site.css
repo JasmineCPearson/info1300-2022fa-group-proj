@@ -297,6 +297,14 @@ h1 {
     }
     .nav-item {
         margin: auto 30px;
+        padding: 20px 10px;
+    }
+    .nav-item p {
+        margin: 0;
+        padding: 20px 10px;
+    }
+    .nav-item p:hover {
+        background-color:rgb(231, 231, 231);
     }
     .dropdown {
         position: relative;
@@ -311,10 +319,12 @@ h1 {
         min-width: 160px;
         max-width: 400px;
     }
+    .dropdown-content a {
+        margin: 10px auto;
+    }
     .wide-nav a {
         display:inline-block;
         text-decoration: none;
-        padding: 20px 10px;
         color: black;
     }
 
