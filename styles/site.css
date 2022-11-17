@@ -206,6 +206,9 @@ img {
     color: white;
 }
 
+blockquote {
+    margin: 20px 10px;
+}
 .card {
     display: inline-block;
     border: 1px solid #4169e1;
@@ -257,7 +260,6 @@ h1 {
 .wide-two-column {
     display: flex;
     flex-direction: column;
-    justify-content: center;
 }
 .text-column {
     order: 1;
@@ -321,7 +323,16 @@ h1 {
     margin-top: 0px;
     flex-grow: 2;
 }
-
+figure {
+    margin:auto;
+}
+figcaption {
+    text-align: left;
+}
+.past-event {
+    width: 100%;
+    margin-bottom: 20px;
+}
 .famlogo {
     display: block;
     margin: 0 auto;
@@ -373,6 +384,9 @@ h1 {
 @media (min-width:800px) {
     body {
         font-size: larger;
+    }
+    main {
+        padding: 0 40px;
     }
     nav {
         display: flex;
@@ -468,7 +482,7 @@ h1 {
     }
     .text-column {
         order: 1;
-        flex-grow: 1;
+        flex-grow: 0.5;
     }
     .image-column {
         order: 2;
@@ -477,16 +491,29 @@ h1 {
         width: 100%;
     }
     .quote-box {
-        padding: 40px 0;
+        padding: 20px 0;
         font-size:x-large;
-        max-width: 75%;
-        margin-left: auto;
-        margin-right: auto;
+        max-width: 100%;
+        margin-left: 10px;
+        margin-right: 10px;
     }
     .buttons-group {
         flex-grow: 1;
         display: flex;
         justify-content: center;
+    }
+    .equal-columns {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .column1 {
+        flex-grow: 1;
+        max-width: 50%;
+        margin-right: 20px;
+    }
+    .column2 {
+        margin-left: 0px;
     }
     .rush-day {
         flex-direction: row;
