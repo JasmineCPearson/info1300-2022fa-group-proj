@@ -757,10 +757,12 @@ when #cancel-alum(name) is clicked (event):
 
 - I like the professional theme.
 - It would be better to choose a muted yellow instead of a bright one. Since you are pursuing a professional vibe bright yellow seems not fit.
-- I actually think that aligning the E-Board to the left side would be better. Because considering the fact that for Exceutive section we got three positions but for Service we got like six, it would look less messy if you align them to the left instead of space from the center.
+- I  think that aligning the E-Board to the left side might be better. Because considering the fact that for Exceutive section we got three positions but for Service we got like six, it would look less messy if you align them to the left instead of space from the center. But if the rectangles could be aligned I think would be fine, I'm just concerned that it might look messy.
 - For the upcoming event, it would also be better to align them to the left side I guess.
 - I like the timeline idea of Rushing Schedule, that is clearer to read than what we got now.
 - The change of the menu on different screen sizes looks fancy.
+
+Meeting's minutes: 23 min
 
 
 ## User Testing (Final Submission)

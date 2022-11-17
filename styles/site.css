@@ -301,6 +301,54 @@ h1 {
     flex-grow: 2;
 }
 
+.famlogo {
+    display: block;
+    margin: 0 auto;
+}
+
+.insbutton {
+    text-align: center;
+}
+
+.insbutton a {
+    text-decoration: none;
+    padding: 15px 23px;
+    color: white;
+    border-radius: 0.3em;
+}
+
+.insbutton:hover {
+    cursor: pointer;
+}
+
+#marvels-button {
+    background-color:#f30000;
+}
+
+#legends-button {
+    background-color:#ff5c00;
+}
+
+#supers-button {
+    background-color:#ffb800;
+}
+
+#incredibles-button {
+    background-color:#ffe500;
+}
+
+#guardians-button {
+    background-color:#6bbd2b;
+}
+
+#royals-button {
+    background-color:#19b8ae;
+}
+
+#jenkins-button {
+    background-color:#654bce;
+}
+
 @media (min-width:800px) {
     nav {
         display: flex;
@@ -407,7 +455,7 @@ h1 {
         z-index: 8;
     }
 
-    .eb-modal,
+    .eb-modal, .fam-modal,
     .alum-modal {
         z-index: 10;
         padding: 15px;
@@ -425,7 +473,7 @@ h1 {
         flex-direction: row;
     }
 
-    .eb-modal img,
+    .eb-modal img, .fam-modal img,
     .alum-modal img {
         width: 200px;
         height: 200px;
@@ -433,7 +481,7 @@ h1 {
         margin-right: 20px;
     }
 
-    .eb-info,
+    .eb-info, .fam-info,
     .alum-info {
         text-align: left;
         flex-grow: 2;
@@ -449,14 +497,5 @@ h1 {
         padding: 10px 20px;
         cursor: pointer;
         border: none;
-    }
-
-    .famlogo {
-        display: block;
-        margin: 0 auto;
-    }
-
-    .insbutton {
-        border: 1px solid black;
     }
 }
