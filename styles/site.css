@@ -407,48 +407,53 @@ h1 {
         z-index: 8;
     }
 
-    .eb-modal,
-    .alum-modal {
-        z-index: 10;
-        padding: 15px;
-        max-width: 700px;
-        max-height: 500px;
-        margin: 0 auto;
-        position: fixed;
-        left: 0;
-        right: 0;
-        top: 40%;
-        padding: 15px;
-        background-color: white;
-        border-radius: 0.3em;
-        display: flex;
-        flex-direction: row;
-    }
+    @media (min-width:600px) {
 
-    .eb-modal img,
-    .alum-modal img {
-        width: 200px;
-        height: 200px;
-        flex-grow: 1;
-        margin-right: 20px;
-    }
+        .eb-modal,
+        .alum-modal {
+            z-index: 10;
+            padding: 15px;
+            max-width: 700px;
+            max-height: 500px;
+            margin: 0 auto;
+            position: fixed;
+            left: 0;
+            right: 0;
+            top: 20%;
+            padding: 15px;
+            background-color: white;
+            border-radius: 0.3em;
+            display: flex;
+            flex-direction: row;
+        }
 
-    .eb-info,
-    .alum-info {
-        text-align: left;
-        flex-grow: 2;
-        margin-left: 10px;
-    }
 
-    .modal {
-        position: absolute;
-        top: 10px;
-        right: 30px;
-        font-size: 35px;
-        z-index: 4;
-        padding: 10px 20px;
-        cursor: pointer;
-        border: none;
+        .eb-modal img,
+        .alum-modal img {
+            width: 200px;
+            height: 200px;
+            flex-grow: 1;
+            margin-right: 20px;
+        }
+
+        .eb-info,
+        .alum-info {
+            text-align: left;
+            flex-grow: 2;
+            margin-left: 10px;
+            flex-wrap: wrap;
+        }
+
+        .modal {
+            position: absolute;
+            top: 10px;
+            right: 30px;
+            font-size: 35px;
+            z-index: 4;
+            padding: 10px 20px;
+            cursor: pointer;
+            border: none;
+        }
     }
 
     .famlogo {
