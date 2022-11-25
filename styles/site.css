@@ -37,7 +37,7 @@ nav {
 }
 
 .hamburger {
-    margin-right: 60px;
+    margin-right: 20px;
     padding: 5px;
     z-index: 2;
 }
@@ -68,7 +68,7 @@ nav {
 .button-close {
     display: inline-block;
     margin-left: auto;
-    margin-right: 60px;
+    margin-right: 20px;
     margin-top: 20px;
     padding: 5px;
     font-size: 60px;
@@ -392,6 +392,18 @@ figcaption {
     background-color: #654bce;
 }
 
+.gallery {
+    margin-top: 40px;
+    width: 100%;
+    display: grid;
+    /* grid-template-columns: auto auto auto; */
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+}
 @media (min-width:800px) {
     body {
         font-size: larger;
@@ -530,7 +542,7 @@ figcaption {
     .column1 {
         flex-grow: 1;
         max-width: 50%;
-        margin-right: 20px;
+        margin-right: 40px;
     }
 
     .column2 {
