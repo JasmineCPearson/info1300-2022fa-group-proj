@@ -140,6 +140,10 @@ nav ul li {
     background: url(../images/philanthropy/philanthropy.png)
 }
 
+.hero-gallery {
+    background: url(../images/gallery/gallery-hero.png)
+}
+
 .hero-container {
     display: flex;
     justify-content: center;
@@ -148,6 +152,7 @@ nav ul li {
     background-position: center;
     position: relative;
     z-index: 1;
+    margin-bottom: 40px;
 }
 
 .hero-button {
