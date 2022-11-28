@@ -780,8 +780,6 @@ Meeting's minutes: 23 min
 3. You want to set up your calendar to include rush events. Find out what events are being held on September 11th and 12th.
 4. You want to reach out to an alum to hear about their APO experience. Find an event where you can speak with alumni.
 
-TODO: add more tasks if necessary (a good rule of thumb is a task for every user goal)
-
 ### Participant 1 (Final Submission)
 
 > Using your notes from above, describe your user by answering the questions below.
