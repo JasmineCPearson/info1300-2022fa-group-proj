@@ -132,6 +132,9 @@ nav ul li {
 }
 
 /*HEADER STYLES*/
+.hero-home {
+    background: url(../images/home/apo-home.png);
+}
 .hero-recruitment {
     background: url(../images/recruitment.jpg);
 }
@@ -396,19 +399,6 @@ figcaption {
 #jenkins-button {
     background-color: #654bce;
 }
-
-/* .gallery {
-    margin-top: 40px;
-    width: 100%;
-    display: grid;
-    /* grid-template-columns: auto auto auto; */
-    /* grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-} */
-
-/* .gallery img {
-    width: 100%;
-} */
 
 .gallery {
     display: flex;
