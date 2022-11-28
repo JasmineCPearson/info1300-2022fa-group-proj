@@ -402,7 +402,7 @@ figcaption {
     width: 100%;
     display: grid;
     /* grid-template-columns: auto auto auto; */
-    /* grid-template-columns: repeat(3, 1fr);
+/* grid-template-columns: repeat(3, 1fr);
     gap: 10px;
 } */
 
@@ -427,12 +427,14 @@ figcaption {
     width: 100%;
     padding-bottom: 5px;
 }
+
 .pillars {
-    display:flex;
+    display: flex;
     flex-direction: column;
     text-align: center;
     padding-bottom: 10px;
 }
+
 .pillars h2 {
     text-align: center;
 }
@@ -445,7 +447,7 @@ figcaption {
     margin: 1em auto;
 }
 
-.abox{
+.abox {
     margin: auto;
     padding-bottom: 20px;
     font-size: large;
@@ -624,7 +626,7 @@ figcaption {
     @media (min-width:600px) {
 
         .eb-modal,
-        .fam-modal{
+        .fam-modal {
             z-index: 10;
             padding: 15px;
             max-width: 700px;
@@ -677,7 +679,9 @@ figcaption {
 
 
         .alum-info {
-            overflow:scroll;
+            overflow: scroll;
+            padding: 20px;
+            margin: 30px;
         }
 
         .modal {
@@ -720,11 +724,12 @@ figcaption {
         }
 
         .pillars {
-            display:flex;
+            display: flex;
             flex-direction: row;
             text-align: center;
-            padding:1em;
+            padding: 1em;
         }
+
         .pillars h2 {
             text-align: center;
         }
@@ -738,14 +743,14 @@ figcaption {
         }
 
         .pbox {
-            display:flex;
+            display: flex;
             flex-direction: column;
             text-align: center;
             margin: auto;
             width: 10em;
         }
 
-        .abox{
+        .abox {
             margin: auto;
             padding-bottom: 10px;
         }
