@@ -452,10 +452,16 @@ figcaption {
 }
 
 .abox img {
-    max-width: 50px;
-    max-height: 50px;
+    max-width: 250px;
+    max-height: 250px;
 }
 
+.home-box {
+    border-top: solid;
+    border-color: #2214a8;
+    margin-top:40px;
+    padding-top: 25px;
+}
 
 @media (min-width:800px) {
     body {
@@ -749,10 +755,10 @@ figcaption {
             margin: auto;
             padding-bottom: 10px;
         }
-
-        .abox img {
-            max-width: 30px;
-            max-height: 30px;
+        .home-box {
+            margin:40px;
+            padding:40px;
         }
+
     }
 }
