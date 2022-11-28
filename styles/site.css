@@ -595,7 +595,7 @@ figcaption {
     @media (min-width:600px) {
 
         .eb-modal,
-        .alum-modal {
+        .fam-modal{
             z-index: 10;
             padding: 15px;
             max-width: 700px;
@@ -604,7 +604,24 @@ figcaption {
             position: fixed;
             left: 0;
             right: 0;
-            top: 20%;
+            top: 30%;
+            padding: 15px;
+            background-color: white;
+            border-radius: 0.3em;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .alum-modal {
+            z-index: 10;
+            padding: 15px;
+            max-width: 700px;
+            max-height: 700px;
+            margin: 0 auto;
+            position: fixed;
+            left: 0;
+            right: 0;
+            top: 5%;
             padding: 15px;
             background-color: white;
             border-radius: 0.3em;
@@ -629,6 +646,11 @@ figcaption {
             flex-wrap: wrap;
         }
 
+
+        .alum-info {
+            overflow:scroll;
+        }
+
         .modal {
             position: absolute;
             top: 10px;
@@ -638,25 +660,6 @@ figcaption {
             padding: 10px 20px;
             cursor: pointer;
             border: none;
-        }
-
-        .eb-modal,
-        .fam-modal,
-        .alum-modal {
-            z-index: 10;
-            padding: 15px;
-            max-width: 700px;
-            max-height: 500px;
-            margin: 0 auto;
-            position: fixed;
-            left: 0;
-            right: 0;
-            top: 40%;
-            padding: 15px;
-            background-color: white;
-            border-radius: 0.3em;
-            display: flex;
-            flex-direction: row;
         }
 
         .eb-modal img,
