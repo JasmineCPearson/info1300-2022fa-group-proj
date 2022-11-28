@@ -397,19 +397,36 @@ figcaption {
     background-color: #654bce;
 }
 
-.gallery {
+/* .gallery {
     margin-top: 40px;
     width: 100%;
     display: grid;
     /* grid-template-columns: auto auto auto; */
-    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-}
+} */
 
-.gallery img {
+/* .gallery img {
     width: 100%;
+} */
+
+.gallery {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 40px;
 }
 
+.gallery .gallery-column {
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+}
+
+.gallery .gallery-column img {
+    width: 100%;
+    padding-bottom: 5px;
+}
 .pillars {
     display:flex;
     flex-direction: column;
