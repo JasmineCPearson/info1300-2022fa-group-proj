@@ -397,23 +397,41 @@ figcaption {
     background-color: #654bce;
 }
 
-.gallery {
+/* .gallery {
     margin-top: 40px;
     width: 100%;
     display: grid;
     /* grid-template-columns: auto auto auto; */
-    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-}
+} */
 
-.gallery img {
+/* .gallery img {
     width: 100%;
+} */
+
+.gallery {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 40px;
 }
 
+.gallery .gallery-column {
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+}
+
+.gallery .gallery-column img {
+    width: 100%;
+    padding-bottom: 5px;
+}
 .pillars {
     display:flex;
     flex-direction: column;
     text-align: center;
+    padding-bottom: 10px;
 }
 .pillars h2 {
     text-align: center;
@@ -423,8 +441,19 @@ figcaption {
     display: block;
     width: 100%;
     height: 100%;
-    max-width: 300px;
+    max-width: 250px;
     margin: 1em auto;
+}
+
+.abox{
+    margin: auto;
+    padding-bottom: 20px;
+    font-size: large;
+}
+
+.abox img {
+    max-width: 50px;
+    max-height: 50px;
 }
 
 
@@ -595,7 +624,7 @@ figcaption {
     @media (min-width:600px) {
 
         .eb-modal,
-        .alum-modal {
+        .fam-modal{
             z-index: 10;
             padding: 15px;
             max-width: 700px;
@@ -604,7 +633,24 @@ figcaption {
             position: fixed;
             left: 0;
             right: 0;
-            top: 20%;
+            top: 30%;
+            padding: 15px;
+            background-color: white;
+            border-radius: 0.3em;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .alum-modal {
+            z-index: 10;
+            padding: 15px;
+            max-width: 700px;
+            max-height: 700px;
+            margin: 0 auto;
+            position: fixed;
+            left: 0;
+            right: 0;
+            top: 5%;
             padding: 15px;
             background-color: white;
             border-radius: 0.3em;
@@ -629,6 +675,11 @@ figcaption {
             flex-wrap: wrap;
         }
 
+
+        .alum-info {
+            overflow:scroll;
+        }
+
         .modal {
             position: absolute;
             top: 10px;
@@ -638,25 +689,6 @@ figcaption {
             padding: 10px 20px;
             cursor: pointer;
             border: none;
-        }
-
-        .eb-modal,
-        .fam-modal,
-        .alum-modal {
-            z-index: 10;
-            padding: 15px;
-            max-width: 700px;
-            max-height: 500px;
-            margin: 0 auto;
-            position: fixed;
-            left: 0;
-            right: 0;
-            top: 40%;
-            padding: 15px;
-            background-color: white;
-            border-radius: 0.3em;
-            display: flex;
-            flex-direction: row;
         }
 
         .eb-modal img,
@@ -691,6 +723,7 @@ figcaption {
             display:flex;
             flex-direction: row;
             text-align: center;
+            padding:1em;
         }
         .pillars h2 {
             text-align: center;
@@ -710,6 +743,16 @@ figcaption {
             text-align: center;
             margin: auto;
             width: 10em;
+        }
+
+        .abox{
+            margin: auto;
+            padding-bottom: 10px;
+        }
+
+        .abox img {
+            max-width: 30px;
+            max-height: 30px;
         }
     }
 }

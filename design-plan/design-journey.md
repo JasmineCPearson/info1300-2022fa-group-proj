@@ -862,3 +862,4 @@ TODO: list your collaborators
 > (i.e. W3Schools, StackOverflow, Mozilla, etc.)
 
 TODO: list reference resources
+<https://stackoverflow.com/questions/10476632/how-to-scroll-the-page-when-a-modal-dialog-is-longer-than-the-screen>
