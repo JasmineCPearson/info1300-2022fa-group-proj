@@ -775,11 +775,10 @@ Meeting's minutes: 23 min
 > These must be actual user testing tasks.
 > **Tasks are not questions!**
 
-1. TODO: task 1
-
-2. TODO: task 2
-
-3. TODO: task 3
+1. Say you want to learn more about what APO is about and want to set up a coffee chat with the president. How would you get their contact information?
+2. In preparation for the coffee chat, find out what APO has achieved and what events they've done in the past, especially related to their philanthropy.
+3. You want to set up your calendar to include rush events. Find out what events are being held on September 11th and 12th.
+4. You want to reach out to an alum to hear about their APO experience. Find an event where you can speak with alumni.
 
 TODO: add more tasks if necessary (a good rule of thumb is a task for every user goal)
 
