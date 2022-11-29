@@ -32,23 +32,24 @@ nav {
     margin-left: 5%;
 }
 
-.hamburger .bar:hover {
-    background-color: #4169e1;
-}
-
 .hamburger {
     margin-right: 20px;
     padding: 5px;
     z-index: 2;
 }
 
-.hamburger .bar {
+.hamburger div {
     width: 40px;
     height: 5px;
-    background-color: black;
     margin: 6px 0;
 }
 
+.inactive {
+    background-color: black;
+}
+.active {
+    background-color:#4169e1;
+}
 /*SIDEBAR NAV STYLES*/
 .side-bar {
     display: flex;
@@ -136,6 +137,9 @@ nav ul li {
     background: url(../images/home/apo-home.png);
 }
 
+.hero-families {
+    background: url(../images/families/families-hero.png);
+}
 .hero-recruitment {
     background: url(../images/recruitment.jpg);
 }
@@ -412,19 +416,6 @@ figcaption {
 #jenkins-button {
     background-color: #654bce;
 }
-
-/* .gallery {
-    margin-top: 40px;
-    width: 100%;
-    display: grid;
-    /* grid-template-columns: auto auto auto; */
-/* grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-} */
-
-/* .gallery img {
-    width: 100%;
-} */
 
 .gallery {
     display: flex;
