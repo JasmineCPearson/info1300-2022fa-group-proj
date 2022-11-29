@@ -141,6 +141,10 @@ nav ul li {
     background: url(../images/home/apo-home.png);
 }
 
+.hero-families {
+    background: url(../images/families/families-hero.png)
+}
+
 .hero-recruitment {
     background: url(../images/recruitment.jpg);
 }
