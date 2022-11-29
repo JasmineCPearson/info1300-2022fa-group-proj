@@ -19,56 +19,75 @@ The chapter service program provides opportunities to develop social awareness, 
 
 - President: Yasmin Ballew
   Hi! I’m a senior in ILR from CA. I love service, kittens, and bubble tea. Please reach out 🙂
+  ykb2@cornell.edu
 - Sergeant at Arms: Rachel Wu
   I'm a junior studying biology with a minor in East Asian studies. I'm from Maryland but I spent most of my time in Taiwan.
+  rw477@cornell.edu
 - Treasurer: Kieran Adams
   Hi! I’m Kieran! I’m a Sociology and History major from Medford, Massachusetts. I like mob movies and the incalculable wonders of nature.
+  kaa98@cornell.edu
 
 ### Membership
 
 - VP of Membership: Bella nevarez
   Hi! I’m a senior Biological Sciences major from Dallas, TX. I enjoy Starbucks refreshers, binging Netflix shows, and hanging out a CTB.
+  cen49@cornell.edu
 - Diversity and Inclusion Chair: Calista Bordador
   I'm a sophomore possibly majoring in Classics/Government from Vegas! I love Harry Potter, Star Wars, & Marvel and I can't wait to meet you!
+  clb354@cornell.edu
 
 ### Service
 
 - VP of Service: Shreyas Prased
   I'm a Senior studying Biology and Society with minors in Human Development and Nutritional Sciences. I'm from Buffalo, NY.
+  sp839@cornell.edu
 - Off-Campus Service Assistant: Ilana Greenspan
   Originally from Madison, Wisconsin, I am a junior studying Environment & Sustainability. My favorite ice cream topping is cookie dough.
+  irg22@cornell.edu
 - Chair Chair: Jackie Kim
   I am a junior from Bergen County NJ! I am majoring in Biological Sciences and Philosophy, and a fun fact about me is that I own a blind hams.
+  jsk422@cornell.edu
 - On-Campus Service Assistant: Jason Xiong
   Hello, I'm a sophomore majoring in ILR from NYC. When I'm not crying about readings, you can find me binge-watching CBS competition shows.
+  jx94@cornell.edu
 
 ### Communications
 
 - VP of Communication: Summer Hardy
+  sxh2@cornell.edu
 - Chapter Relations Chair: William Bui
   I'm William and I'm a senior studying PAM. I'm originally from New York. In my free time I like to hunt for UFOs. I hope to meet up with ET.
+  wb248@cornell.edu
 - Alumni Relations Chair: Brian Walker
   Hi! My name is Brian. I am a senior studying Human Biology, Health, and Society. I am from a small town in New Jersey, and my favorite show.
+  bjw32@cornell.edu
 
 ### Fellowship
 
 - Fellowship Assistant: Julia Kohn
   Hi! I’m from NYC, I’m an urban planning major, and one fun fact about me is that I love Taylor Swift.
+  jpk246@cornell.edu
 - Felloship's Assistant: Ava Johnson
   Hi my name is Ava Johnson and I’m from outside of Albany NY. My major is Nutritional Sciences. I love the outdoors.
+  akj38@cornell.edu
 - Fellowship/Big Little Co-Assistant: Whitney Dawson
   Hi! I’m Whitney and I’m a junior majoring in Government. I’m from Westchester, NY, and my favorite show is Money Heist.
+  wld33@cornell.edu
 
 ### Pledge Team
 
 - Leadership/Speed Meetings Co-Assistant Pledgemaster: Carly Hu
   I'm a junior studying Information Science and Sociology from Queens, NY. I love to bake desserts, paint, and be apart of APO!
+  ch862@cornell.edu
 - Pledgemaster: Ashely Bigelow
   I am a senior studying computer science, and I am from Rochester, NY. I'm so excited to welcome our new pledge class and get to know you all.
+  arb395@cornell.edu
 - Admin Co-Assistant Pledgemaster: Mike Bai
   Hi! I'm a junior studying Biometry & Statistics from suburban Philly. I love skiing, spicy foods, and making playlists!
+  myb7@cornell.edu
 - Sercive/PPG Co-Assistant: Pablo Hashem
   My name is Pablo Hashem, I am a junior Bioengineering major from Seaford, Long Island. I like to work in my vaccine research and development.
+  pih9@cornell.edu
 
 ## Families
 To promote closer ties and a stronger sense of community in a brotherhood of over 400 members, lineages are divided into families, each with their own unique traditions and quirks. For many pledges, finding out their big’s identity and learning which family they belong to is a highlight of the pledging period.
@@ -122,6 +141,7 @@ If you have any questions, email us at **pledgemaster@apogamma.org** or **pledge
 ## Rush Schedule
 ### Thursday, 9/8
 **Information Session**
+
 - Time
 - Location
 - Event Type
@@ -129,12 +149,12 @@ If you have any questions, email us at **pledgemaster@apogamma.org** or **pledge
 - Time
 - Location
 - Event Type
-... [Rush Information] (https://docs.google.com/presentation/d/1MJSlWhHUHRr8G4oc1w21EzSfiA8Wb8V9XCKo1N0p6ig/edit#slide=id.g142d33cd407_0_71)
+... [Rush Information] (<https://docs.google.com/presentation/d/1MJSlWhHUHRr8G4oc1w21EzSfiA8Wb8V9XCKo1N0p6ig/edit#slide=id.g142d33cd407_0_71>)
 
 # Alumni
 ## Alumni Spotlight
 Please fill out this form if you would like to be featured in an alumni spotlight!
-https://docs.google.com/forms/d/e/1FAIpQLSdiibfF9sUUoWlwdOUdqjVF6sHlJORI2r943mTzmWNYctz7Rg/viewform
+<https://docs.google.com/forms/d/e/1FAIpQLSdiibfF9sUUoWlwdOUdqjVF6sHlJORI2r943mTzmWNYctz7Rg/viewform>
 
 ### Michael Cirelli '20
 
@@ -192,7 +212,7 @@ My advice is to take risks and try new things. Even if it’s difficult in a vir
 ### Root For Your Cause
 COME PLAY FOR THE CHILDREN's HOSPITAL AT MONTEFIORE & YOUR FAV CHARITY!! THIS IS ONE OF THE MOST FUN EVENTS OF THE SEMESTER!!! 20% of the money made goes to the Children's Hospital at Montefiore and 80% goes to the winner's charity of their choice!
 
-REGISTER FOR $14 and SIGN UP HERE: https://forms.gle/4JmH3ieFcQADJzNb6
+REGISTER FOR $14 and SIGN UP HERE: <https://forms.gle/4JmH3ieFcQADJzNb6>
 
 APO Brothers: Please note that if you don't attend after signing up, you WILL be docked service hours!
 ### PetSmart Volunteering
