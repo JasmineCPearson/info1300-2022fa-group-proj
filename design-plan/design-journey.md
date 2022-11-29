@@ -786,19 +786,36 @@ Meeting's minutes: 23 min
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-   TODO: tell us about the participant
+   He is Cornell student who is majoring in Physics, he likes doing community service and would be interested in joining a community service club/fraternity.
 
 2. Does the user belong to your audience of the site?
 
    > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-   TODO: (Yes / No)
+   Yes
 
 ### Participant 1 -- Testing Notes (Final Submission)
 
 > When conducting user testing, you should take notes during the test.
 
-TODO: participant user test notes
+1. Say you want to learn more about what APO is about and want to set up a coffee chat with the president. How would you get their contact information?
+
+He went to the website on his computer, he clicked on about, and clicks on executive board, he easily finds the President, and he clicks on her image, and then finds her contact information.
+
+
+2. In preparation for the coffee chat, find out what APO has achieved and what events they've done in the past, especially related to their philanthropy.
+
+He went to the navigation bar, went to the philanthropy tab, and then he read about Nate’s volunteering that is featured below his picture.
+
+3. You want to set up your calendar to include rush events. Find out what events are being held on September 11th and 12th.
+
+He went to the navigation bar and did not see anything relevant to a calander, so then he went to the recruitment tab. Then he scrolled and found the rush schedule, and found 3 events for each day which he would put in his schedule.
+
+4. You want to reach out to an alum to hear about their APO experience. Find an event where you can speak with alumni.
+
+He goes to the alumni tab, then he goes to upcoming events and finds the 3 upcoming events on the website.
+
+
 
 ### Participant 2 (Final Submission)
 
