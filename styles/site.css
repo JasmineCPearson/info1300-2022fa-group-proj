@@ -497,6 +497,42 @@ figcaption {
     position: relative;
 }
 
+.partners{
+    display:flex;
+    flex-direction:row;
+    margin:auto;
+}
+
+
+.section-partners-wide{
+    display:flex;
+    flex-direction: column;
+    min-width: 200px;
+    max-width:400px;
+    margin:auto;
+}
+
+.section-partners-narrow{
+    padding:10px;
+}
+
+
+
+@media (min-width:1000px){
+    .partners{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    }
+    .section-partners-wide{
+        display: flex;
+        flex-direction: row;
+        margin:0;
+        padding: 5em;
+    }
+}
+
 @media (min-width:800px) {
     body {
         font-size: larger;
@@ -802,6 +838,8 @@ figcaption {
             margin: 40px;
             padding: 40px;
         }
+
+
 
     }
 }
