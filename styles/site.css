@@ -770,5 +770,10 @@ figcaption {
             padding: 40px;
         }
 
+        .main {
+            align-items: center;
+            text-align: center;
+        }
+
     }
 }

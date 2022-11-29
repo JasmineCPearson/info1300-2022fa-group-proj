@@ -1,5 +1,5 @@
 $("#alummich").click(function () {
-    if ($(window).width() > 800) {
+    if ($(window).width() > 600) {
         $("#m-alummich").removeClass("hidden");
         console.log("hi")
         $(".container").removeClass("hidden");
@@ -15,14 +15,14 @@ $("#alummich").click(function () {
 
 });
 $(window).resize(function () {
-    if ($(window).width() < 800) {
+    if ($(window).width() < 600) {
         $("#m-alummich").addClass("hidden");
         $(".container").addClass("hidden");
     }
 });
 
 $("#alumlogan").click(function () {
-    if ($(window).width() > 800) {
+    if ($(window).width() > 600) {
         $("#m-alumlogan").removeClass("hidden");
         $(".container").removeClass("hidden");
         $("#cancel-alumlogan").click(function () {
@@ -37,14 +37,14 @@ $("#alumlogan").click(function () {
 });
 
 $(window).resize(function () {
-    if ($(window).width() < 800) {
+    if ($(window).width() < 600) {
         $("#m-alumlogan").addClass("hidden");
         $(".container").addClass("hidden");
     }
 });
 
 $("#alumbeth").click(function () {
-    if ($(window).width() > 800) {
+    if ($(window).width() > 600) {
         $("#m-alumbeth").removeClass("hidden");
         $(".container").removeClass("hidden");
         $("#cancel-alumbeth").click(function () {
@@ -58,14 +58,14 @@ $("#alumbeth").click(function () {
     }
 });
 $(window).resize(function () {
-    if ($(window).width() < 800) {
+    if ($(window).width() < 600) {
         $("#m-alumbeth").addClass("hidden");
         $(".container").addClass("hidden");
     }
 });
 
 $("#alumamrit").click(function () {
-    if ($(window).width() > 800) {
+    if ($(window).width() > 600) {
         $("#m-alumamrit").removeClass("hidden");
         $(".container").removeClass("hidden");
         $("#cancel-alumamrit").click(function () {
@@ -79,14 +79,14 @@ $("#alumamrit").click(function () {
     }
 });
 $(window).resize(function () {
-    if ($(window).width() < 800) {
+    if ($(window).width() < 600) {
         $("#m-alumamrit").addClass("hidden");
         $(".container").addClass("hidden");
     }
 });
 
 $("#alumedi").click(function () {
-    if ($(window).width() > 800) {
+    if ($(window).width() > 600) {
         $("#m-alumedi").removeClass("hidden");
         $(".container").removeClass("hidden");
         $("#cancel-alumedi").click(function () {
@@ -100,7 +100,7 @@ $("#alumedi").click(function () {
     }
 });
 $(window).resize(function () {
-    if ($(window).width() < 800) {
+    if ($(window).width() < 600) {
         $("#m-alumedi").addClass("hidden");
         $(".container").addClass("hidden");
     }
@@ -108,7 +108,7 @@ $(window).resize(function () {
 
 
 $("#alumtracy").click(function () {
-    if ($(window).width() > 800) {
+    if ($(window).width() > 600) {
         $("#m-alumtracy").removeClass("hidden");
         $(".container").removeClass("hidden");
         $("#cancel-alumtracy").click(function () {
@@ -122,7 +122,7 @@ $("#alumtracy").click(function () {
     }
 });
 $(window).resize(function () {
-    if ($(window).width() < 800) {
+    if ($(window).width() < 600) {
         $("#m-alumtracy").addClass("hidden");
         $(".container").addClass("hidden");
     }
