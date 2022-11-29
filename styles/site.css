@@ -420,11 +420,14 @@ figcaption {
     width: 33%;
 }
 
-.gallery .gallery-column img {
+.gallery-column img {
     width: 100%;
     padding-bottom: 5px;
+    cursor: pointer;
 }
-
+.gallery-column img:hover {
+    opacity: 0.5;
+}
 .pillars {
     display: flex;
     flex-direction: column;
