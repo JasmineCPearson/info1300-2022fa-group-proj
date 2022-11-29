@@ -863,3 +863,4 @@ TODO: list your collaborators
 
 TODO: list reference resources
 <https://stackoverflow.com/questions/10476632/how-to-scroll-the-page-when-a-modal-dialog-is-longer-than-the-screen>
+<https://stackoverflow.com/questions/57931872/how-do-you-add-an-email-link-to-an-icon-in-html>
