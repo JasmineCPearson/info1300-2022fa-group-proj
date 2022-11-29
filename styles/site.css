@@ -469,6 +469,34 @@ figcaption {
     padding-top: 25px;
 }
 
+
+.home-button {
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 30px;
+    padding:5px;
+    font-size: x-large;
+    margin:30px
+}
+
+.home-button:hover {
+    background-color: rgb(70, 27, 211);
+}
+
+.home-background {
+    background: rgb(0, 98, 255);
+}
+
+.home-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    position: relative;
+}
+
 @media (min-width:800px) {
     body {
         font-size: larger;
@@ -738,6 +766,7 @@ figcaption {
             flex-direction: row;
             text-align: center;
             padding: 1em;
+
         }
 
         .pillars h2 {
@@ -757,7 +786,11 @@ figcaption {
             flex-direction: column;
             text-align: center;
             margin: auto;
-            width: 10em;
+
+        }
+
+        .pbox img {
+            max-width:200px;
         }
 
         .abox {
