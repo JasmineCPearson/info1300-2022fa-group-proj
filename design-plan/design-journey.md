@@ -448,19 +448,25 @@ This content is right for the site's audience for a few reasons. The images that
 #### Iteration 1
 
 ![Iteration 1](card-sorting/iteration1.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 For this iteration, we grouped the content based on its topic and made each topic into a page. So we ended up with six pages: "Home", E-Board", "Philantrophy", "Family", "Recruitment", and "Alumni". This sorting is very straightforward.
 
 #### Iteration 2
 
 ![Iteration 2](card-sorting/iteration2.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 In this iteration, we tried to add subsections under the main navigation by putting the E-Board and Family content together under "People". The subsections could elaborate on the content better.
 
 #### Iteration 3
 
 ![Iteration 3](card-sorting/iteration3.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This iteration enhances the idea of subsections under broad topics. We divided the content into four main sections: "About Us", "Recruitment", "Alumni", and "Gallery". Under "About Us", we included the E-Board, Partners, Family, and Philantrophy content. This organization is more precise for in terms of navigation as it has different degrees of organization.
 
 ### Final Content Organization (Milestone 2)
@@ -516,64 +522,94 @@ Document your site's layout.
 #### Home Page
 
 ![Wide home Page](layout-design/homeWide1.png)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This is a wide image of the home page, this is in this format because this is a familar way that websites present its content to its users. This format is used by many static websites (text on the left and images on the right).
 
 ![Wide home Page Image 2](layout-design/homeWide2.png)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This is APO's website's initial design, its design is suited for a narrow screen. However, it presents its content to its users in a way where it doesn't crowd the screen but it also takes up enough space to allow the user ot comprehend a lot of information about APO from an introducing standpoint.
 
 ![Narrow home Page](layout-design/homeNarrow1.png)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This is a narrow version of APO's website that would fill the screen and missing space with more content so the user does not have to continuously swipe. However, it does take away the familiarity that the users are used to, and may require side swiping. It presents the achievements of APO, their pillars, and their welcome statement to people who are interested in rushing.
 
 ![Narrow home Page Image 2](layout-design/homeNarrow2.png)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This is another narrow version of APO's website that is more like the initial home page that allows the user to view all of the information in a column based version of the initial website. Similarly to the other narrow layout, it has the same content with the only difference being the way it presents itself.
 
 #### E-Board Page
 
 **Wide Layouts:** \
 ![Layout design 1](layout-design/sketch-eboard-wide-1.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout is inspired by the original APO website page. The title includes a photo of all the current E-board members and with the heading over it. The logo would be located in the top left corner and the navigation bar on the right creating a nice balance. Each E-board members have their own cell and the cells are listed as a gallery. The members are grouped according to their positions. Each cell is a clickable modal so that the audience could click onto the cells to check out the detailed information about the members.
 ![Layout design 2](layout-design/sketch-eboard-wide-2.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This design is very similar to design 1, but it positions all the member cells in the middle of the page instead of aligning them to the left. It might be a layout more suitable for desktop screen as it keep the audience's attention and sight in the middle of the screen and this centering makes the page seem less boring.
 ![Layout design 3](layout-design/sketch-eboard-wide-3.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This design enhances most of users' reading habit of starting from the left side of the page as almost all the elements are aligned to the left. This also creates an ordered feeling, making the page seems more professional.
 
 **Narrow Layouts:** \
 ![Layout design 1](layout-design/sketch-eboard-narrow-1.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout uses the most common design pattern for mobile screens: a column navigation bar. To adapt the narrow phone screen, only one member's information and headshot is shown at a time on the page. In this way, the audience would not miss any information.
 ![Layout design 2](layout-design/sketch-eboard-narrow-2.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This design is inspiried by the original APO website. To resonate with design 1 of wide screen, the heading with a photo background is kept for consistency between narrow and wide screens. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
 ![Layout design 3](layout-design/sketch-eboard-narrow-3.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This design applies a scrolling layout that is used by many social media. This picture layout allows the audience to scan through and find what they are looking for much quicker than having an image one at a time. It provides an overview but the photos are kept at an appropriate size so that it wouldn't seem too small on mobile screens.
 
 #### Recruitment Page
 
 **Wide Layouts:** \
 ![Recruitment Wide Layout Design 1](layout-design/sketch-recruitment-wide-1.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout takes inspiration from GCC's Recruitment Timeline section. There is more white space than lines and containers, providing a cleaner and more professional look. There is also contains a hero image of all the brothers at the top of the page. The link to the Rush Interest Form is found at the top of page (before the rush schedule) so that visitors see it immediately when visiting the Recruitment page.
 ![Recruitment Wide Layout Design 2](layout-design/sketch-recruitment-wide-2.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout considers adding more containers to make the rush schedule dates more distinct from each other. It also has a hero image, except this time, the heading "Fall 2022 Rush" is placed on top of it and the image will be darkened for better contrast (not shown in sketch).
 ![Recruitment Wide Layout Design 3](layout-design/sketch-recruitment-wide-3.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout is similar to Layout 2 in the way it presents the rush schedule, but instead of the link to the rush interest form being under the blurb, it is on top of the hero image in addition to the Fall 2022 Rush heading. This follows some common web design patterns for organizations that encourage visitors to join their organization with the "Join Us" button.
 
 **Narrow Layouts:** \
 ![Recruitment Narrow Layout Design 1](layout-design/sketch-recruitment-narrow-1.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout is similar to the wide layout sketch 1 in that it contains more white space and appears less boxy. Since this is a narrow screen, the specific events and their times are moved under the date & location, as opposed to next to them. This is so that the user doesn't have to scroll horizontally for information. We also consider a hamburger button on the navigation to hide the navigation menu.
 ![Recruitment Narrow Layout Design 2](layout-design/sketch-recruitment-narrow-2.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout also has a hamburger button to hide and show the navigation menu, as it follows common design patterns for mobile websites. This layout is similar to the wide layout sketch 2 - it has the heading "Fall 2022 Rush" over the hero image, and puts each day in a box to make it more distinct.
 
 ### Final Design (Milestone 2)
@@ -589,83 +625,120 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 TODO: narrow sketches and explanation
 
 ### E-Board
+
 ![E-Board Narrow](final-sketches/eboard-narrow.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This design is inspiried by the original APO website and it matches with the wide screen design with similar heading design. The members are listed one at a time for narrow screen so the page would not seem to be crowded and messy with little photo grids.
 
 ### Families
+
 ![Families](final-sketches/families-narrow.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 In this version of the Families page, all the content are centered in the middle to adapt most people's reading habit on mobile. The members of the families are present two at a time. In this way, the use of space is maximized but the photos are kept at an approriate size so that it wouldn't be too big or too small for the page. Because families are what people consider to join after they rush for APO, this page aims to get the audience a taste of how APO is organized and bonded internally, so no one would actually care much about getting to know all the members. This layout allows the audience to scan through the families quickly.
 
 ### Philanthropy
+
 ![Philanthropy Narrow](final-sketches/philanthropy-interactive-narrow.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 In the narrow version of the Philanthropy page, the content is laid out vertically. Below the hero image with the heading "Philanthropy", there is a heading and text about the organization's philanthropy, followed by an image of him. Under that is a blockquote, more text, and links to their social media. We want to make their crowdfunding page stand out, so we put borders around it. For the past events, the events are laid out linearly with the event blurb under the event graphic. Everything is placed vertically so as to reduce the need for horizontal scroll.
 
 ### Recruitment
+
 ![Recruitment Narrow](final-sketches/recruitment-interactive-narrow.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 In the narrow version of the Recruitment page, the rush schedule layout is different so that instead of being next to the date and location, the event times and names are under. This is to get rid of the horizontal scroll.
 
 ### Alumni
 
 ![Alumni Spotlight Narrow](final-sketches/alumnispotlightnarrow.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 In the narrow version of the sketch we see that there is a div container that contains all the content pertaining to the possible alumni. This is then covered by the drop down menu that is able to be clicked.
 ![Upcoming Events Narrow](final-sketches/upcomingeventsnarrow.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 The upcoming events narrow version is a page that flows vertically and contains paragraphs and heading 2 to structure the page.
 
 ### Gallery
+
 ![Gallery Narrow](final-sketches/gallery-interactive-narrow.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 The narrow version of the gallery is similar to the wide version in that it is just a collage of images. They are separated based on the year they were taken, with the most recent year at the top of the page.
 
 **Wide (Wide) Design:**
 
 ### E-Board
+
 ![E-Board Wide](final-sketches/eboard-wide.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout is inspired by the original APO website page. E-Board members are divided into groups according to their positions and each of them has a clickable cell which will expand into a modal containing their detailed introduction and contact method. The cells are located in the middle of the page and spaced evenly to keep the audience's attention in the middle of the screen.
 
 ### Families
+
 ![E-Board Wide](final-sketches/families-wide.jpg)
 This page inherits the layout of the E-Board page as it also has clickable member cells that would turn into a modal. Every other texts and link buttons are also put in the middle of the page to make the page more consistent. To enhance a professional feeling, the texts would be aligned to the left instead of centered
 
 ### Philanthropy
+
 ![Philanthropy Wide](final-sketches/philanthropy-interactive-wide.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 For the wide layout of Philanthropy, we have the picture of Nate Rand next to a blurb and quote about him. Under this, we have links to the social media accounts that visitors can follow to keep up with the philanthropy, and a callout to the crowdfunding page under it. The Past Events section is laid out in a large div container which has div containers for each event inside it. The events are split into two columns, and each consist of an image and a div for the event description.
 
 ### Recruitment
+
 ![Recruitment Wide](final-sketches/recruitment-interactive-wide.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 This layout is similar to the narrow screen in that the days of the schedule are distinguished by their own boxes, but instead of the time and event name being under the date and location, we have it next to it. This reduces the amount of vertical scrolling required to look through the rush schedule and makes efficient use of horizontal space on the wide screen.
 
 ### Alumni
 
 ![Alumni Spotlight Wide](final-sketches/alumnispotlightwide.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 The wide design is arranged so that the alumni are side by side and arranged in a row. This is achieved by having a div class that organizes them into rows. There is also a modal that is associated with each alumni, so that when you click on the person a screen pop ups with more information about the person.
 ![Upcoming Events Wide](final-sketches/upcomingeventswide.jpg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 The upcoming events wide screen is very similar to the narrow version of the screen. The layout of the page does not change. The navigation bar shrinks to a button and then changes to a drop down when you click on it.
 
 ### Gallery
+
 ![Gallery Wide](final-sketches/gallery-interactive-wide.jpeg)
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 The wide version of the gallery is similar to the narrow version as the images are separated by year in different sections of the page. The images themselves are laid out in a collage or gallery style such that there are rows and columns.
 
-
 ### Home
+
 <!-- (original work) Brown-Cheetah Group-->
+
 ![Home Wide](wideHome.png)
 The wide version of the home page is arranged so it's more of a narrow but organized foramt for users who want a quick and accessible way to find the information they are looking for
 
 <!-- (original work) Brown-Cheetah Group-->
-![Home Narrow](narrowHome.png)
 
+![Home Narrow](narrowHome.png)
 
 TODO: wide sketches and explanation
 
@@ -693,15 +766,21 @@ The purpose of the interactivity is to organize the information contained in the
 TODO: interactivity plan
 
 ### Modal for E-Board, Families and Alumni Spotlight Page
+
 <!--Source: (original work) Brown-Cheetah Group-->
+
 ![Modal Interactivity Plan](interactivity-plan/modal.jpg)
 
 ### Side-bar Navigation Menu for Narrow Screens
+
 <!--Source: (original work) Brown-Cheetah Group -->
+
 ![Side-bar Navigation Interactivity Plan](interactivity-plan/sidebar-nav.jpeg)
 
 ### Dropdown Menu for Wide Screen Navigation
+
 <!--Source: (original work) Brown-Cheetah Group -->
+
 ![Dropdown Menu for Wide Screen Navigation](interactivity-plan/wide-dropdown.jpeg)
 
 ```
@@ -757,13 +836,12 @@ when #cancel-alum(name) is clicked (event):
 
 - I like the professional theme.
 - It would be better to choose a muted yellow instead of a bright one. Since you are pursuing a professional vibe bright yellow seems not fit.
-- I  think that aligning the E-Board to the left side might be better. Because considering the fact that for Exceutive section we got three positions but for Service we got like six, it would look less messy if you align them to the left instead of space from the center. But if the rectangles could be aligned I think would be fine, I'm just concerned that it might look messy.
+- I think that aligning the E-Board to the left side might be better. Because considering the fact that for Exceutive section we got three positions but for Service we got like six, it would look less messy if you align them to the left instead of space from the center. But if the rectangles could be aligned I think would be fine, I'm just concerned that it might look messy.
 - For the upcoming event, it would also be better to align them to the left side I guess.
 - I like the timeline idea of Rushing Schedule, that is clearer to read than what we got now.
 - The change of the menu on different screen sizes looks fancy.
 
 Meeting's minutes: 23 min
-
 
 ## User Testing (Final Submission)
 
@@ -802,7 +880,6 @@ Meeting's minutes: 23 min
 
 He went to the website on his computer, he clicked on about, and clicks on executive board, he easily finds the President, and he clicks on her image, and then finds her contact information.
 
-
 2. In preparation for the coffee chat, find out what APO has achieved and what events they've done in the past, especially related to their philanthropy.
 
 He went to the navigation bar, went to the philanthropy tab, and then he read about Nate’s volunteering that is featured below his picture.
@@ -815,27 +892,39 @@ He went to the navigation bar and did not see anything relevant to a calander, s
 
 He goes to the alumni tab, then he goes to upcoming events and finds the 3 upcoming events on the website.
 
-
-
 ### Participant 2 (Final Submission)
 
 > Using your notes from above, describe your user by answering the questions below.
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-   TODO: tell us about the participant
+   His name is a Cornell student majoring in biology. He is from Nebraska and is currently an RA in a freshmen dorm. He is looking to apply to medical school and wants to have volunteering on his resume.
 
 2. Does the user belong to your audience of the site?
 
    > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-   TODO: (Yes / No)
+   Yes
 
 ### Participant 2 -- Testing Notes (Final Submission)
 
 > When conducting user testing, you should take notes during the test.
 
-TODO: participant user test notes
+1. Say you want to learn more about what APO is about and want to set up a coffee chat with the president. How would you get their contact information?
+
+He first went to the navigation bar, then clicked on the about section of the bar. In this section he scrolled and chose executive board and found the president of APO. He clicked on the email icon on her card of the modal. This opened up a draft email where he could then send an email to set up a coffee chat with the president.
+
+2. In preparation for the coffee chat, find out what APO has achieved and what events they've done in the past, especially related to their philanthropy.
+
+He went to the navigation bar, then clicked on the about section of the bar. In this section he scrolled and chose philanthropy. He first focused his attention on Nate who had a section written about him in the page. He then scrolled further down to find a section of past events. He mentioned the root for your cause event as event that was done in the past.
+
+3. You want to set up your calendar to include rush events. Find out what events are being held on September 11th and 12th.
+
+He went to the navigation bar, and then went to the recruitment section of the bar. Once on the recruitment page he scrolled down to find the dates September 11th and September 12th. He listed events such as information session, telephone pictionary, and family feud as possible events held on the following dates.
+
+4. You want to reach out to an alum to hear about their APO experience. Find an event where you can speak with alumni.
+
+He went to the navigation bar, and then went to the alumni section of the bar. In this section he scrolled and chose upcomign events page. In this page he chose the first event listed, root for your cause as a possible event where he can speak with alumni.
 
 ### Participant 3 (Final Submission)
 
