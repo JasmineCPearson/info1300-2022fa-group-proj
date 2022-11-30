@@ -383,7 +383,7 @@ figcaption {
 
 .insbutton {
     text-align: center;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 .insbutton a {
@@ -401,28 +401,56 @@ figcaption {
     background-color: #f30000;
 }
 
+#fam-ava, #fam-simran {
+    border: 3px solid #f30000;
+}
+
 #legends-button {
     background-color: #ff5c00;
+}
+
+#fam-celia, #fam-summer {
+    border: 3px solid #ff5c00;
 }
 
 #supers-button {
     background-color: #ffb800;
 }
 
+#fam-yasmin, #fam-sarah {
+    border: 3px solid #ffb800;
+}
+
 #incredibles-button {
     background-color: #ffe500;
+}
+
+#fam-drishti, #fam-bella {
+    border: 3px solid #ffe500;
 }
 
 #guardians-button {
     background-color: #6bbd2b;
 }
 
+#fam-tara, #fam-charu {
+    border: 3px solid #6bbd2b;
+}
+
 #royals-button {
     background-color: #19b8ae;
 }
 
+#fam-noah, #fam-cristie {
+    border: 3px solid #19b8ae;
+}
+
 #jenkins-button {
     background-color: #654bce;
+}
+
+#fam-jennifer, #fam-adele {
+    border: 3px solid #654bce;
 }
 
 .gallery {
@@ -770,10 +798,6 @@ figcaption {
             justify-content: center;
             align-items: center;
             margin: 5% auto;
-        }
-
-        .fam-modal img {
-            border-radius: 50% !important;
         }
 
         /* .alum-modal img {
