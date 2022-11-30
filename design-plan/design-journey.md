@@ -622,8 +622,6 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 
 **Narrow (Mobile) Design:**
 
-TODO: narrow sketches and explanation
-
 ### E-Board
 
 ![E-Board Narrow](final-sketches/eboard-narrow.jpg)
@@ -740,8 +738,6 @@ The wide version of the home page is arranged so it's more of a narrow but organ
 
 ![Home Narrow](narrowHome.png)
 
-TODO: wide sketches and explanation
-
 ### Design Rationale (Milestone 2)
 
 > Explain why your design is appropriate for your audience.
@@ -762,8 +758,6 @@ The purpose of the interactivity is to organize the information contained in the
 > Now that you've designed your interactivity for your site, you need to plan how you will implement it.
 > Describe how you will implement the interactivity. This should be a complete plan that another 1300 student could use to implement the interactivity.
 > You should list the HTML elements, CSS classes, events, pseudocode, and the initial state.
-
-TODO: interactivity plan
 
 ### Modal for E-Board, Families and Alumni Spotlight Page
 
@@ -898,7 +892,7 @@ He goes to the alumni tab, then he goes to upcoming events and finds the 3 upcom
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-   His name is a Cornell student majoring in biology. He is from Nebraska and is currently an RA in a freshmen dorm. He is looking to apply to medical school and wants to have volunteering on his resume.
+   He is a Cornell student majoring in biology. He is from Nebraska and is currently an RA in a freshmen dorm. He is looking to apply to medical school and wants to have volunteering on his resume.
 
 2. Does the user belong to your audience of the site?
 
@@ -932,21 +926,44 @@ He went to the navigation bar, and then went to the alumni section of the bar. I
 
 1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
 
-   TODO: tell us about the participant
+   This user, Yvie, is a junior student studying Biology at Cornell. Yvie is from Vancouver, Canada and she is involved in ISU and a business club on campus. She is intersted in joining a service club to make her college experience more complete.
 
 2. Does the user belong to your audience of the site?
 
    > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
-   TODO: (Yes / No)
+   Yes, the user belongs to our audience of the site. She is a Cornell undergraduate student who has not joined APO and is seeking service opportunities.
 
 ### Participant 3 -- Testing Notes (Final Submission)
 
 > When conducting user testing, you should take notes during the test.
 
-TODO: participant user test notes
+**Task 1**
 
-TODO: add more participants if necessary
+- First went to Recruitment page and could only find interest form
+- Then took a close look at the navigation and found there is an E-Board page
+- On the E-Board page saw all the email icons and clicked on the icon below the president
+- The link took her right to the a draft email page
+
+**Task 2**
+
+- Clicked right on Philanthropy
+- Saw the past events
+- Moved to gallery and saw past photos
+
+**Task 3**
+
+- Went right to the Recruitment page via navigation bar
+- Scorlled to see the dates
+- Found out that on the 11th, there would be an Information Session, a Telephone Pictionary and a Fabulous Finger Knitting
+- On the 12th, there would be a Family Feud, a Shark Tank, and a Meatless Monday Service Learning
+
+**Task 4**
+
+- Hovered over alum on navigation bar
+- And figured that Alumni Spotlight probably does not contain gathering information
+- Went to Upcoming events
+- And picked lemonade event
 
 ## Website Revision Based on User Testing (Final Submission)
 
@@ -967,6 +984,12 @@ TODO: list your collaborators
 > Please cite any external resources you referenced in the creation of your project.
 > (i.e. W3Schools, StackOverflow, Mozilla, etc.)
 
-TODO: list reference resources
-<https://stackoverflow.com/questions/10476632/how-to-scroll-the-page-when-a-modal-dialog-is-longer-than-the-screen>
-<https://stackoverflow.com/questions/57931872/how-do-you-add-an-email-link-to-an-icon-in-html>
+"Responsive Popup using HTML and CSS & jQuery | Team Section Popup" posted by Webworldzone <https://www.youtube.com/watch?v=ZyQEZxNG0LQ&t=463s>
+
+"How to scroll the page when a modal dialog is longer than the screen?" asked by David Tuite <https://stackoverflow.com/questions/10476632/how-to-scroll-the-page-when-a-modal-dialog-is-longer-than-the-screen>
+
+"How to use inline-block properly to position elements?" asked by user6742604 <https://stackoverflow.com/questions/41180488/how-to-use-inline-block-properly-to-position-elements>
+
+"How do you add an email link to an icon in HTML?" asked by Britney Forsyth <https://stackoverflow.com/questions/57931872/how-do-you-add-an-email-link-to-an-icon-in-html>
+
+"Use CSS Flexbox to Center Anything Vertically & Horizontally - Images, Text or DIVs Without Floats (Tutorial)" written by Chris Love <https://love2dev.com/blog/absolute-centering-css/#:~:text=All%20you%20need%20to%20do,to%20the%20Header's%20CSS%20rules.&text=You%20can%20use%20this%20combination,centered%20within%20a%20parent%20element.>
