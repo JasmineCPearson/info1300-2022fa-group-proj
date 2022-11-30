@@ -741,15 +741,6 @@ figcaption {
             flex-direction: row;
         }
 
-
-        .eb-modal img,
-        .alum-modal img {
-            width: 200px;
-            height: 200px;
-            flex-grow: 1;
-            margin-right: 20px;
-        }
-
         .eb-info,
         .alum-info {
             text-align: left;
@@ -767,20 +758,30 @@ figcaption {
 
         .eb-modal img,
         .fam-modal img,
-        .alum-modal img {
+        .alum-modal img{
+            width: 220px;
+            height: 220px;
+            flex-grow: 1;
+            justify-content: center;
+            align-items: center;
+            margin: 5% auto;
+        }
+
+        /* .alum-modal img {
             width: 200px;
             height: 200px;
             flex-grow: 1;
             margin-right: 20px;
-        }
+        } */
 
         .eb-info,
         .fam-info,
         .alum-info {
             text-align: left;
             flex-grow: 2;
-            margin-left: 10px;
+            margin-left: 25px;
         }
+
 
         .modal {
             position: absolute;
