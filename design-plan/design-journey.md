@@ -961,7 +961,7 @@ He went to the navigation bar, and then went to the alumni section of the bar. I
 - Went to Upcoming events
 - And picked lemonade event
 
-### Participant 2 (Final Submission)
+### Participant 4 (Final Submission)
 
 > Using your notes from above, describe your user by answering the questions below.
 
@@ -973,22 +973,31 @@ He went to the navigation bar, and then went to the alumni section of the bar. I
 
    Yes, because she's looking for more opportunities to get involved and do community service on campus.
 
-### Participant 2 -- Testing Notes (Final Submission)
+### Participant 4 -- Testing Notes (Final Submission)
 
 > When conducting user testing, you should take notes during the test.
 
 1. Say you want to learn more about what APO is about and want to set up a coffee chat with the president. How would you get their contact information?
-
+   - Went to About dropdown and clicked on E-Board
+   - President is at the top of the page
+   - Clicked on her picture and found her email
+   - "The Email icon is also pretty indicative that I can contact her"
 
 2. In preparation for the coffee chat, find out what APO has achieved and what events they've done in the past, especially related to their philanthropy.
-
+   - Looked around navigation and hovered over pages for a bit before checking out About dropdown and clicking on Philanthropy.
+   - Read out the events related to their philanthropy (Root for your cause and Chill with your boo)
+   - Clicked on the logo/seal to go back to home page
+   - Looked at their achievements -- service hours, brothers, dollars raised
 
 3. You want to set up your calendar to include rush events. Find out what events are being held on September 11th and 12th.
-
+   - Went to Recruitment page right away
+   - Scrolled down to see all the days events ("There are a lot of events")
+   - Read out the events on September 11th and 12th?
 
 4. You want to reach out to an alum to hear about their APO experience. Find an event where you can speak with alumni.
-
-
+   - Went to Alumni menu right away
+   - Looked at Upcoming Events
+   - Found an event to go to (Root for your Cause)
 
 
 ## Website Revision Based on User Testing (Final Submission)
