@@ -673,7 +673,7 @@ The upcoming events narrow version is a page that flows vertically and contains 
 
 <!--Source: (original work) Brown-Cheetah Group-->
 
-The narrow version of the gallery is similar to the wide version in that it is just a collage of images. They are separated based on the year they were taken, with the most recent year at the top of the page.
+The narrow version of the gallery is similar to the wide version in that it is just a collage of images.
 
 **Wide (Wide) Design:**
 
