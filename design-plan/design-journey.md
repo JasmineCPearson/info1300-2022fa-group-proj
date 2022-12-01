@@ -508,8 +508,8 @@ Document your site's layout.
 > Briefly explain idea each idea and provide a brief rationale for how the interactivity enhances the site's functionality for the audience.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
-- drop down with the about page and alumni page; it enhances site's functionality because it organizes the content in a more efficient manner by grouping it a differently without overwhelming the user with content.
-- modal for e-board members and members of families; it enhance site's functionality because it gives a spotlight on members that the audience may want to reach out to while also organizing content for the site in a fun and interactive manner.
+- Drop down with the about page and alumni page; it enhances site's functionality because it organizes the content in a more efficient manner by grouping it a differently without overwhelming the user with content.
+- Modal for e-board members and members of families; it enhance site's functionality because it gives a spotlight on members that the audience may want to reach out to while also organizing content for the site in a fun and interactive manner.
 
 ### Layout Exploration (Milestone 2)
 
@@ -862,8 +862,6 @@ Meeting's minutes: 23 min
 
 2. Does the user belong to your audience of the site?
 
-   > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
-
    Yes
 
 ### Participant 1 -- Testing Notes (Final Submission)
@@ -895,8 +893,6 @@ He goes to the alumni tab, then he goes to upcoming events and finds the 3 upcom
    He is a Cornell student majoring in biology. He is from Nebraska and is currently an RA in a freshmen dorm. He is looking to apply to medical school and wants to have volunteering on his resume.
 
 2. Does the user belong to your audience of the site?
-
-   > If “No”, what’s your strategy of associating the user test results to your audience’s needs and wants? How can your re-design choices based on the user tests make a better fit for the audience?
 
    Yes
 
@@ -965,11 +961,41 @@ He went to the navigation bar, and then went to the alumni section of the bar. I
 - Went to Upcoming events
 - And picked lemonade event
 
+### Participant 2 (Final Submission)
+
+> Using your notes from above, describe your user by answering the questions below.
+
+1. Who is your user, e.g., where does the user come from, what is the user's job, characteristics, etc.?
+
+   She is a sophomore at Cornell studying Information Science. She works at the Statler library and is a project manager on Cornell DTI. She is from Colorado.
+
+2. Does the user belong to your audience of the site?
+
+   Yes, because she's looking for more opportunities to get involved and do community service on campus.
+
+### Participant 2 -- Testing Notes (Final Submission)
+
+> When conducting user testing, you should take notes during the test.
+
+1. Say you want to learn more about what APO is about and want to set up a coffee chat with the president. How would you get their contact information?
+
+
+2. In preparation for the coffee chat, find out what APO has achieved and what events they've done in the past, especially related to their philanthropy.
+
+
+3. You want to set up your calendar to include rush events. Find out what events are being held on September 11th and 12th.
+
+
+4. You want to reach out to an alum to hear about their APO experience. Find an event where you can speak with alumni.
+
+
+
+
 ## Website Revision Based on User Testing (Final Submission)
 
 > What changes did you make to your design based on user testing?
 
-TODO: explain the revisions to your website from user testing
+According to Participant 2, the images in the Upcoming Events page were too big and made the website harder to read. Therefore we adjusted the sizes of the images on this page to smaller.
 
 ## Grading (Final Submission)
 
