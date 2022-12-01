@@ -234,74 +234,74 @@ n. What haven't I asked you today that you think would be valuable for me to kno
 
 **Interviewee 2:**
 
-1. Please tell me a bit about yourself. You may omit any personal or private information.
+1. Please tell me a bit about yourself. You may omit any personal or private information. \
    My name is Corvyn Register and I'm a freshman in the engineering school.
 
-2. What clubs have you joined at Cornell so far and how did you find out about them?
+2. What clubs have you joined at Cornell so far and how did you find out about them? \
    URMC, HSP
    I found out about them at the cllub fair and through friends.
 
-3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find? \
    I look for social or networking events, more information about the recruitment process, and depending on the club, I look for coffee chats. It was hard to find contact information other than an email occassionally.
 
-4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable? \
    They do technically have websites, but they're not very helpful.
 
-5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)? \
    During the recruitment process for many of the business clubs, it was hard to find what we needed to know and what the clubs were looking for from us during our interviews, and when talking to current club members.
 
-6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone? \
    Yes, to the official club's email address or to the person incharge of recruitment.
 
-n. What haven't I asked you today that you think would be valuable for me to know?
+n. What haven't I asked you today that you think would be valuable for me to know? \
 N/A
 
 **Interviewee 3:**
 
-1. Please tell me a bit about yourself. You may omit any personal or private information.
+1. Please tell me a bit about yourself. You may omit any personal or private information. \
    My name is Grace and I'm a freshman studying AEM in Dyson. I'm from NYC.
 
-2. What clubs have you joined at Cornell so far and how did you find out about them?
+2. What clubs have you joined at Cornell so far and how did you find out about them? \
    I joined KASA, which I found out about from friends who are current students and in the club. Also found out more about them through their Instagram account and Club Fest.
    I also tried applying to business clubs and organizations like GCC and PCT, which I found out about through a Dyson-specific club event.
 
-3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+3. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find? \
    For social clubs like KASA, I usually look at what events they have, when and where they are. I also like to see who the E-board members are. For more professional clubs, I look at information about their recruitment process (like how to apply), details about their recruitment events, and how the club could benefit me (the alumni network, networking events they have, sponsors, etc).
    I think it's hard to find ways to talk to the members of these clubs aside from going to their events in person. I feel like it's kinda awkward if I just stalk the Instagram pages to find the members and request fo follow them.
 
-4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+4. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable? \
    I visited GCC and PCT's websites. They obviously had information about the rush or recruitment process and it was helpful to see resources for recruitment (interview tips, resume, coffee chat links, etc). Their E-board and member pages were also valuable because everyone had a small blurb about themselves, with their email there too.
 
-5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+5. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)? \
    PCT had a lot of resources on recruitment and tips for interviews, but GCC didn't really have that. They had a rush timeline with the location and date of the events, but nothing much on the website about how to succeed in recruitment.
 
-6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+6. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone? \
    Yes, they have their email on their websites and also have a Connect page.
 
-n. What haven't I asked you today that you think would be valuable for me to know?
+n. What haven't I asked you today that you think would be valuable for me to know? \
 N/A
 
 **Interviewee 4:**
 
-1. Please tell me a bit about yourself. You may omit any personal or private information.
+1. Please tell me a bit about yourself. You may omit any personal or private information. \
    My name is [redacted] (did not want her name included). I am a junior studying biology.
 
-1. What clubs have you joined at Cornell so far and how did you find out about them?
+1. What clubs have you joined at Cornell so far and how did you find out about them? \
    I joined building ourselves through sisterhood and service , phi delta epsilon, and BOSS. I found out about them through word of mouth. I had friends in BOSS, so that is why I joined them. In addition, Phi delta epslion is the pre-professional frat for medicine, so I already knew about them.
 
-1. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find?
+1. What did you specifically look for when you seeking out information about the clubs? Was there any information you were looking for that was hard to find? \
    I struggled with finding information to join the club. But because I knew people in BOSS I was able to find out. I went to Phi De's website to find information on how to join, but they did not update their website. However,I just went to their instagram page and found everything I needed.
 
-1. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable?
+1. Do any of these clubs have a website? If so, did you visit it and what information did you find about it was valuable? \
    Wanted to know their purpose, mission statement, and how can members help out the club
 
-1. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)?
+1. If any of these club that had a recruiting process, what difficulties (if any) did you encounter during this recruitment season (not new member education)? \
    There was not enough information about what you can and cannot do during recruitment. There was also not enough information about the final interview, so because I had never interviewed for a pre-professional club before I was very in the dark about what was going on. In the future, I would want more clarity about the recruitment process.
 
-1. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone?
+1. If you had a question regarding recruitment or joining the club, would you know who to contact? If so, how? If not, how would you go about contacting someone? \
    There is a point of contact that is established once the recruitment process starts. They are usually the ones that email you. However, I was scared to reach out to them because I did not know if that would affect my application, so saying a piece about that would be very helpful. Phi De did have recruitment buddies that were very responsive.
 
-n. What haven't I asked you today that you think would be valuable for me to know?
+n. What haven't I asked you today that you think would be valuable for me to know? \
 I think emphasizing the requirements needed to stay in a club is really important. In addition, highlighting the oppurtunitites to connect with other members is also really important.
 
 ### Goals (Milestone 2)
@@ -313,19 +313,19 @@ Goal 1: Provide updated information about recruitment or rushing process
 
 - **Design Ideas and Choices** _How will you meet those goals in your design?_
   - page dedicated to recruitment
-  - images of recruitment events
-  - section of information with important dates and times
+  - a clear schedule of important dates and times for recruitment
+  - the schedule might be designed in a vertical timeline format so that the user could easily look for specific dates
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club. This is because each design idea targets an aspect of information that is useful to the user. In addition, the images give the user an idea of what the recruitment process is like.
+  - These design ideas and choices provide the reader with necessary information that they may need for trying to join the club. This is because each design idea targets an aspect of information that is useful to the user.
 
 Goal 2: Provide information about social events that can be used for networking
 
 - **Design Ideas and Choices** _How will you meet those goals in your design?_
-  - images of social events
+  - a gallery page for images of social events
   - dates of social events
   - location of the event
 - **Rationale & Additional Notes** _Justify your decisions; additional notes._
-  - These design ideas and choices support the goal because they each target an aspect of social events that users may need to know. Having the dates front and center with the social events makes it easier for the user to go to those events and network. In addition, one user mentioned that the location was something that they had trouble finding, so having an updated version of the location on the website is helpful. Finally, having images gives the user insight into what the social events are like and will make them more likely to attend.
+  - These design ideas and choices support the goal because they each target an aspect of social events that users may need to know. Having the dates front and center with the social events makes it easier for the user to go to those events and network. In addition, one user mentioned that the location was something that they had trouble finding, so having an updated version of the location on the website is helpful. Finally, having images gives the user insight into what the social events are like and will make them more likely to attend future events.
 
 Goal 3: Provide methods to reach out to members of the club
 
@@ -366,7 +366,7 @@ Include two screenshots of the home page for each site: narrow and wide.
 
    ![GCC Narrow Screenshot](website-inspiration/gcc-narrow.jpg)
 
-   ![GCC Wide Screenshot](website-inspirationgcc-wide.jpeg)
+   ![GCC Wide Screenshot](website-inspiration/gcc-wide.jpeg)
 
 ### Example Website 1 Review (Milestone 2)
 
@@ -435,7 +435,7 @@ Plan your site's content.
 
 > Explain (about a paragraph) why this content is the right content for your site's audience and how the content addresses their goals.
 
-This content is right for the site's audience for a few reasons. The images that are included such as the brothers of the fraternity, recruitment, and social events all provide insight into the fraternity that text cannot typically provide. In addiiton, the images make the website more personable by having members of the fraternity.
+This content is right for the site's audience for a few reasons. The timeline of recruitment fulfills goal 1 of the audience as it provides essential information for the recruitment process. The information of members, families, and events address goal 2 and 3 as they inform the audience about the people in APO. The images that are included such as the brothers of the fraternity, recruitment, and social events all provide insight into the fraternity that text cannot typically provide. In addiiton, the images make the website more personable by having members of the fraternity.
 
 ## Information Architecture (Milestone 2)
 
@@ -483,20 +483,34 @@ This organization makes sense for the audience because we divided the content in
 
 > Please list the pages you will include in your website's navigation.
 
-- About Us
+- Home (Click on the logo brings to Home page)
+- About
+  - Executive Board
+  - Families
+  - Philanthrophy
+  - Our Partners
 - Recruitment
 - Alumni
+  - Alumni Spotlights
+  - Upcoming events
 - Gallery
 
 > Explain why the names of these pages make sense for your site's audience.
 
-These page names make sense for the site's audience because they each target a different pathway of information that is useful to the audience. Specifically, the about page provides information to the user who wants to learn more about the club. The recruitment page is important for the audience's goals because it groups content pertaining to recruitment together. Given that finding information about recruitment is a goal for the audience, this page is useful for the user. There is the alumni page for users who wish to learn more about past members and also the possible events that are available. The final page is gallery which includes a page dedicated to pictures of members and other images related to the fraternity. This makes sense for the site's audience because it gives the user visual insight into the fraternity and what they may encounter.
+These page names make sense for the site's audience because they each target a different pathway of information that is useful to the audience. Specifically, the about page provides information to the user who wants to learn more about the club. The recruitment page is important for the audience's goals because it groups content pertaining to recruitment together. Given that finding information about recruitment is a goal for the audience, this page is useful for the user. There is the alumni page for users who wish to learn more about past members and also the possible events that are available. The final page is gallery which includes images of members, socials and past events. This makes sense for the site's audience because it gives the user visual insight into the fraternity and what they may encounter.
 
 ## Visual Theme (Milestone 2)
 
 > Discuss several (more than two) ideas about styling your site's theme. Explain why the theme ideas are appropriate for your target audiences. Note the theme you selected for your site and why it's appropriate for the audience and their goals.
 
-The first theme is friendly and happy. This fraternity has "families" so having a sense of friendliness draws the audience into the website and makes them more likely to attend the events that are listed on the website. In addition, having "families" as the foundation of the club creates a sense of community that the website should convey. These address the goals of the audience because a large portion of them are trying to find out more information about the club, so having this theme makes it less intimidating for them to achieve their goals. Having a yellow and blue theme is also a possible theme that could be used to style the website. These colors represent the color of the fraternity so having their colors as a theme shows spirit and again invites the audience to look at the website. The goals of the audience are to find more information about the fraternity and give information that is important to recruitment. Having the colors as the theme is another piece of information that the audience member will learn about it. The final theme that we chose is professional because it best fits the purpose of this site and the audience's goals. This is because the fraternity is trying to recruit members but also maintain a sense of professionalism because they have real-world partners and alumni that represent them. In addition, the audience is trying to find out more information about the club and having a theme that accurately reflects the fraternity is important. Therefore, professionalism is the best theme and that is the theme we chose for the design of the website.
+**Styling 1** \
+The first theme is friendly and happy. This fraternity has "families" so having a sense of friendliness draws the audience into the website and makes them more likely to attend the events that are listed on the website. In addition, having "families" as the foundation of the club creates a sense of community that the website should convey. These address the goals of the audience because a large portion of them are trying to find out more information about the club, so having this theme makes it less intimidating for them to achieve their goals.
+
+**Styling 2** \
+Having a APO(yellow and blue) theme is also a possible theme that could be used to style the website. These colors represent the color of the fraternity so having their colors as a theme shows spirit and again invites the audience to look at the website. The goals of the audience are to find more information about the fraternity and give information that is important to recruitment. Having the colors as the theme is another piece of information that the audience member will learn about it.
+
+**Styling 3** \
+The final theme that we chose is professional because it best fits the purpose of this site and the audience's goals. This is because the fraternity is trying to recruit members but also maintain a sense of professionalism because they have real-world partners and alumni that represent them. In addition, the audience is trying to find out more information about the club and having a theme that accurately reflects the fraternity is important. Therefore, professionalism is the best theme and that is the theme we chose for the design of the website.
 
 ## Design (Milestone 2)
 
@@ -509,7 +523,8 @@ Document your site's layout.
 > Note: You may find it easier to sketch for brainstorming. That's fine too. Do whatever you need to do to explore your ideas.
 
 - Drop down with the about page and alumni page; it enhances site's functionality because it organizes the content in a more efficient manner by grouping it a differently without overwhelming the user with content.
-- Modal for e-board members and members of families; it enhance site's functionality because it gives a spotlight on members that the audience may want to reach out to while also organizing content for the site in a fun and interactive manner.
+- Sidebar navigation for narrow screens; it assists the audience with their goals because it provides clear summary of the content on each page helping the audience to navigate through pages looking for the desired content and it effectively makes use of the limited space of a narrow screen.
+- Modal for e-board members and members of families; it enhances site's functionality because it gives a spotlight on members that the audience may want to reach out to while also organizing content for the site in a fun and interactive manner.
 
 ### Layout Exploration (Milestone 2)
 
@@ -622,6 +637,12 @@ This layout also has a hamburger button to hide and show the navigation menu, as
 
 **Narrow (Mobile) Design:**
 
+### Home
+
+![Home Narrow](final-sketches/narrowHome.png)
+
+<!-- (original work) Brown-Cheetah Group-->
+
 ### E-Board
 
 ![E-Board Narrow](final-sketches/eboard-narrow.jpg)
@@ -677,6 +698,13 @@ The narrow version of the gallery is similar to the wide version in that it is j
 
 **Wide (Wide) Design:**
 
+### Home
+
+![Home Wide](final-sketches/wideHome.png)
+The wide version of the home page is arranged so it's more of a narrow but organized foramt for users who want a quick and accessible way to find the information they are looking for
+
+<!-- (original work) Brown-Cheetah Group-->
+
 ### E-Board
 
 ![E-Board Wide](final-sketches/eboard-wide.jpg)
@@ -727,16 +755,6 @@ The upcoming events wide screen is very similar to the narrow version of the scr
 
 The wide version of the gallery is similar to the narrow version as the images are separated by year in different sections of the page. The images themselves are laid out in a collage or gallery style such that there are rows and columns.
 
-### Home
-
-<!-- (original work) Brown-Cheetah Group-->
-
-![Home Wide](wideHome.png)
-The wide version of the home page is arranged so it's more of a narrow but organized foramt for users who want a quick and accessible way to find the information they are looking for
-
-<!-- (original work) Brown-Cheetah Group-->
-
-![Home Narrow](narrowHome.png)
 
 ### Design Rationale (Milestone 2)
 
@@ -751,7 +769,11 @@ The design is appropriate for the audience because it organizes content in an ef
 > Describe the purpose of your proposed interactivity.
 > Provide a brief rationale explaining how your proposed interactivity addresses the goals of your site's audience and enhances their user experience.
 
-The purpose of the interactivity is to organize the information contained in the website in a more efficient manner. Having a drop down menu groups content into a main heading where the user can then go through different pathways to find the content they need. For example, the about heading/page tells the user that this where information about the club, contact references, and other pieces of information that important to the foundation of the club are found. This content is then divided in the form of a drop down menu where the user can see the partners of the club or e-board members. In addition, the modal also makes it easier for the user to see content. At first, the modal gives the user a sneak-peek of the content, but when they click on it they can learn more about the e-board member or member of family. This is another way to organize content, but it also makes it more fun for the user to interact with the website. This is because they can click on stuff and the website they are looking at changes. This addresses the goals of the audience because all the interactivty focuses on organizing the content and matches the intended goals.
+The purpose of the interactivity is to organize the information contained in the website in a more efficient manner. Having a drop down menu groups content into a main heading where the user can then go through different pathways to find the content they need. For example, the about heading/page tells the user that this where information about the club, contact references, and other pieces of information that important to the foundation of the club are found. This content is then divided in the form of a drop down menu where the user can see the partners of the club or e-board members.
+
+Having a sidebar navigation menu that is activated by the hamburger button enhances the user experience on the narrow screens because it saves the limited space and it is easier for the users to tap on for navigating between the pages.
+
+In addition, the modal also makes it easier for the user to see content. At first, the modal gives the user a sneak-peek of the content, but when they click on it they can learn more about the e-board member or member of family. This is another way to organize content, but it also makes it more fun for the user to interact with the website. This is because they can click on stuff and the website they are looking at changes. Also, it helps to organize the page and allows the audience to find their desired content more efficiently because they would not be overwhelmed by excessive information about the members. This addresses the goals of the audience because all the interactivty focuses on organizing the content and matches the intended goals.
 
 ## Interactivity Plan (Milestone 2)
 
@@ -834,8 +856,6 @@ when #cancel-alum(name) is clicked (event):
 - For the upcoming event, it would also be better to align them to the left side I guess.
 - I like the timeline idea of Rushing Schedule, that is clearer to read than what we got now.
 - The change of the menu on different screen sizes looks fancy.
-
-Meeting's minutes: 23 min
 
 ## User Testing (Final Submission)
 
@@ -1012,7 +1032,7 @@ According to Participant 2, the images in the Upcoming Events page were too big 
 
 > List any persons you collaborated with on this project.
 
-TODO: list your collaborators
+N/A
 
 ### Reference Resources (Final Submission)
 

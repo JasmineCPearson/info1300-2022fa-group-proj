@@ -137,26 +137,32 @@ nav ul li {
 /*HEADER STYLES*/
 .hero-home {
     background: url(../images/home/apo-home.png);
+   /* Source: APO Website: http://www.apogamma.org/ */
 }
 
 .hero-eboard {
     background: url(../images/eboard/eboard-hero.png);
+    /* Source: APO Website: http://www.apogamma.org/ */
 }
 
 .hero-families {
     background: url(../images/families/families-hero.png);
+    /* Source: APO Website: http://www.apogamma.org/ */
 }
 
 .hero-recruitment {
     background: url(../images/recruitment.jpg);
+    /* Source: APO Website: http://www.apogamma.org/ */
 }
 
 .hero-philanthropy {
     background: url(../images/philanthropy/philanthropy.png)
+    /* Source: APO Website: http://www.apogamma.org/ */
 }
 
 .hero-gallery {
     background: url(../images/gallery/gallery-hero.png)
+    /* Source: APO Website: http://www.apogamma.org/ */
 }
 
 .hero-container {
